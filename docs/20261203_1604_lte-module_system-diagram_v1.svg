@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="920" viewBox="0 0 1640 920" font-family="'IPAPGothic','IPA Pゴシック','Noto Sans CJK JP','Yu Gothic','Meiryo',sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1f2933"/>
+    </marker>
+  </defs>
+  <rect width="1640" height="920" fill="#ffffff"/>
+
+  <!-- title -->
+  <text x="40" y="52" font-size="30" font-weight="bold" fill="#1f2933">LTEモジュール システム構成図（案）v1</text>
+  <text x="1600" y="52" font-size="18" fill="#52606d" text-anchor="end">2026-12-03 作成</text>
+
+  <!-- fixed side frame -->
+  <rect x="40" y="95" width="990" height="465" rx="10" fill="none" stroke="#9aa5b1" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="58" y="124" font-size="19" fill="#52606d">固定側（電源あり）</text>
+
+  <!-- RP2040 -->
+  <rect x="70" y="150" width="290" height="110" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+  <text x="215" y="198" font-size="19" fill="#1f2933" text-anchor="middle">カメラスライダー制御マイコン</text>
+  <text x="215" y="232" font-size="24" font-weight="bold" fill="#1f2933" text-anchor="middle">RP2040</text>
+
+  <!-- camera -->
+  <rect x="70" y="400" width="290" height="120" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+  <text x="215" y="452" font-size="22" font-weight="bold" fill="#1f2933" text-anchor="middle">エッジカメラ C301</text>
+  <text x="215" y="486" font-size="19" fill="#1f2933" text-anchor="middle">その他の IPカメラ</text>
+
+  <!-- router -->
+  <rect x="420" y="400" width="210" height="120" rx="8" fill="#fff7e6" stroke="#b45309" stroke-width="2"/>
+  <text x="525" y="444" font-size="22" font-weight="bold" fill="#1f2933" text-anchor="middle">ルーター部</text>
+  <text x="525" y="474" font-size="17" fill="#1f2933" text-anchor="middle">LANポート</text>
+  <text x="525" y="499" font-size="17" fill="#1f2933" text-anchor="middle">アドレス配布・中継</text>
+
+  <!-- LTE board -->
+  <rect x="700" y="130" width="300" height="400" rx="10" fill="#e6f0ff" stroke="#1d4ed8" stroke-width="3"/>
+  <text x="850" y="170" font-size="23" font-weight="bold" fill="#1e3a8a" text-anchor="middle">LTEモジュール基板</text>
+  <g font-size="17" fill="#1f2933" text-anchor="middle">
+    <rect x="720" y="192" width="260" height="70" rx="6" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5"/>
+    <text x="850" y="221" font-weight="bold">mini PCIe ソケット</text>
+    <text x="850" y="247">EC25-J（Cat.4）を装着</text>
+    <rect x="720" y="274" width="260" height="70" rx="6" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5"/>
+    <text x="850" y="303" font-weight="bold">nanoSIM ×2</text>
+    <text x="850" y="329">ドコモ／KDDI 切替</text>
+    <rect x="720" y="356" width="260" height="70" rx="6" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5"/>
+    <text x="850" y="385" font-weight="bold">電源</text>
+    <text x="850" y="411">DC入力 → 3.3V</text>
+    <rect x="720" y="438" width="260" height="70" rx="6" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5"/>
+    <text x="850" y="467" font-weight="bold">監視・電源リセット</text>
+    <text x="850" y="493">固まったら自動で入れ直す</text>
+  </g>
+
+  <!-- arrows fixed side -->
+  <line x1="360" y1="205" x2="696" y2="205" stroke="#1f2933" stroke-width="2.5" marker-end="url(#arr)" marker-start="url(#arr)"/>
+  <text x="528" y="192" font-size="18" fill="#1f2933" text-anchor="middle">UART（ATコマンド）</text>
+  <text x="528" y="230" font-size="16" fill="#52606d" text-anchor="middle">制御・状態通知</text>
+
+  <line x1="360" y1="460" x2="416" y2="460" stroke="#1f2933" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="388" y="446" font-size="17" fill="#1f2933" text-anchor="middle">LAN</text>
+  <line x1="630" y1="460" x2="696" y2="460" stroke="#1f2933" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="664" y="446" font-size="17" fill="#1f2933" text-anchor="middle">USB</text>
+  <text x="525" y="548" font-size="16" fill="#52606d" text-anchor="middle">映像</text>
+
+  <!-- cellular network -->
+  <rect x="1100" y="290" width="210" height="120" rx="60" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <text x="1205" y="343" font-size="23" font-weight="bold" fill="#1f2933" text-anchor="middle">携帯網</text>
+  <text x="1205" y="374" font-size="17" fill="#1f2933" text-anchor="middle">ドコモ → KDDI</text>
+  <line x1="1000" y1="350" x2="1096" y2="350" stroke="#1f2933" stroke-width="2.5" marker-end="url(#arr)" marker-start="url(#arr)"/>
+  <text x="1050" y="336" font-size="17" fill="#1f2933" text-anchor="middle">LTE</text>
+
+  <!-- cloud -->
+  <rect x="1400" y="295" width="200" height="110" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+  <text x="1500" y="343" font-size="20" font-weight="bold" fill="#1f2933" text-anchor="middle">クラウド</text>
+  <text x="1500" y="374" font-size="18" fill="#1f2933" text-anchor="middle">遠隔操作のPC</text>
+  <line x1="1310" y1="350" x2="1396" y2="350" stroke="#1f2933" stroke-width="2.5" marker-end="url(#arr)" marker-start="url(#arr)"/>
+
+  <!-- battery side frame -->
+  <rect x="40" y="600" width="990" height="190" rx="10" fill="none" stroke="#9aa5b1" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="58" y="629" font-size="19" fill="#52606d">電池で動かす機器（別用途）</text>
+
+  <rect x="70" y="655" width="290" height="100" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+  <text x="215" y="712" font-size="21" font-weight="bold" fill="#1f2933" text-anchor="middle">機器のマイコン</text>
+
+  <rect x="700" y="645" width="300" height="120" rx="10" fill="#e6f0ff" stroke="#1d4ed8" stroke-width="3"/>
+  <text x="850" y="688" font-size="21" font-weight="bold" fill="#1e3a8a" text-anchor="middle">同じ LTEモジュール基板</text>
+  <text x="850" y="718" font-size="17" fill="#1f2933" text-anchor="middle">カードを BG96（LTE-M）に</text>
+  <text x="850" y="742" font-size="17" fill="#1f2933" text-anchor="middle">差し替え</text>
+
+  <line x1="360" y1="705" x2="696" y2="705" stroke="#1f2933" stroke-width="2.5" marker-end="url(#arr)" marker-start="url(#arr)"/>
+  <text x="528" y="692" font-size="18" fill="#1f2933" text-anchor="middle">UART（ATコマンド）</text>
+
+  <polyline points="1000,705 1205,705 1205,414" fill="none" stroke="#1f2933" stroke-width="2.5" marker-end="url(#arr)" marker-start="url(#arr)"/>
+  <text x="1110" y="692" font-size="17" fill="#1f2933" text-anchor="middle">LTE</text>
+
+  <!-- legend -->
+  <g font-size="18" fill="#1f2933">
+    <rect x="1290" y="600" width="38" height="26" rx="4" fill="#e6f0ff" stroke="#1d4ed8" stroke-width="3"/>
+    <text x="1342" y="620">今回作る</text>
+    <rect x="1290" y="644" width="38" height="26" rx="4" fill="#fff7e6" stroke="#b45309" stroke-width="2"/>
+    <text x="1342" y="664">当面は市販品（将来は自作）</text>
+    <rect x="1290" y="688" width="38" height="26" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+    <text x="1342" y="708">既存・外部の機器</text>
+  </g>
+
+  <!-- notes -->
+  <g font-size="17" fill="#52606d">
+    <text x="40" y="838">※ エッジカメラ C301 は Vieureka VRK-C301 と想定（要確認）。</text>
+    <text x="40" y="866">※ 固定側は SIM 1枚・1回線で、制御（UART）と映像（USB）の両方を通す想定。同時利用は実機で確認が必要。</text>
+    <text x="40" y="894">※ BG96 のピン配置が EC25-J と同じかは未確認。</text>
+  </g>
+</svg>
