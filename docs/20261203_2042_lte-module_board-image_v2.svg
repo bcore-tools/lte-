@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1010" viewBox="0 0 1680 1010" font-family="'IPAPGothic','IPA Pゴシック','Noto Sans CJK JP','Yu Gothic','Meiryo',sans-serif">
+<defs><marker id="dm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker></defs>
+<rect width="1680" height="1010" fill="#ffffff"/>
+<text x="40.0" y="50.0" font-size="30" fill="#1f2933" text-anchor="start" font-weight="bold">LTEモジュール基板 イメージ図（案）v2 ― 部品の配置と重ね方</text>
+<text x="1640.0" y="50.0" font-size="18" fill="#52606d" text-anchor="end">2026-12-03 作成</text>
+<text x="72.0" y="88.0" font-size="22" fill="#1f2933" text-anchor="start" font-weight="bold">上から見た図（実寸比）</text>
+<rect x="72.0" y="150.0" width="715.0" height="621.5" rx="33.0" fill="#e6f0ff" stroke="#1d4ed8" stroke-width="3"/>
+<circle cx="110.5" cy="194.0" r="34.1" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.5"/>
+<circle cx="110.5" cy="194.0" r="14.9" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+<circle cx="748.5" cy="194.0" r="34.1" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.5"/>
+<circle cx="748.5" cy="194.0" r="14.9" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+<circle cx="110.5" cy="733.0" r="34.1" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.5"/>
+<circle cx="110.5" cy="733.0" r="14.9" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+<circle cx="748.5" cy="733.0" r="34.1" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.5"/>
+<circle cx="748.5" cy="733.0" r="14.9" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+<rect x="150.1" y="166.1" width="558.8" height="55.9" rx="4.4" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+<circle cx="164.1" cy="180.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="164.1" cy="208.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="192.0" cy="180.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="192.0" cy="208.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="219.9" cy="180.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="219.9" cy="208.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="247.9" cy="180.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="247.9" cy="208.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="275.8" cy="180.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="275.8" cy="208.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="303.8" cy="180.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="303.8" cy="208.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="331.7" cy="180.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="331.7" cy="208.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="359.6" cy="180.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="359.6" cy="208.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="387.6" cy="180.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="387.6" cy="208.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="415.5" cy="180.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="415.5" cy="208.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="443.5" cy="180.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="443.5" cy="208.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="471.4" cy="180.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="471.4" cy="208.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="499.4" cy="180.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="499.4" cy="208.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="527.3" cy="180.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="527.3" cy="208.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="555.2" cy="180.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="555.2" cy="208.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="583.2" cy="180.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="583.2" cy="208.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="611.1" cy="180.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="611.1" cy="208.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="639.0" cy="180.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="639.0" cy="208.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="667.0" cy="180.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="667.0" cy="208.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="694.9" cy="180.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="694.9" cy="208.0" r="5.0" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<rect x="78.6" y="254.5" width="157.8" height="123.2" rx="5.5" fill="#f5f0ff" stroke="#7c3aed" stroke-width="2" stroke-dasharray="7 4"/>
+<rect x="78.6" y="419.5" width="157.8" height="123.2" rx="5.5" fill="#f5f0ff" stroke="#7c3aed" stroke-width="2" stroke-dasharray="7 4"/>
+<rect x="111.6" y="590.0" width="163.9" height="94.6" rx="6.6" fill="#ffffff" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="193.6" y="634.3" font-size="16" fill="#52606d" text-anchor="middle">電源回路</text>
+<text x="193.6" y="654.3" font-size="14" fill="#52606d" text-anchor="middle">（表と裏）</text>
+<rect x="677.0" y="234.7" width="81.4" height="347.6" rx="5.5" fill="#d9dee4" stroke="#1f2933" stroke-width="2"/>
+<rect x="155.1" y="243.5" width="560.5" height="330.0" rx="6.6" fill="#fff7e0" stroke="#b45309" stroke-width="2.5" fill-opacity="0.9"/>
+<rect x="237.0" y="249.0" width="352.0" height="319.0" rx="5.5" fill="#f1e4b8" stroke="#b45309" stroke-width="1.2"/>
+<circle cx="186.9" cy="275.4" r="20.9" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+<circle cx="186.9" cy="275.4" r="6.6" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="186.9" cy="541.6" r="20.9" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+<circle cx="186.9" cy="541.6" r="6.6" fill="#1f2933" stroke="#1f2933" stroke-width="0"/>
+<circle cx="177.8" cy="335.4" r="11.0" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
+<circle cx="177.8" cy="405.6" r="11.0" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
+<circle cx="177.8" cy="475.9" r="11.0" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
+<text x="413.0" y="364.5" font-size="20" fill="#7c2d12" text-anchor="middle" font-weight="bold">モデムカード</text>
+<text x="413.0" y="390.5" font-size="17" fill="#7c2d12" text-anchor="middle">EC25-J（mini PCIe）</text>
+<text x="413.0" y="420.5" font-size="15" fill="#52606d" text-anchor="middle">カードの下に置く部品：</text>
+<text x="413.0" y="440.5" font-size="15" fill="#52606d" text-anchor="middle">監視マイコン、切替 IC</text>
+<rect x="146.0" y="700.5" width="98.3" height="80.8" rx="4.4" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+<rect x="281.0" y="700.5" width="98.3" height="80.8" rx="4.4" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+<rect x="534.0" y="700.5" width="98.3" height="80.8" rx="4.4" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+<rect x="413.0" y="667.0" width="86.5" height="93.5" rx="4.4" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+<rect x="292.0" y="590.0" width="145.8" height="54.5" rx="4.4" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+<rect x="462.5" y="590.0" width="66.0" height="39.6" rx="4.4" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+<rect x="550.5" y="590.0" width="55.0" height="39.6" rx="4.4" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+<rect x="627.5" y="592.2" width="80.3" height="47.3" rx="3.3" fill="#ffffff" stroke="#1f2933" stroke-width="1.5"/>
+<rect x="627.5" y="645.0" width="80.3" height="47.3" rx="3.3" fill="#ffffff" stroke="#1f2933" stroke-width="1.5"/>
+<circle cx="657.2" cy="706.6" r="7.7" fill="#fde68a" stroke="#1f2933" stroke-width="1.5"/>
+<circle cx="679.2" cy="706.6" r="7.7" fill="#fde68a" stroke="#1f2933" stroke-width="1.5"/>
+<circle cx="701.2" cy="706.6" r="7.7" fill="#fde68a" stroke="#1f2933" stroke-width="1.5"/>
+<rect x="651.7" y="725.3" width="55.0" height="35.2" rx="4.4" fill="#ffffff" stroke="#1f2933" stroke-width="1.5"/>
+<circle cx="429.5" cy="194.0" r="13" fill="#ffffff" stroke="#1f2933" stroke-width="2"/><text x="429.5" y="200.0" font-size="17" font-weight="bold" fill="#1f2933" text-anchor="middle">1</text>
+<circle cx="717.7" cy="408.5" r="13" fill="#ffffff" stroke="#1f2933" stroke-width="2"/><text x="717.7" y="414.5" font-size="17" font-weight="bold" fill="#1f2933" text-anchor="middle">2</text>
+<circle cx="195.2" cy="736.6" r="13" fill="#ffffff" stroke="#1f2933" stroke-width="2"/><text x="195.2" y="742.6" font-size="17" font-weight="bold" fill="#1f2933" text-anchor="middle">3</text>
+<circle cx="330.2" cy="736.6" r="13" fill="#ffffff" stroke="#1f2933" stroke-width="2"/><text x="330.2" y="742.6" font-size="17" font-weight="bold" fill="#1f2933" text-anchor="middle">4</text>
+<circle cx="456.2" cy="713.8" r="13" fill="#ffffff" stroke="#1f2933" stroke-width="2"/><text x="456.2" y="719.8" font-size="17" font-weight="bold" fill="#1f2933" text-anchor="middle">5</text>
+<circle cx="583.2" cy="736.6" r="13" fill="#ffffff" stroke="#1f2933" stroke-width="2"/><text x="583.2" y="742.6" font-size="17" font-weight="bold" fill="#1f2933" text-anchor="middle">6</text>
+<circle cx="364.9" cy="617.2" r="13" fill="#ffffff" stroke="#1f2933" stroke-width="2"/><text x="364.9" y="623.2" font-size="17" font-weight="bold" fill="#1f2933" text-anchor="middle">7</text>
+<circle cx="495.5" cy="609.8" r="13" fill="#ffffff" stroke="#1f2933" stroke-width="2"/><text x="495.5" y="615.8" font-size="17" font-weight="bold" fill="#1f2933" text-anchor="middle">8</text>
+<circle cx="578.0" cy="609.8" r="13" fill="#ffffff" stroke="#1f2933" stroke-width="2"/><text x="578.0" y="615.8" font-size="17" font-weight="bold" fill="#1f2933" text-anchor="middle">9</text>
+<circle cx="113.8" cy="316.1" r="13" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/><text x="113.8" y="322.1" font-size="17" font-weight="bold" fill="#7c3aed" text-anchor="middle">10</text>
+<circle cx="113.8" cy="481.1" r="13" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/><text x="113.8" y="487.1" font-size="17" font-weight="bold" fill="#7c3aed" text-anchor="middle">11</text>
+<circle cx="217.4" cy="405.6" r="13" fill="#ffffff" stroke="#b45309" stroke-width="2"/><text x="217.4" y="411.6" font-size="17" font-weight="bold" fill="#b45309" text-anchor="middle">12</text>
+<circle cx="730.9" cy="641.7" r="13" fill="#ffffff" stroke="#1f2933" stroke-width="2"/><text x="730.9" y="647.7" font-size="17" font-weight="bold" fill="#1f2933" text-anchor="middle">13</text>
+<circle cx="679.2" cy="742.9" r="13" fill="#ffffff" stroke="#1f2933" stroke-width="2"/><text x="679.2" y="748.9" font-size="17" font-weight="bold" fill="#1f2933" text-anchor="middle">14</text>
+<line x1="72.0" y1="121.4" x2="787.0" y2="121.4" stroke="#52606d" stroke-width="1.5" marker-start="url(#dm)" marker-end="url(#dm)"/><text x="429.5" y="114.4" font-size="16" fill="#52606d" text-anchor="middle">65</text>
+<line x1="45.6" y1="150.0" x2="45.6" y2="771.5" stroke="#52606d" stroke-width="1.5" marker-start="url(#dm)" marker-end="url(#dm)"/><text x="36.6" y="460.8" font-size="16" fill="#52606d" text-anchor="middle" transform="rotate(-90 36.6 460.8)">56.5</text>
+<line x1="110.5" y1="803.4" x2="748.5" y2="803.4" stroke="#52606d" stroke-width="1.5" marker-start="url(#dm)" marker-end="url(#dm)"/><text x="429.5" y="796.4" font-size="16" fill="#52606d" text-anchor="middle">取付穴の間隔 58</text>
+<line x1="817.8" y1="194.0" x2="817.8" y2="733.0" stroke="#52606d" stroke-width="1.5" marker-start="url(#dm)" marker-end="url(#dm)"/><text x="808.8" y="463.5" font-size="16" fill="#52606d" text-anchor="middle" transform="rotate(-90 808.8 463.5)">49</text>
+<text x="900.0" y="88.0" font-size="22" fill="#1f2933" text-anchor="start" font-weight="bold">横から見た図（Raspberry Pi に重ねたとき。USB の口がある側から）</text>
+<rect x="1010.0" y="490.9" width="552.5" height="9.1" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<rect x="1442.2" y="396.6" width="139.8" height="94.2" rx="3" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<rect x="1053.5" y="470.1" width="58.5" height="20.8" rx="2" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<rect x="1156.2" y="468.8" width="42.9" height="22.1" rx="2" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+<rect x="1243.3" y="468.8" width="42.9" height="22.1" rx="2" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+<rect x="1146.5" y="422.6" width="195.0" height="40.9" rx="3" fill="#ffffff" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="1244.0" y="449.9" font-size="14" fill="#52606d" text-anchor="middle">冷却ファン</text>
+<text x="1511.8" y="449.3" font-size="14" fill="#52606d" text-anchor="middle">USB-A・LAN</text>
+<text x="1286.2" y="528.6" font-size="17" fill="#1f2933" text-anchor="middle">Raspberry Pi（LAN を使うときだけ下に重ねる）</text>
+<rect x="1024.3" y="386.9" width="16.9" height="104.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.5"/>
+<rect x="1401.3" y="386.9" width="16.9" height="104.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.5"/>
+<rect x="1056.2" y="386.9" width="330.2" height="104.0" rx="0" fill="none" stroke="#9aa5b1" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="1244.0" y="409.0" font-size="14" fill="#52606d" text-anchor="middle">40ピンヘッダー（奥側）</text>
+<rect x="1010.0" y="376.5" width="422.5" height="10.4" rx="0" fill="#e6f0ff" stroke="#1d4ed8" stroke-width="2.5"/>
+<rect x="1013.9" y="386.9" width="93.3" height="8.5" rx="0" fill="#f5f0ff" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="5 3"/>
+<rect x="1053.7" y="355.3" width="58.1" height="21.2" rx="2" fill="#ffffff" stroke="#1f2933" stroke-width="1.8"/>
+<rect x="1133.5" y="355.3" width="58.1" height="21.2" rx="2" fill="#ffffff" stroke="#1f2933" stroke-width="1.8"/>
+<rect x="1283.0" y="355.3" width="58.1" height="21.2" rx="2" fill="#ffffff" stroke="#1f2933" stroke-width="1.8"/>
+<rect x="1211.5" y="355.7" width="51.1" height="20.8" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.8"/>
+<rect x="1220.6" y="305.6" width="7.4" height="50.1" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.2"/>
+<rect x="1246.3" y="305.6" width="7.4" height="50.1" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.2"/>
+<rect x="1367.5" y="342.7" width="48.1" height="33.8" rx="1" fill="#d9dee4" stroke="#1f2933" stroke-width="1.8"/>
+<rect x="1059.1" y="346.6" width="331.2" height="6.5" rx="0" fill="#fff7e0" stroke="#b45309" stroke-width="2"/>
+<rect x="1107.5" y="331.0" width="208.0" height="15.6" rx="1" fill="#f1e4b8" stroke="#b45309" stroke-width="1.2"/>
+<path d="M1072.1,344.0 C1037.1,294.0 1002.1,334.0 980.1,292.0" fill="none" stroke="#b45309" stroke-width="3"/>
+<text x="980.1" y="282.0" font-size="15" fill="#7c2d12" text-anchor="middle">アンテナ線（3本）</text>
+<path d="M1056.3,366.1 C951.3,360.1 949.2,486.5 1054.2,480.5" fill="none" stroke="#1d4ed8" stroke-width="4"/>
+<text x="970.3" y="419.3" font-size="15" fill="#1d4ed8" text-anchor="end" font-weight="bold">ケーブルA</text>
+<text x="970.3" y="439.3" font-size="14" fill="#1d4ed8" text-anchor="end">PC 用の信号</text>
+<path d="M1312.1,355.7 C1312.1,255.7 1630.0,225.7 1630.0,345.7 S1630.0,432.4 1582.0,432.4" fill="none" stroke="#1d4ed8" stroke-width="4"/>
+<text x="1507.2" y="324.5" font-size="15" fill="#1d4ed8" text-anchor="middle" font-weight="bold">ケーブルB</text>
+<text x="1507.2" y="344.5" font-size="14" fill="#1d4ed8" text-anchor="middle">モデムの信号</text>
+<text x="1205.0" y="275.8" font-size="17" fill="#1e3a8a" text-anchor="middle" font-weight="bold">LTEモジュール基板 ＋ モデムカード</text>
+<line x1="1393.5" y1="490.9" x2="1393.5" y2="386.9" stroke="#52606d" stroke-width="1.5" marker-start="url(#dm)" marker-end="url(#dm)"/>
+<text x="1385.5" y="468.9" font-size="16" fill="#52606d" text-anchor="end">16</text>
+<text x="900.0" y="620.0" font-size="20" fill="#1f2933" text-anchor="start" font-weight="bold">番号の説明</text>
+<circle cx="914.0" cy="656.0" r="13" fill="#ffffff" stroke="#1f2933" stroke-width="2"/><text x="914.0" y="662.0" font-size="17" font-weight="bold" fill="#1f2933" text-anchor="middle">1</text>
+<text x="936.0" y="662.0" font-size="15.5" fill="#1f2933" text-anchor="start">40ピンヘッダー（ソケットは裏面）</text>
+<circle cx="914.0" cy="689.0" r="13" fill="#ffffff" stroke="#1f2933" stroke-width="2"/><text x="914.0" y="695.0" font-size="17" font-weight="bold" fill="#1f2933" text-anchor="middle">2</text>
+<text x="936.0" y="695.0" font-size="15.5" fill="#1f2933" text-anchor="start">mini PCIe ソケット</text>
+<circle cx="914.0" cy="722.0" r="13" fill="#ffffff" stroke="#1f2933" stroke-width="2"/><text x="914.0" y="728.0" font-size="17" font-weight="bold" fill="#1f2933" text-anchor="middle">3</text>
+<text x="936.0" y="728.0" font-size="15.5" fill="#1f2933" text-anchor="start">USB：ラズパイの USB-C へ（ケーブルA）</text>
+<circle cx="914.0" cy="755.0" r="13" fill="#ffffff" stroke="#1f2933" stroke-width="2"/><text x="914.0" y="761.0" font-size="17" font-weight="bold" fill="#1f2933" text-anchor="middle">4</text>
+<text x="936.0" y="761.0" font-size="15.5" fill="#1f2933" text-anchor="start">USB：PC 用（外に出す口）</text>
+<circle cx="914.0" cy="788.0" r="13" fill="#ffffff" stroke="#1f2933" stroke-width="2"/><text x="914.0" y="794.0" font-size="17" font-weight="bold" fill="#1f2933" text-anchor="middle">5</text>
+<text x="936.0" y="794.0" font-size="15.5" fill="#1f2933" text-anchor="start">DC 入力 9〜28V（VH 2ピン）</text>
+<circle cx="914.0" cy="821.0" r="13" fill="#ffffff" stroke="#1f2933" stroke-width="2"/><text x="914.0" y="827.0" font-size="17" font-weight="bold" fill="#1f2933" text-anchor="middle">6</text>
+<text x="936.0" y="827.0" font-size="15.5" fill="#1f2933" text-anchor="start">USB：ラズパイの USB-A へ（ケーブルB）</text>
+<circle cx="914.0" cy="854.0" r="13" fill="#ffffff" stroke="#1f2933" stroke-width="2"/><text x="914.0" y="860.0" font-size="17" font-weight="bold" fill="#1f2933" text-anchor="middle">7</text>
+<text x="936.0" y="860.0" font-size="15.5" fill="#1f2933" text-anchor="start">相手マイコン用 UART（GH 8ピン）</text>
+<circle cx="1286.0" cy="656.0" r="13" fill="#ffffff" stroke="#1f2933" stroke-width="2"/><text x="1286.0" y="662.0" font-size="17" font-weight="bold" fill="#1f2933" text-anchor="middle">8</text>
+<text x="1308.0" y="662.0" font-size="15.5" fill="#1f2933" text-anchor="start">I2C（SH 4ピン）</text>
+<circle cx="1286.0" cy="689.0" r="13" fill="#ffffff" stroke="#1f2933" stroke-width="2"/><text x="1286.0" y="695.0" font-size="17" font-weight="bold" fill="#1f2933" text-anchor="middle">9</text>
+<text x="1308.0" y="695.0" font-size="15.5" fill="#1f2933" text-anchor="start">マイコン書き込み用（SH 3ピン）</text>
+<circle cx="1286.0" cy="722.0" r="13" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/><text x="1286.0" y="728.0" font-size="17" font-weight="bold" fill="#7c3aed" text-anchor="middle">10</text>
+<text x="1308.0" y="728.0" font-size="15.5" fill="#1f2933" text-anchor="start">nanoSIM 1（裏面。左端から抜き差し）</text>
+<circle cx="1286.0" cy="755.0" r="13" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/><text x="1286.0" y="761.0" font-size="17" font-weight="bold" fill="#7c3aed" text-anchor="middle">11</text>
+<text x="1308.0" y="761.0" font-size="15.5" fill="#1f2933" text-anchor="start">nanoSIM 2（裏面）</text>
+<circle cx="1286.0" cy="788.0" r="13" fill="#ffffff" stroke="#b45309" stroke-width="2"/><text x="1286.0" y="794.0" font-size="17" font-weight="bold" fill="#b45309" text-anchor="middle">12</text>
+<text x="1308.0" y="794.0" font-size="15.5" fill="#1f2933" text-anchor="start">アンテナ端子（カード上、3個）</text>
+<circle cx="1286.0" cy="821.0" r="13" fill="#ffffff" stroke="#1f2933" stroke-width="2"/><text x="1286.0" y="827.0" font-size="17" font-weight="bold" fill="#1f2933" text-anchor="middle">13</text>
+<text x="1308.0" y="827.0" font-size="15.5" fill="#1f2933" text-anchor="start">モデム電源のコンデンサ（2個）</text>
+<circle cx="1286.0" cy="854.0" r="13" fill="#ffffff" stroke="#1f2933" stroke-width="2"/><text x="1286.0" y="860.0" font-size="17" font-weight="bold" fill="#1f2933" text-anchor="middle">14</text>
+<text x="1308.0" y="860.0" font-size="15.5" fill="#1f2933" text-anchor="start">LED 3個と押しボタン</text>
+<text x="40.0" y="930.0" font-size="16" fill="#52606d" text-anchor="start">※ 単位は mm。基板外形と取付穴は Raspberry Pi HAT+ 仕様の図2、モデムカードは Quectel の図20、USB の口は Neltron の図面、DC 入力・UART・I2C は JST カタログの寸法で描いた。</text>
+<text x="40.0" y="957.0" font-size="16" fill="#52606d" text-anchor="start">※ mini PCIe ソケットと SIM ソケットは図面を確認できておらず、大きさは概略。部品の位置は構想段階で、基板設計（配線）で変わる。紫の破線は裏面の部品。</text>
+<text x="40.0" y="984.0" font-size="16" fill="#52606d" text-anchor="start">※ Raspberry Pi なしで使うとき（USB 直結・マイコン接続・電池機器）は、この基板1枚だけで使う。ケーブルA・B は不要。横から見た図の Raspberry Pi 側の高さは概略。</text>
+</svg>
