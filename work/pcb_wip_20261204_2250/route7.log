@@ -1,0 +1,17 @@
+static maps built in 2.6 s; grid 1301 x 1711; 113 pads already connected by hand-made copper or planes
+406 jobs: Counter({('plane', 3): 230, ('tree', 2): 63, ('tree', 1): 56, ('plane', 4): 30, ('tree', 0): 27})
+  round 0: price 30, re-routed 406 jobs, still in conflict 212, walled-in pads 3, connections 537, 35 s
+  round 1: price 52, re-routed 212 jobs, still in conflict 177, walled-in pads 3, connections 537, 59 s
+  round 2: price 82, re-routed 177 jobs, still in conflict 180, walled-in pads 3, connections 537, 89 s
+  round 3: price 124, re-routed 180 jobs, still in conflict 164, walled-in pads 3, connections 537, 120 s
+  round 4: price 183, re-routed 164 jobs, still in conflict 155, walled-in pads 3, connections 537, 154 s
+  round 5: price 266, re-routed 155 jobs, still in conflict 150, walled-in pads 3, connections 537, 187 s
+  round 6: price 382, re-routed 150 jobs, still in conflict 153, walled-in pads 3, connections 537, 220 s
+  round 7: price 544, re-routed 153 jobs, still in conflict 130, walled-in pads 3, connections 537, 255 s
+  round 8: price 771, re-routed 130 jobs, still in conflict 122, walled-in pads 3, connections 537, 291 s
+tracks 3780 (4437 mm), vias 565, connections 537, not connected pads 3, nets still in conflict 89
+  not routed: {'net': '/3 USB/VBUS_PIA', 'pad': 'J5.B9', 'at': [40.1, 78.455], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'VBUS_PC', 'pad': 'J4.B9', 'at': [27.6, 78.455], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'Net-(U4-CT)', 'pad': 'C25.1', 'at': [54.655, 51.385], 'why': 'walled in by pads / hand-made copper'}
+  in conflict: ['+1V1', '+3V3', '+3V3_MDM', '+5V', '/2 Modem and SIM/MDM_PERST#', '/2 Modem and SIM/MDM_WDIS#', '/2 Modem and SIM/USIM_CLK', '/2 Modem and SIM/USIM_DATA', '/2 Modem and SIM/USIM_PRES', '/2 Modem and SIM/USIM_RST', '/2 Modem and SIM/USIM_VDD', '/3 USB/USBPC_DM', '/3 USB/USBPC_DP', '/3 USB/USBPIA_DM', '/3 USB/USBPIA_DP', '/3 USB/USBPIC_DP', '/3 USB/USB_MODE_N', '/3 USB/VBUS_PIA', '/4 Host interface/J8_DTR', '/4 Host interface/J8_RTS', '/4 Host interface/J8_RXD', '/4 Host interface/J8_TXD', 'ADC_3V3M', 'ADC_5V', 'ADC_VIN', 'DTR_REQ', 'GND', 'I2C_SCL', 'I2C_SDA', 'INT_REQ', 'MCU_LED_IN', 'MCU_RI', 'MCU_RXD', 'MCU_TXD', 'MDM_CTS', 'MDM_DTR', 'MDM_PWR_EN', 'MDM_RI', 'MDM_RTS', 'MDM_RXD', 'MDM_TXD', 'MDM_USB_DP', 'MDM_WAKE#', 'Net-(D10-A)', 'Net-(D21-K1)', 'Net-(D21-K2)', 'Net-(D21-K3)', 'Net-(D21-K4)', 'Net-(D22-K1)', 'Net-(D22-K3)', 'Net-(D6-A)', 'Net-(J10-Pin_1)', 'Net-(J10-Pin_3)', 'Net-(Q8-G)', 'Net-(U14-CLK)', 'Net-(U14-DO(IO1))', 'Net-(U14-IO3)', 'Net-(U14-~{CS})', 'Net-(U3-EN{slash}UVLO)', 'Net-(U3-OVLO)', 'Net-(U5-1CLK)', 'Net-(U5-1DAT)', 'Net-(U5-2CLK)', 'Net-(U5-2DAT)', 'Net-(U5-2RST)', 'Net-(U8-A)', 'Net-(U8-Y)', 'Net-(U9-GPIO22)', 'Net-(U9-GPIO23)', 'Net-(U9-GPIO24)', 'Net-(U9-GPIO25)', 'Net-(U9-GPIO29_ADC3)', 'Net-(U9-RUN)', 'Net-(U9-SWCLK)', 'Net-(U9-USB_DM)', 'Net-(U9-XIN)', 'Net-(U9-XOUT)', 'P5V_OFF', 'P5V_OK', 'RST_REQ', 'SIM1_CD', 'SIM2_CD', 'SIMPRES_REQ', 'SIM_SEL', 'UART_SEL', 'USB_FORCE', 'USB_MODE_SNS', 'VBUS_PC_SNS', 'WDIS_REQ']
+done

@@ -1,0 +1,27 @@
+static maps built in 4.3 s; grid 1301 x 1711; 113 pads already connected by hand-made copper or planes
+406 jobs: Counter({('plane', 3): 224, ('tree', 2): 63, ('tree', 1): 56, ('plane', 4): 36, ('tree', 0): 27})
+  round 0: price 30, re-routed 406 jobs, still in conflict 238, walled-in pads 4, connections 536, 49 s
+  round 1: price 52, re-routed 238 jobs, still in conflict 188, walled-in pads 4, connections 536, 94 s
+  round 2: price 82, re-routed 188 jobs, still in conflict 186, walled-in pads 4, connections 536, 138 s
+  round 3: price 124, re-routed 186 jobs, still in conflict 167, walled-in pads 4, connections 536, 186 s
+  round 4: price 183, re-routed 167 jobs, still in conflict 162, walled-in pads 4, connections 536, 229 s
+  round 5: price 266, re-routed 162 jobs, still in conflict 155, walled-in pads 4, connections 536, 274 s
+  round 6: price 382, re-routed 155 jobs, still in conflict 144, walled-in pads 4, connections 536, 315 s
+  round 7: price 544, re-routed 144 jobs, still in conflict 133, walled-in pads 4, connections 536, 360 s
+  round 8: price 771, re-routed 133 jobs, still in conflict 150, walled-in pads 4, connections 536, 407 s
+  round 9: price 1089, re-routed 150 jobs, still in conflict 132, walled-in pads 4, connections 536, 463 s
+  round 10: price 1534, re-routed 132 jobs, still in conflict 137, walled-in pads 4, connections 536, 502 s
+  round 11: price 2157, re-routed 137 jobs, still in conflict 142, walled-in pads 4, connections 536, 536 s
+  round 12: price 3029, re-routed 142 jobs, still in conflict 131, walled-in pads 4, connections 536, 570 s
+  round 13: price 4250, re-routed 131 jobs, still in conflict 129, walled-in pads 4, connections 536, 602 s
+  round 14: price 5960, re-routed 129 jobs, still in conflict 131, walled-in pads 4, connections 536, 635 s
+  round 15: price 8354, re-routed 131 jobs, still in conflict 130, walled-in pads 4, connections 536, 669 s
+  round 16: price 11705, re-routed 130 jobs, still in conflict 131, walled-in pads 4, connections 536, 700 s
+  round 17: price 16397, re-routed 131 jobs, still in conflict 125, walled-in pads 4, connections 536, 734 s
+  round 18: price 22965, re-routed 125 jobs, still in conflict 126, walled-in pads 4, connections 536, 765 s
+  round 19: price 30000, re-routed 126 jobs, still in conflict 118, walled-in pads 4, connections 536, 797 s
+  round 20: price 30000, re-routed 118 jobs, still in conflict 119, walled-in pads 4, connections 536, 833 s
+  round 21: price 30000, re-routed 119 jobs, still in conflict 119, walled-in pads 4, connections 536, 864 s
+  round 22: price 30000, re-routed 119 jobs, still in conflict 126, walled-in pads 4, connections 536, 901 s
+  round 23: price 30000, re-routed 126 jobs, still in conflict 114, walled-in pads 4, connections 536, 933 s
+  round 24: price 30000, re-routed 114 jobs, still in conflict 121, walled-in pads 4, connections 536, 978 s
