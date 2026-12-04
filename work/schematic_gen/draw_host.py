@@ -6,6 +6,7 @@ def draw(c):
     # ------------------------------------------------------------ 7. UART path and J8
     T("7. UART の切替と相手マイコン用コネクタ（J8）", 12, 14)
     N("UART_SEL = Low: 相手マイコン（J8 または 40ピン）がモデムへ送信。High: 監視マイコンが送信。モデムの送信は両方に配る。", 12, 18)
+    N("モデムへ入る 3 本（RXD・CTS・DTR）は、モデムの電源（+3V3_MDM）で動く U8・U15 を通す。モデムの電源を切っている間は、相手からの電流がモデムへ流れ込まない。", 12, 21.5)
 
     # J8 on the right; pins 2..8 at y = 77..89
     c.place("J8", 228, 81)
@@ -32,29 +33,29 @@ def draw(c):
     W(r, (84, 40))
     c.label((84, 40), "MCU_RXD")
 
-    # RXD: J8 or MCU -> switch U8 -> modem
-    c.place("U8", 70, 52)
+    # RXD: J8 or MCU -> selector U8 (powered from the modem rail) -> modem
+    c.place("U8", 70, 54, mirror="y")
     W((26, 50), (41, 50))
     c.label((26, 50), "MDM_RXD", "l")
     c.tp("TP14", (32, 50))
     _, r = c.H("R56", 44, 50, left="MDM_RXD")
-    W(r, P("U8", "A"))
-    c.rise("R57", 54, 50)
-    W(P("U8", "S"), (56, 52), (56, 58), (32, 58))
-    c.label((32, 58), "UART_SEL", "l")
-    c.hang("R55", 40, 58)
-    W(P("U8", "VCC"), (58, 54), (58, 64), (50, 64))
-    c.power((50, 64), "+3V3")
-    c.hang("C47", 54, 64)
-    W(P("U8", "GND"), (70, 60))
-    c.power((70, 60), "GND")
+    W(r, P("U8", "Y"))
+    W(P("U8", "VCC"), (52, 58))
+    c.power((52, 58), "+3V3_MDM")
+    c.hang("C47", 56, 58)
+    c.power(P("U8", "GND"), "GND")
+    c.power(P("U8", "~{G}"), "GND")
     l, r = c.H("R59", 110, 50, left="HOST_TXD")
-    W(P("U8", "B1"), l)
+    W(P("U8", "A"), l)
+    c.rise("R57", 100, 50)
     W(r, (210, 50), (210, 79), P("J8", "3"))
-    W(P("U8", "B2"), (84, 52), (84, 60), (88, 60))
-    _, r = c.H("R58", 91, 60, left="MCU_TXD_R")
-    W(r, (98, 60))
-    c.label((98, 60), "MCU_TXD")
+    W(P("U8", "B"), (86, 52), (86, 58), (88, 58))
+    _, r = c.H("R58", 91, 58, left="MCU_TXD_R")
+    W(r, (98, 58))
+    c.label((98, 58), "MCU_TXD")
+    W(P("U8", "~{A}/B"), (83, 56), (83, 66), (88, 66))
+    c.label((88, 66), "UART_SEL")
+    c.hang("R55", 83, 66)
 
     # RTS
     W((26, 76), (107, 76))
@@ -62,12 +63,24 @@ def draw(c):
     _, r = c.H("R62", 110, 76, left="MDM_RTS")
     W(r, (208, 76), (208, 81), P("J8", "4"))
 
-    # CTS
+    # CTS and DTR: J8 -> buffer U15 (powered from the modem rail) -> modem
+    c.place("U15", 128, 87, mirror="y")
+    c.fields("U15", ref_at=(-15.6, -8.6), val_at=(-10.8, -6.4))
+    c.power(P("U15", "VCC"), "+3V3_MDM")
+    c.power(P("U15", "GND"), "GND")
     W((26, 86), (107, 86))
     c.label((26, 86), "MDM_CTS", "l")
-    c.hang("R64", 40, 86)
     _, r = c.H("R63", 110, 86, left="MDM_CTS")
-    W(r, (206, 86), (206, 83), P("J8", "5"))
+    W(r, P("U15", "1Y"))
+    W(P("U15", "1A"), (206, 86), (206, 83), P("J8", "5"))
+    c.hang("R64", 190, 86)
+    W((26, 94), (99, 94))
+    c.label((26, 94), "MDM_DTR", "l")
+    _, r = c.H("R67", 102, 94, left="MDM_DTR")
+    W(r, (116, 94), (116, 88), P("U15", "2Y"))
+    W(P("U15", "2A"), (140, 88), (140, 112), (210, 112), (210, 87), P("J8", "7"))
+    c.rise("R91", 180, 112)
+    c.V("C66", 124, 122)
 
     # RI
     W((26, 100), (107, 100))
@@ -78,12 +91,6 @@ def draw(c):
     _, r = c.H("R66", 77, 106, left="MDM_RI")
     W(r, (84, 106))
     c.label((84, 106), "MCU_RI")
-
-    # DTR
-    W((26, 112), (107, 112))
-    c.label((26, 112), "MDM_DTR", "l")
-    _, r = c.H("R67", 110, 112, left="MDM_DTR")
-    W(r, (210, 112), (210, 87), P("J8", "7"))
 
     # ESD array D23 between the RXD and RTS lines
     c.place("D23", 160, 60)

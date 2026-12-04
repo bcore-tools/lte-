@@ -7,13 +7,13 @@ import sys, os, csv
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from schgen import Design, Part, libsym, boxsym, remapsym, write
 
-REV = "v2"
+REV = "v3"
 DATE = "2026-12-04"
 d = Design("lte-module", "LTE module board", REV, DATE)
 
 # ------------------------------------------------------------ footprints
 FP = dict(
-    r="Resistor_SMD:R_0402_1005Metric", c="Capacitor_SMD:C_0402_1005Metric",
+    r="Resistor_SMD:R_0402_1005Metric", r0603="Resistor_SMD:R_0603_1608Metric", c="Capacitor_SMD:C_0402_1005Metric",
     c0603="Capacitor_SMD:C_0603_1608Metric", c0805="Capacitor_SMD:C_0805_2012Metric",
     c1206="Capacitor_SMD:C_1206_3216Metric", c1210="Capacitor_SMD:C_1210_3225Metric",
     c7343="Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D", celec="Capacitor_SMD:CP_Elec_6.3x5.8",
@@ -26,7 +26,7 @@ FP = dict(
     usbc="LTE:USB_C_Receptacle_Neltron_5077CR-16-SMC2", pfet="LTE:Toshiba_SOP-Advance-WF",
     efuse="LTE:Texas_RPW0010A_VQFN-HR-10_2x2mm", l7030="LTE:L_Murata_DFEG7030D", l4040="Inductor_SMD:L_Vishay_IHLP-4040",
     sim="LTE:nanoSIM_SameSky_NSIM-12-A", flash="Package_SON:Winbond_USON-8-1EP_3x2mm_P0.5mm_EP0.2x1.6mm",
-    pcie="Connector_PCBEdge:BUS_PCI_Express_Mini", latch="Connector_PCBEdge:JAE_MM60-EZH059-Bx_BUS_PCI_Express_Holder",
+    pcie="Connector_PCBEdge:BUS_PCI_Express_Mini", spacer="Mounting_Wuerth:Mounting_Wuerth_WA-SMSI-M2_H3mm_9774030243",
 )
 # pin types for the custom symbols (used by the ERC)
 PI, PO, IN, OUT, BI, OC, PA = "power_in", "power_out", "input", "output", "bidirectional", "open_collector", "passive"
@@ -53,6 +53,12 @@ S_SIMSW = boxsym("FSA2567MPX",
                  [("16", "VSIM"), ("4", "RST"), ("8", "CLK"), ("12", "DAT"), None, ("2", "Sel", IN), ("14", "VCC", PI), ("10", "NC")],
                  [("1", "1VSIM"), ("5", "1RST"), ("9", "1CLK"), ("13", "1DAT"), ("15", "2VSIM"), ("3", "2RST"), ("7", "2CLK"), ("11", "2DAT")],
                  bottom=[("6", "GND", PI), ("17", "EP")], width=20)
+S_MUX = boxsym("SN74LVC2G157", [("1", "A", IN), ("2", "B", IN), None, ("6", "~{A}/B", IN), ("7", "~{G}", IN)],
+               [("5", "Y", OUT), None, ("3", "~{Y}", OUT), None, ("8", "VCC", PI)], bottom=[("4", "GND", PI)])
+S_BUF2 = boxsym("SN74LVC2G34", [("1", "1A", IN), ("3", "2A", IN)], [("6", "1Y", OUT), ("4", "2Y", OUT)],
+                top=[("5", "VCC", PI)], bottom=[("2", "GND", PI)], width=14)
+S_SMT = boxsym("SN74LVC1G17", [("2", "A", IN), ("1", "NC")], [("4", "Y", OUT), None],
+               top=[("5", "VCC", PI)], bottom=[("3", "GND", PI)], width=14)
 S_3157 = boxsym("TC7SB3157CFU", [("4", "A"), ("6", "S", IN), ("5", "VCC", PI)], [("3", "B1"), ("1", "B2"), None],
                 bottom=[("2", "GND", PI)])
 S_ESD5 = boxsym("DF5A6.8LJE", [("1", "K1"), ("3", "K2")], [("4", "K3"), ("5", "K4")], bottom=[("2", "A")], ref="D", width=12)
@@ -157,7 +163,7 @@ at("Q1", "XPH4R714MC", S_PFET, {"D": "VIN_F", "S": "VIN_P", "G": "Q1_G"}, 121.92
 flow(45.72, 68.58, cols=2)
 FUSE("5A slow", "VIN_RAW", "VIN_F", mpn="Littelfuse 0452005.MRL (NANO2 Slo-Blo, 5 A, 125 V)",
      note="ratings from distributor listings (maker site refused automated access)")
-R("100k", "Q1_G", "GND")
+R("10k", "Q1_G", "GND", note="fast gate discharge (10k x Ciss 5.6 nF = 56 us) so that Q1 stays off at a reverse hot-plug")
 DZ("12V", "VIN_P", "Q1_G", mpn="onsemi MM3Z12VT1G", note="limits Q1 Vgs (abs max -20 V)")
 DZ("SMBJ20A", "VIN_P", "GND", fp=FP["smb"], mpn="SMBJ20A (unidirectional TVS, 600 W)", note="stand-off 20 V, clamp 32.4 V max")
 CP("47u 35V", "VIN_P", "GND", fp=FP["celec"], mpn="Panasonic EEE-FP1V470AP (6.3 x 5.8 mm) or equivalent",
@@ -188,13 +194,13 @@ C("220n 50V", "VIN_P", "GND", fp=FP["c0603"])
 R("100k", "VIN_P", "BB_EN")
 R("18k", "BB_EN", "GND")
 R("100k", "P5V_OFF", "GND")
-C("1u", "BB_VCC", "GND", fp=FP["c0603"])
-C("100n", "BB_BOOT", "BB_SW", fp=FP["c0603"])
+C("1u 25V", "BB_VCC", "GND", fp=FP["c0603"], note="16 V or more (LMR33640 9.2.2.7)")
+C("100n 25V", "BB_BOOT", "BB_SW", fp=FP["c0603"], note="10 V or more (LMR33640 9.2.2.6)")
 L("6.8uH", "BB_SW", "+5V2", fp=FP["l4040"], mpn="Vishay IHLP4040DZER6R8M01 (10 x 10 x 4 mm)",
   note="Isat must be >= 6.2 A (ISC max of LMR33640). Ratings from distributor listings")
 R("100k", "+5V2", "BB_FB")
 R("23.7k", "BB_FB", "GND")
-R("100k", "+3V3", "P5V_OK")
+R("22k", "+5V2", "P5V_OK", note="pull-up from +5V2 (not +3V3): PG of U2 must not exceed VIN + 0.3 V; 22k/33k gives 3.13 V")
 for _ in range(4):
     C("22u 16V", "+5V2", "GND", fp=FP["c1210"], note="X7R 1210 (same as TI EVM SNVU664): less capacitance loss under DC bias")
 R("100k", "+5V2", "EF_EN")
@@ -202,9 +208,9 @@ R("39k", "EF_EN", "GND")
 R("100k", "+5V2", "EF_OV")
 R("24.9k", "EF_OV", "GND", note="output cut above about 6.0 V")
 R("620R", "EF_ILM", "GND", note="current limit about 5.4 A (3334 / R)")
-C("2.2n", "EF_DVDT", "GND", note="output slew about 0.9 V/ms")
+C("2.2n 50V", "EF_DVDT", "GND", note="output slew about 0.9 V/ms. Rating >= VIN + 5 V (TPS25947 6.3)")
 C("22u 16V", "+5V", "GND", fp=FP["c1210"], note="X7R 1210")
-C("100n", "+5V", "GND")
+C("100n 25V", "+5V", "GND")
 R("10k", "+5V", "ADC_5V")
 R("10k", "ADC_5V", "GND")
 C("100n", "ADC_5V", "GND")
@@ -226,16 +232,16 @@ C("10u 50V", "VA_IN", "GND", fp=FP["c1210"])
 C("10u 50V", "VA_IN", "GND", fp=FP["c1210"])
 C("220n 50V", "VA_IN", "GND", fp=FP["c0603"])
 R("100k", "VA_IN", "BA_EN")
-C("1u", "BA_VCC", "GND", fp=FP["c0603"])
-C("100n", "BA_BOOT", "BA_SW", fp=FP["c0603"])
+C("1u 25V", "BA_VCC", "GND", fp=FP["c0603"], note="16 V or more (LMR33630 9.2.2.8)")
+C("100n 25V", "BA_BOOT", "BA_SW", fp=FP["c0603"], note="10 V or more")
 L("4.7uH", "BA_SW", "+3V3", fp=FP["l7030"], mpn="Murata DFEG7030D-4R7M=P3 (7.0 x 6.6 x 3.0 mm)",
   note="Isat 4.2 A min / 5.6 A typ (Murata spec J(E)TE243C-9124-01); LMR33630 ILIMIT max 4.1 A")
 R("100k", "+3V3", "BA_FB")
-R("43.2k", "BA_FB", "GND")
+R("42.2k", "BA_FB", "GND", note="3.37 V (3.27-3.47 V): margin for the modem minimum 3.0 V at 2 A bursts")
 for _ in range(4):
     C("22u 16V", "+3V3", "GND", fp=FP["c1206"])
 R("10k", "+3V3", "MDM_PWR_EN", note="modem power is on by default")
-C("4.7n", "LS_CT", "GND", note="rise time about 5 ms")
+C("4.7n 50V", "LS_CT", "GND", note="rise time about 5 ms. Rating >= 30 V required (TPS22975 9.3.1)")
 R("10k", "+3V3_MDM", "ADC_3V3M")
 R("10k", "ADC_3V3M", "GND")
 C("100n", "ADC_3V3M", "GND")
@@ -263,7 +269,7 @@ pc["MP"] = "GND"            # hold-down tabs of the socket (two pads "MP" in the
 pc.update({"1": "MDM_WAKE#", "8": "USIM_VDD", "10": "USIM_DATA", "12": "USIM_CLK", "14": "USIM_RST",
            "44": "USIM_PRES", "11": "MDM_RXD", "13": "MDM_TXD", "23": "MDM_CTS", "25": "MDM_RTS", "17": "MDM_RI",
            "31": "MDM_DTR", "20": "MDM_WDIS#", "22": "MDM_PERST#", "42": "MDM_LED#", "36": "MDM_USB_DM",
-           "38": "MDM_USB_DP", "24": "MDM_P24", "16": "MDM_P16", "6": "MDM_P6"})
+           "38": "MDM_USB_DP", "24": "MDM_P24"})   # 6 (NC) and 16 (RESERVED) stay open, as Quectel asks
 at("J1", "mini PCIe 52P", S_PCIE, pc, 71.12, 76.2, fp=FP["pcie"], mpn="JAE MM60-52B1-E1-R650 (candidate)",
    note="land pattern: KiCad library (PCI Express Mini Card spec rev 1.2). Maker drawing not obtained")
 flow(45.72, 129.54, cols=2)
@@ -274,7 +280,7 @@ C("100n", "+3V3_MDM", "GND")
 C("33p", "+3V3_MDM", "GND")
 C("10p", "+3V3_MDM", "GND")
 R("0R", "MDM_P24", "+3V3_MDM", dnp=True, note="fit only for cards that need 3.3 V on pin 24")
-R("100k", "+3V3", "MDM_WAKE#")
+R("10k", "+3V3", "MDM_WAKE#", note="10k: stays high against the RP2040 reset pull-down (50-80k)")
 R("470R", "+3V3_MDM", "LED_NET_A")
 LED("green", "MDM_LED#", "LED_NET_A", note="network status (LED_WWAN#)")
 R("100k", "+3V3_MDM", "MDM_LED#")
@@ -282,12 +288,14 @@ R("100k", "RST_REQ", "GND")
 R("100k", "WDIS_REQ", "GND")
 R("100k", "DTR_REQ", "GND")
 R("100k", "SIMPRES_REQ", "GND")
-TP("MDM_P6", 20.32, 205.74, "pin6")
-TP("MDM_P16", 35.56, 205.74, "pin16")
+auto("TP")      # TP8 is now on the power sheet (+5V2)
+auto("TP")      # TP9 is now on the power sheet (VA_IN)
 TP("MDM_PERST#", 50.8, 205.74, "PERST#")
 TP("MDM_WDIS#", 66.04, 205.74, "W_DIS#")
-at("H5", "card latch", S_LATCH, {"MP": "GND"}, 106.68, 208.28, fp=FP["latch"], mpn="JAE MM60-EZH059-B5 (candidate)",
-   note="footprint: KiCad library. Maker drawing not obtained; position against the socket to be checked")
+for _h, _x in (("H5", 106.68), ("H6", 121.92)):
+    at(_h, "M2 spacer", S_H, {"1": "GND"}, _x, 208.28, fp=FP["spacer"],
+       mpn="Wurth 9774030243R (WA-SMSI, M2, height 3.0 mm - provisional)",
+       note="card fixing at the two card holes (M2 screw). Height to be fixed after measuring the socket; same footprint for all heights")
 note("制御線はトランジスタで Low に引く（マイコンの端子は直接つながない）", 15, 243)
 Qn("RST_REQ", "MDM_PERST#", 40.64, 264.16)
 Qn("WDIS_REQ", "MDM_WDIS#", 83.82, 264.16)
@@ -321,7 +329,7 @@ for k, (jx, jy) in zip((1, 2), ((246.38, 104.14), (246.38, 198.12))):
     C("33p", f"{s}_CLK_C", "GND")
     C("33p", f"{s}_DAT_C", "GND")
     C("100n", f"{s}_VDD", "GND")
-    R("100k", "+3V3", f"{s}_CD")
+    R("10k", "+3V3", f"{s}_CD", note="10k: stays high against the RP2040 reset pull-down")
 
 # ============================================================ sheet 3: USB
 sh = d.sheet("usb", "3 USB")
@@ -357,14 +365,14 @@ at("U7", "TC7USB40MU", S_USW, {"D+": "USBPC_DP", "D-": "USBPC_DM", "S": "GND", "
                                "1D+": "USBPIC_DP", "1D-": "USBPIC_DM", "2D+": None, "2D-": None,
                                "VCC": "+3V3", "GND": "GND"},
    246.38, 121.92, fp="Package_DFN_QFN:UQFN-10_1.4x1.8mm_P0.4mm", mpn="Toshiba TC7USB40MU", note="OE#=H: off")
-Qn("USB_FORCE", "USB_MODE", 325.12, 66.04)
+Qn("USB_FORCE", "USB_MODE_RC", 325.12, 66.04)
 Qn("USB_MODE", "USB_MODE_N", 370.84, 66.04)
 flow(215.9, 162.56, cols=3, colw=66.04)
 C("100n", "+3V3", "GND")
 C("100n", "+3V3", "GND")
-R("10k", "VBUS_PIA", "USB_MODE")
-R("15k", "USB_MODE", "GND")
-C("100n", "USB_MODE", "GND")
+R("10k", "VBUS_PIA", "USB_MODE_RC")
+R("15k", "USB_MODE_RC", "GND")
+C("100n", "USB_MODE_RC", "GND")
 R("10k", "+3V3", "USB_MODE_N")
 R("100k", "USB_FORCE", "GND")
 R("10k", "USB_MODE", "USB_MODE_SNS", note="to MCU")
@@ -374,7 +382,7 @@ R("5.1k", "USBPIA_CC1", "GND")
 R("5.1k", "USBPIA_CC2", "GND")
 R("5.1k", "USBPIC_CC1", "GND", dnp=True, note="decide after the Raspberry Pi test")
 R("5.1k", "USBPIC_CC2", "GND", dnp=True, note="decide after the Raspberry Pi test")
-C("1u", "VBUS_PC", "GND", fp=FP["c0603"])
+C("1u 25V", "VBUS_PC", "GND", fp=FP["c0603"])
 R("10k", "VBUS_PC", "VBUS_PC_SNS")
 R("15k", "VBUS_PC_SNS", "GND")
 C("100n", "VBUS_PC_SNS", "GND")
@@ -384,8 +392,11 @@ sh = d.sheet("host", "4 Host interface")
 use(sh)
 title("7. UART の切替と相手マイコン用コネクタ（J8）", 15, 18)
 note("UART_SEL = Low: 相手マイコン（J8 または 40ピン）がモデムへ送信。High: 監視マイコンが送信。モデムの送信は両方に配る。", 15, 23)
-at("U8", "TC7SB3157CFU", S_3157, {"A": "MDM_RXD_SW", "S": "UART_SEL", "VCC": "+3V3", "B1": "HOST_TXD", "B2": "MCU_TXD_R", "GND": "GND"},
-   60.96, 43.18, fp="Package_TO_SOT_SMD:SOT-363_SC-70-6", mpn="Toshiba TC7SB3157CFU", note="S=L: A=B1, S=H: A=B2")
+note("モデムへ入る 3 本（RXD・CTS・DTR）は、モデムの電源（+3V3_MDM）で動くバッファを通す。電源を切っている間は相手からの電流が流れ込まない。", 15, 27.5)
+at("U8", "SN74LVC2G157", S_MUX, {"A": "HOST_TXD", "B": "MCU_TXD_R", "~{A}/B": "UART_SEL", "~{G}": "GND", "Y": "MDM_RXD_SW",
+                                 "~{Y}": None, "VCC": "+3V3_MDM", "GND": "GND"},
+   60.96, 43.18, fp="Package_SO:VSSOP-8_2.3x2mm_P0.5mm", mpn="TI SN74LVC2G157DCUR",
+   note="A/B=L: Y=A (host), H: Y=B (MCU). Powered from the modem rail; inputs are cut off when the rail is off (Ioff)")
 at("J8", "BM08B-GHS-TBT", conn(8), {"Pin_1": "GND", "Pin_2": "J8_TXD", "Pin_3": "J8_RXD", "Pin_4": "J8_RTS", "Pin_5": "J8_CTS",
                                     "Pin_6": "J8_RI", "Pin_7": "J8_DTR", "Pin_8": "J8_3V3", "MountPin": "GND"},
    152.4, 45.72, fp="Connector_JST:JST_GH_BM08B-GHS-TBT_1x08-1MP_P1.25mm_Vertical", mpn="JST BM08B-GHS-TBT",
@@ -395,20 +406,20 @@ at("D23", "DF5A6.8LJE", S_ESD5, {"K1": "J8_TXD", "K2": "J8_RXD", "K3": "J8_RTS",
 at("D24", "DF5A6.8LJE", S_ESD5, {"K1": "J8_RI", "K2": "J8_DTR", "K3": "J8_3V3", "K4": "PI_INT#", "A": "GND"},
    213.36, 73.66, fp="Package_TO_SOT_SMD:SOT-553", mpn="Toshiba DF5A6.8LJE")
 flow(45.72, 96.52, cols=3)
-C("100n", "+3V3", "GND")
+C("100n", "+3V3_MDM", "GND")
 R("100k", "UART_SEL", "GND", note="host by default")
 R("1k", "MDM_RXD_SW", "MDM_RXD")
-R("100k", "+3V3_MDM", "MDM_RXD_SW", note="idle high when no host is connected")
+R("100k", "+3V3_MDM", "HOST_TXD", note="idle high when no host is connected")
 R("100R", "MCU_TXD", "MCU_TXD_R")
 R("100R", "J8_RXD", "HOST_TXD")
-R("100R", "MDM_TXD", "J8_TXD")
+R("1k", "MDM_TXD", "J8_TXD", note="1k: limits the current into a host that is switched off")
 R("1k", "MDM_TXD", "MCU_RXD")
-R("100R", "MDM_RTS", "J8_RTS")
-R("1k", "J8_CTS", "MDM_CTS")
-R("100k", "MDM_CTS", "GND")
-R("100R", "MDM_RI", "J8_RI")
+R("1k", "MDM_RTS", "J8_RTS")
+R("1k", "CTS_B", "MDM_CTS")
+R("100k", "J8_CTS", "GND", note="CTS low (host ready) when no host is connected")
+R("1k", "MDM_RI", "J8_RI")
 R("1k", "MDM_RI", "MCU_RI")
-R("1k", "J8_DTR", "MDM_DTR")
+R("1k", "DTR_B", "MDM_DTR")
 R("220R", "+3V3", "J8_3V3", note="3.3 V reference, small current only. 220R keeps a short to GND at 50 mW (0402 rating 63 mW)")
 R("100k", "MDM_LED#", "MCU_LED_IN")
 TP("MDM_TXD", 259.08, 40.64, "MDM_TXD")
@@ -428,7 +439,7 @@ at("J9", "BM04B-SRSS-TB", conn(4), {"Pin_1": "GND", "Pin_2": "J9_3V3", "Pin_3": 
    note="Qwiic order: GND, 3.3V, SDA, SCL")
 at("U13", "24LC32", libsym("Memory_EEPROM:24LC32"), {"A0": "GND", "A1": "GND", "A2": "GND", "GND": "GND", "SDA": "ID_SD",
                                                      "SCL": "ID_SC", "WP": "ID_WP", "VCC": "+3V3_PI"},
-   223.52, 215.9, fp="Package_SO:SOIC-8_3.9x4.9mm_P1.27mm", mpn="24LC32 / CAT24C32", dnp=True, note="HAT+ ID EEPROM, pads only")
+   223.52, 215.9, fp="Package_SO:SOIC-8_3.9x4.9mm_P1.27mm", mpn="onsemi CAT24C32 (the part the HAT+ specification recommends)", dnp=True, note="HAT+ ID EEPROM, pads only")
 Qn("INT_REQ", "PI_INT#", 299.72, 195.58)
 flow(119.38, 238.76, cols=4, colw=71.12)
 SJ("PI_TXD", "J8_RXD", note="close to let the Raspberry Pi send to the modem")
@@ -498,6 +509,30 @@ TP("RUN", 360.68, 43.18, "RUN")
 TP("MCU_USB_DP_R", 335.28, 76.2, "USB_DP")
 TP("MCU_USB_DM_R", 347.98, 76.2, "USB_DM")
 TP("GP29", 360.68, 76.2, "GP29")
+
+# ------------------------------------------------------------ additions of v3 (review results)
+_sheet = {x.name: x for x in d.sheets}
+use(_sheet["power"]); flow(300, 150, cols=1)
+R("33k", "P5V_OK", "GND", note="lower half of the P5V_OK divider")
+R("1k", "+5V", "GND", note="bleeder: leakage of D4 must not lift +5V when no Raspberry Pi is fitted")
+C("47p", "+3V3", "BA_FB", dnp=True, note="feed-forward capacitor pad (LMR33630 9.2.2.9); fit only if the load-step test asks for it")
+at("TP8", "+5V2", S_TP, {"1": "+5V2"}, 300, 200, fp=FP["tp"])
+at("TP9", "VA_IN", S_TP, {"1": "VA_IN"}, 310, 200, fp=FP["tp"])
+TP("P5V_OK", 320, 200, "P5V_OK")
+use(_sheet["usb"]); flow(300, 200, cols=1)
+R("470R", "VBUS_PC", "GND", fp=FP["r0603"], note="bleeder: leakage of D5 must not look like a connected PC. 59 mW at 5.25 V")
+at("U16", "SN74LVC1G17", S_SMT, {"A": "USB_MODE_RC", "Y": "USB_MODE", "NC": None, "VCC": "+3V3", "GND": "GND"}, 320, 220,
+   fp="Package_TO_SOT_SMD:SOT-353_SC-70-5", mpn="TI SN74LVC1G17DCKR",
+   note="Schmitt buffer: the RC-filtered mode signal is slow (0.6 ms); TC7USB40MU asks for 10 ns/V or faster")
+C("100n", "+3V3", "GND")
+use(_sheet["host"]); flow(300, 100, cols=1)
+at("U15", "SN74LVC2G34", S_BUF2, {"1A": "J8_CTS", "1Y": "CTS_B", "2A": "J8_DTR", "2Y": "DTR_B", "VCC": "+3V3_MDM", "GND": "GND"},
+   320, 120, fp="Package_TO_SOT_SMD:SOT-363_SC-70-6", mpn="TI SN74LVC2G34DCKR",
+   note="buffers CTS and DTR into the modem; powered from the modem rail (Ioff)")
+C("100n", "+3V3_MDM", "GND")
+R("100k", "+3V3_MDM", "J8_DTR", note="DTR high when no host is connected (same as the modem default)")
+use(_sheet["mcu"]); flow(300, 100, cols=1)
+R("10k", "+3V3", "RUN", note="external pull-up on RUN (next to an LTE transmitter)")
 
 d.root_texts = [
     ("LTE モジュール基板 回路図 " + REV, 30, 24, 3.0, True),

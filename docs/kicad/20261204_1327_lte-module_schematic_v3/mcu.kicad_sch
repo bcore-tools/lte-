@@ -1,0 +1,9967 @@
+(kicad_sch
+  (version 20230121)
+  (generator eeschema)
+  (uuid 807d20e8-fdd2-5bb8-8b2e-a8c024ece304)
+  (paper "A3")
+  (title_block
+    (title "LTE module board - 5 Supervisor MCU")
+    (date "2026-12-04")
+    (rev "v3")
+  )
+  (lib_symbols
+    (symbol "LTE:RP2040"
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at 17.78 45.72 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "RP2040"
+        (at 17.78 43.18 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" "Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "Datasheet" "https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "ki_keywords" "RP2040 ARM Cortex-M0+ USB"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "ki_description" "A microcontroller by Raspberry Pi"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "ki_fp_filters" "QFN*1EP*7x7mm?P0.4mm*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (symbol "RP2040_0_1"
+        (rectangle
+          (start -21.59 41.91)
+          (end 21.59 -41.91)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+      )
+      (symbol "RP2040_1_1"
+        (pin power_in line
+          (at 2.54 45.72 270)
+          (length 3.81)
+          (name "IOVDD"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 2.54 45.72 270)
+          (length 3.81)
+          hide
+          (name "IOVDD"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "10"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 25.4 17.78 180)
+          (length 3.81)
+          (name "GPIO8"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "11"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 25.4 15.24 180)
+          (length 3.81)
+          (name "GPIO9"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "12"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 25.4 12.7 180)
+          (length 3.81)
+          (name "GPIO10"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "13"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 25.4 10.16 180)
+          (length 3.81)
+          (name "GPIO11"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "14"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 25.4 7.62 180)
+          (length 3.81)
+          (name "GPIO12"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "15"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 25.4 5.08 180)
+          (length 3.81)
+          (name "GPIO13"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "16"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 25.4 2.54 180)
+          (length 3.81)
+          (name "GPIO14"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "17"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 25.4 0 180)
+          (length 3.81)
+          (name "GPIO15"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "18"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin input line
+          (at -25.4 -38.1 0)
+          (length 3.81)
+          (name "TESTEN"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "19"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 25.4 38.1 180)
+          (length 3.81)
+          (name "GPIO0"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin input line
+          (at -25.4 -7.62 0)
+          (length 3.81)
+          (name "XIN"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "20"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -25.4 -17.78 0)
+          (length 3.81)
+          (name "XOUT"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "21"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 2.54 45.72 270)
+          (length 3.81)
+          hide
+          (name "IOVDD"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "22"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin power_in line
+          (at -2.54 45.72 270)
+          (length 3.81)
+          (name "DVDD"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "23"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin input line
+          (at -25.4 -27.94 0)
+          (length 3.81)
+          (name "SWCLK"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "24"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at -25.4 -30.48 0)
+          (length 3.81)
+          (name "SWD"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "25"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin input line
+          (at -25.4 38.1 0)
+          (length 3.81)
+          (name "RUN"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "26"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 25.4 -2.54 180)
+          (length 3.81)
+          (name "GPIO16"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "27"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 25.4 -5.08 180)
+          (length 3.81)
+          (name "GPIO17"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "28"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 25.4 -7.62 180)
+          (length 3.81)
+          (name "GPIO18"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "29"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 25.4 35.56 180)
+          (length 3.81)
+          (name "GPIO1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 25.4 -10.16 180)
+          (length 3.81)
+          (name "GPIO19"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "30"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 25.4 -12.7 180)
+          (length 3.81)
+          (name "GPIO20"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "31"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 25.4 -15.24 180)
+          (length 3.81)
+          (name "GPIO21"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "32"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 2.54 45.72 270)
+          (length 3.81)
+          hide
+          (name "IOVDD"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "33"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 25.4 -17.78 180)
+          (length 3.81)
+          (name "GPIO22"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "34"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 25.4 -20.32 180)
+          (length 3.81)
+          (name "GPIO23"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "35"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 25.4 -22.86 180)
+          (length 3.81)
+          (name "GPIO24"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "36"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 25.4 -25.4 180)
+          (length 3.81)
+          (name "GPIO25"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "37"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 25.4 -30.48 180)
+          (length 3.81)
+          (name "GPIO26_ADC0"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "38"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 25.4 -33.02 180)
+          (length 3.81)
+          (name "GPIO27_ADC1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "39"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 25.4 33.02 180)
+          (length 3.81)
+          (name "GPIO2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 25.4 -35.56 180)
+          (length 3.81)
+          (name "GPIO28_ADC2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "40"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 25.4 -38.1 180)
+          (length 3.81)
+          (name "GPIO29_ADC3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "41"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 2.54 45.72 270)
+          (length 3.81)
+          hide
+          (name "IOVDD"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "42"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin power_in line
+          (at 7.62 45.72 270)
+          (length 3.81)
+          (name "ADC_AVDD"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "43"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin power_in line
+          (at 10.16 45.72 270)
+          (length 3.81)
+          (name "VREG_IN"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "44"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin power_out line
+          (at -5.08 45.72 270)
+          (length 3.81)
+          (name "VREG_VOUT"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "45"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at -25.4 27.94 0)
+          (length 3.81)
+          (name "USB_DM"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "46"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at -25.4 30.48 0)
+          (length 3.81)
+          (name "USB_DP"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "47"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin power_in line
+          (at 5.08 45.72 270)
+          (length 3.81)
+          (name "USB_VDD"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "48"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 2.54 45.72 270)
+          (length 3.81)
+          hide
+          (name "IOVDD"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "49"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 25.4 30.48 180)
+          (length 3.81)
+          (name "GPIO3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "5"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -2.54 45.72 270)
+          (length 3.81)
+          hide
+          (name "DVDD"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "50"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at -25.4 7.62 0)
+          (length 3.81)
+          (name "QSPI_SD3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "51"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin output line
+          (at -25.4 5.08 0)
+          (length 3.81)
+          (name "QSPI_SCLK"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "52"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at -25.4 15.24 0)
+          (length 3.81)
+          (name "QSPI_SD0"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "53"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at -25.4 10.16 0)
+          (length 3.81)
+          (name "QSPI_SD2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "54"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at -25.4 12.7 0)
+          (length 3.81)
+          (name "QSPI_SD1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "55"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at -25.4 20.32 0)
+          (length 3.81)
+          (name "QSPI_SS"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "56"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin power_in line
+          (at 0 -45.72 90)
+          (length 3.81)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "57"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 25.4 27.94 180)
+          (length 3.81)
+          (name "GPIO4"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "6"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 25.4 25.4 180)
+          (length 3.81)
+          (name "GPIO5"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "7"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 25.4 22.86 180)
+          (length 3.81)
+          (name "GPIO6"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "8"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 25.4 20.32 180)
+          (length 3.81)
+          (name "GPIO7"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "9"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol "LTE:W25Q16JVUXIQ"
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at -10.16 11.43 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left bottom)
+        )
+      )
+      (property "Value" "W25Q16JVUXIQ"
+        (at -3.76 11.43 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left bottom)
+        )
+      )
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (symbol "W25Q16JVUXIQ_0_1"
+        (rectangle
+          (start -10.16 10.16)
+          (end 10.16 -10.16)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+      )
+      (symbol "W25Q16JVUXIQ_1_1"
+        (pin input line
+          (at -12.7 6.35 0)
+          (length 2.54)
+          (name "~{CS}"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin input line
+          (at -12.7 3.81 0)
+          (length 2.54)
+          (name "CLK"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "6"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at -12.7 1.27 0)
+          (length 2.54)
+          (name "DI(IO0)"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "5"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at -12.7 -1.27 0)
+          (length 2.54)
+          (name "DO(IO1)"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at -12.7 -3.81 0)
+          (length 2.54)
+          (name "IO2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at -12.7 -6.35 0)
+          (length 2.54)
+          (name "IO3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "7"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin power_in line
+          (at 12.7 6.35 180)
+          (length 2.54)
+          (name "VCC"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "8"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin power_in line
+          (at 0 -12.7 90)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 0 -12.7 90)
+          (length 2.54)
+          hide
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "9"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol "LTE:Crystal_GND24"
+      (pin_names
+        (offset 1.016)
+        hide
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "Y"
+        (at 3.175 5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left)
+        )
+      )
+      (property "Value" "Crystal_GND24"
+        (at 3.175 3.175 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left)
+        )
+      )
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "ki_keywords" "quartz ceramic resonator oscillator"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "ki_description" "Four pin crystal, GND on pins 2 and 4"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "ki_fp_filters" "Crystal*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (symbol "Crystal_GND24_0_1"
+        (rectangle
+          (start -1.143 2.54)
+          (end 1.143 -2.54)
+          (stroke
+            (width 0.3048)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy -2.54 0)
+            (xy -2.032 0)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy -2.032 -1.27)
+            (xy -2.032 1.27)
+          )
+          (stroke
+            (width 0.508)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0 -3.81)
+            (xy 0 -3.556)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0 3.556)
+            (xy 0 3.81)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 2.032 -1.27)
+            (xy 2.032 1.27)
+          )
+          (stroke
+            (width 0.508)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 2.032 0)
+            (xy 2.54 0)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy -2.54 -2.286)
+            (xy -2.54 -3.556)
+            (xy 2.54 -3.556)
+            (xy 2.54 -2.286)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy -2.54 2.286)
+            (xy -2.54 3.556)
+            (xy 2.54 3.556)
+            (xy 2.54 2.286)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol "Crystal_GND24_1_1"
+        (pin passive line
+          (at -3.81 0 0)
+          (length 1.27)
+          (name "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 0 5.08 270)
+          (length 1.27)
+          (name "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 3.81 0 180)
+          (length 1.27)
+          (name "3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 0 -5.08 90)
+          (length 1.27)
+          (name "4"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol "LTE:Conn_01x03_MountingPin"
+      (pin_names
+        (offset 1.016)
+        hide
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "J"
+        (at 0 5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "Conn_01x03_MountingPin"
+        (at 1.27 -5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left)
+        )
+      )
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "ki_keywords" "connector"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "ki_description" "Generic connectable mounting pin connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "ki_fp_filters" "Connector*:*_1x??-1MP*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (symbol "Conn_01x03_MountingPin_1_1"
+        (rectangle
+          (start -1.27 -2.413)
+          (end 0 -2.667)
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start -1.27 0.127)
+          (end 0 -0.127)
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start -1.27 2.667)
+          (end 0 2.413)
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start -1.27 3.81)
+          (end 1.27 -3.81)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+        (polyline
+          (pts
+            (xy -1.016 -4.572)
+            (xy 1.016 -4.572)
+          )
+          (stroke
+            (width 0.1524)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (text "Mounting"
+          (at 0 -4.191 0)
+          (effects
+            (font
+              (size 0.381 0.381)
+            )
+          )
+        )
+        (pin passive line
+          (at -5.08 2.54 0)
+          (length 3.81)
+          (name "Pin_1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -5.08 0 0)
+          (length 3.81)
+          (name "Pin_2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -5.08 -2.54 0)
+          (length 3.81)
+          (name "Pin_3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 0 -7.62 90)
+          (length 3.048)
+          (name "MountPin"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "MP"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol "LTE:R"
+      (pin_numbers hide)
+      (pin_names
+        (offset 0)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 2.032 0 90)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "R"
+        (at 0 0 90)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" ""
+        (at -1.778 0 90)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "ki_keywords" "R res resistor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "ki_description" "Resistor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "ki_fp_filters" "R_*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (symbol "R_0_1"
+        (rectangle
+          (start -1.016 -2.54)
+          (end 1.016 2.54)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol "R_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 1.27)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 1.27)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol "LTE:C"
+      (pin_numbers hide)
+      (pin_names
+        (offset 0.254)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C"
+        (at 0.635 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left)
+        )
+      )
+      (property "Value" "C"
+        (at 0.635 -2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left)
+        )
+      )
+      (property "Footprint" ""
+        (at 0.9652 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "ki_keywords" "cap capacitor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "ki_description" "Unpolarized capacitor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "ki_fp_filters" "C_*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (symbol "C_0_1"
+        (polyline
+          (pts
+            (xy -2.032 -0.762)
+            (xy 2.032 -0.762)
+          )
+          (stroke
+            (width 0.508)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy -2.032 0.762)
+            (xy 2.032 0.762)
+          )
+          (stroke
+            (width 0.508)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol "C_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 2.794)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 2.794)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol "LTE:LED"
+      (pin_numbers hide)
+      (pin_names
+        (offset 1.016)
+        hide
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "D"
+        (at 0 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "LED"
+        (at 0 -2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "ki_keywords" "LED diode"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "ki_description" "Light emitting diode"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (symbol "LED_0_1"
+        (polyline
+          (pts
+            (xy -1.27 -1.27)
+            (xy -1.27 1.27)
+          )
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy -1.27 0)
+            (xy 1.27 0)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 1.27 -1.27)
+            (xy 1.27 1.27)
+            (xy -1.27 0)
+            (xy 1.27 -1.27)
+          )
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy -3.048 -0.762)
+            (xy -4.572 -2.286)
+            (xy -3.81 -2.286)
+            (xy -4.572 -2.286)
+            (xy -4.572 -1.524)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy -1.778 -0.762)
+            (xy -3.302 -2.286)
+            (xy -2.54 -2.286)
+            (xy -3.302 -2.286)
+            (xy -3.302 -1.524)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol "LED_1_1"
+        (pin passive line
+          (at -3.81 0 0)
+          (length 2.54)
+          (name "K"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 3.81 0 180)
+          (length 2.54)
+          (name "A"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol "LTE:SW_Push"
+      (pin_numbers hide)
+      (pin_names
+        (offset 1.016)
+        hide
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "SW"
+        (at 1.27 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left)
+        )
+      )
+      (property "Value" "SW_Push"
+        (at 0 -1.524 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" ""
+        (at 0 5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "Datasheet" "~"
+        (at 0 5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "ki_keywords" "switch normally-open pushbutton push-button"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "ki_description" "Push button switch, generic, two pins"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (symbol "SW_Push_0_1"
+        (circle
+          (center -2.032 0)
+          (radius 0.508)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0 1.27)
+            (xy 0 3.048)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 2.54 1.27)
+            (xy -2.54 1.27)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (circle
+          (center 2.032 0)
+          (radius 0.508)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (pin passive line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 5.08 0 180)
+          (length 2.54)
+          (name "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol "LTE:TestPoint"
+      (pin_numbers hide)
+      (pin_names
+        (offset 0.762)
+        hide
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "TP"
+        (at 0 6.858 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "TestPoint"
+        (at 0 5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" ""
+        (at 5.08 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "Datasheet" "~"
+        (at 5.08 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "ki_keywords" "test point tp"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "ki_description" "test point"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "ki_fp_filters" "Pin* Test*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (symbol "TestPoint_0_1"
+        (circle
+          (center 0 3.302)
+          (radius 0.762)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol "TestPoint_1_1"
+        (pin passive line
+          (at 0 0 90)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol "LTE:+1V1"
+      (power)
+      (pin_names
+        (offset 0)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "#PWR"
+        (at 0 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "Value" "+1V1"
+        (at 0 3.556 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (symbol "+1V1_0_1"
+        (polyline
+          (pts
+            (xy -0.762 1.27)
+            (xy 0 2.54)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 2.54)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0 2.54)
+            (xy 0.762 1.27)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol "+1V1_1_1"
+        (pin power_in line
+          (at 0 0 90)
+          (length 0)
+          hide
+          (name "+1V1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol "LTE:+3V3"
+      (power)
+      (pin_names
+        (offset 0)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "#PWR"
+        (at 0 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "Value" "+3V3"
+        (at 0 3.556 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (symbol "+3V3_0_1"
+        (polyline
+          (pts
+            (xy -0.762 1.27)
+            (xy 0 2.54)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 2.54)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0 2.54)
+            (xy 0.762 1.27)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol "+3V3_1_1"
+        (pin power_in line
+          (at 0 0 90)
+          (length 0)
+          hide
+          (name "+3V3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol "LTE:GND"
+      (power)
+      (pin_names
+        (offset 0)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "#PWR"
+        (at 0 -6.35 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "Value" "GND"
+        (at 0 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          hide
+        )
+      )
+      (symbol "GND_0_1"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 -1.27)
+            (xy 1.27 -1.27)
+            (xy 0 -2.54)
+            (xy -1.27 -1.27)
+            (xy 0 -1.27)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol "GND_1_1"
+        (pin power_in line
+          (at 0 0 270)
+          (length 0)
+          hide
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 66.04 121.92)
+      (xy 76.2 121.92)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid ac2e9f58-1a31-5637-974b-e2a30d39173d)
+  )
+  (wire
+    (pts
+      (xy 88.9 140.97)
+      (xy 88.9 143.51)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 3a27f858-3bcb-57ce-bfa5-7fb3dbc8b9d7)
+  )
+  (wire
+    (pts
+      (xy 101.6 121.92)
+      (xy 111.76 121.92)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid a4560ca8-e253-5b77-984a-3d318c9d08d8)
+  )
+  (wire
+    (pts
+      (xy 101.6 124.46)
+      (xy 160.02 124.46)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 1e661031-9be6-5115-91a6-553dadb1be21)
+  )
+  (wire
+    (pts
+      (xy 101.6 127)
+      (xy 165.1 127)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 268ec9e3-c3c9-5cdb-aa29-0de0aedb741d)
+  )
+  (wire
+    (pts
+      (xy 101.6 129.54)
+      (xy 165.1 129.54)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid a5109844-80ad-5752-ad92-82d09e362843)
+  )
+  (wire
+    (pts
+      (xy 101.6 132.08)
+      (xy 165.1 132.08)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid e531da52-b17c-59d7-a16e-c86c4904fa2d)
+  )
+  (wire
+    (pts
+      (xy 101.6 134.62)
+      (xy 165.1 134.62)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 2aa9eea0-d49d-5a3d-a15e-71a73a3b2616)
+  )
+  (wire
+    (pts
+      (xy 111.76 121.92)
+      (xy 121.92 121.92)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 913b4733-df63-565b-97f8-15a0c8f7bae3)
+  )
+  (wire
+    (pts
+      (xy 116.84 193.04)
+      (xy 116.84 195.58)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid cb468f66-844e-5775-b37a-390f21345c7f)
+  )
+  (wire
+    (pts
+      (xy 121.92 111.76)
+      (xy 121.92 114.3)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid b497d7c1-7da7-5793-a76a-7165328ec278)
+  )
+  (wire
+    (pts
+      (xy 121.92 121.92)
+      (xy 165.1 121.92)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 31824d0a-798a-56ee-9ccd-d4590f3299cf)
+  )
+  (wire
+    (pts
+      (xy 121.92 149.86)
+      (xy 139.7 149.86)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 214453d7-0144-5591-bd38-0321e7f8dbe5)
+  )
+  (wire
+    (pts
+      (xy 121.92 182.88)
+      (xy 127 182.88)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 227dfa65-2bc2-5bdd-9605-ef65ec2cd10f)
+  )
+  (wire
+    (pts
+      (xy 121.92 185.42)
+      (xy 132.08 185.42)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid e5c6a1db-ed5b-5cb8-8a57-632a1bc83e1d)
+  )
+  (wire
+    (pts
+      (xy 121.92 187.96)
+      (xy 127 187.96)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid fafd2179-ed80-58b6-a97d-74674033dcdf)
+  )
+  (wire
+    (pts
+      (xy 127 177.8)
+      (xy 127 182.88)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 3f771136-2aa3-5da7-97ae-d17fd8774176)
+  )
+  (wire
+    (pts
+      (xy 127 177.8)
+      (xy 138.43 177.8)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 87257efd-a1b6-5f98-9f7f-ea32528f30a2)
+  )
+  (wire
+    (pts
+      (xy 127 187.96)
+      (xy 127 193.04)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 84364aa6-ac71-59c4-a431-ae39038ab5f7)
+  )
+  (wire
+    (pts
+      (xy 127 193.04)
+      (xy 138.43 193.04)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 47b96b4a-0c08-5453-99ce-4454d3fc41cf)
+  )
+  (wire
+    (pts
+      (xy 132.08 154.94)
+      (xy 134.62 154.94)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 870e478d-ba08-55f5-86d9-337065fdbae4)
+  )
+  (wire
+    (pts
+      (xy 139.7 149.86)
+      (xy 139.7 151.13)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 14c40602-1817-534d-b034-8b4a9322a933)
+  )
+  (wire
+    (pts
+      (xy 139.7 149.86)
+      (xy 165.1 149.86)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid d3e6c51f-185e-5c6f-a7bd-df3d9150a5d8)
+  )
+  (wire
+    (pts
+      (xy 139.7 158.75)
+      (xy 139.7 160.02)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 2dc97277-196c-5603-ab9a-b57036921ad5)
+  )
+  (wire
+    (pts
+      (xy 139.7 160.02)
+      (xy 152.4 160.02)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 9c8ceb2e-4b27-5838-a6d0-7f12651f5b54)
+  )
+  (wire
+    (pts
+      (xy 140.97 109.22)
+      (xy 146.05 109.22)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid a26eef72-6fe5-53be-bd76-e3bec552cf2f)
+  )
+  (wire
+    (pts
+      (xy 140.97 116.84)
+      (xy 146.05 116.84)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid edeacdf8-5a33-5aef-af71-94d3226501cd)
+  )
+  (wire
+    (pts
+      (xy 142.24 83.82)
+      (xy 152.4 83.82)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid bcceb3d0-edfe-529e-a654-29271407f3d5)
+  )
+  (wire
+    (pts
+      (xy 144.78 154.94)
+      (xy 147.32 154.94)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid c41cda25-048d-5490-b2a9-2b0a3740ccf1)
+  )
+  (wire
+    (pts
+      (xy 146.05 177.8)
+      (xy 154.94 177.8)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 6a433e7c-ca49-5556-a728-11fcbc830db9)
+  )
+  (wire
+    (pts
+      (xy 146.05 193.04)
+      (xy 160.02 193.04)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 9c280978-193d-5bde-942f-59592bb4d72a)
+  )
+  (wire
+    (pts
+      (xy 149.86 104.14)
+      (xy 158.75 104.14)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 6e112362-6758-5d86-a0f0-63c0372b0997)
+  )
+  (wire
+    (pts
+      (xy 152.4 83.82)
+      (xy 163.83 83.82)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid a94d55c8-3d3f-5c84-b2d1-a3d0c5a9280a)
+  )
+  (wire
+    (pts
+      (xy 153.67 109.22)
+      (xy 160.02 109.22)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 12f03cb8-8b7f-5494-b513-789d6aed7c46)
+  )
+  (wire
+    (pts
+      (xy 153.67 116.84)
+      (xy 160.02 116.84)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 2d978e1b-31fd-586d-b23b-9bd6ccc8a98b)
+  )
+  (wire
+    (pts
+      (xy 154.94 170.18)
+      (xy 154.94 177.8)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid dfe5851f-2552-5d9d-b96d-7ff86257325a)
+  )
+  (wire
+    (pts
+      (xy 154.94 170.18)
+      (xy 165.1 170.18)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 47c21218-1ae7-5ac9-9479-f6be3773f226)
+  )
+  (wire
+    (pts
+      (xy 158.75 104.14)
+      (xy 165.1 104.14)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid b80ebaf8-c15a-5fe2-b207-45d18fed5015)
+  )
+  (wire
+    (pts
+      (xy 160.02 109.22)
+      (xy 160.02 111.76)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 032f1867-6fc4-5bb6-84d5-c9a1aa761675)
+  )
+  (wire
+    (pts
+      (xy 160.02 111.76)
+      (xy 165.1 111.76)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid bfcb58b2-f5f4-5375-975c-e6b762448a58)
+  )
+  (wire
+    (pts
+      (xy 160.02 114.3)
+      (xy 160.02 116.84)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 99c0d06e-483a-54dc-8246-49cc7f1b3c80)
+  )
+  (wire
+    (pts
+      (xy 160.02 114.3)
+      (xy 165.1 114.3)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 83b05ba5-f330-520c-a556-091461e89418)
+  )
+  (wire
+    (pts
+      (xy 160.02 124.46)
+      (xy 160.02 137.16)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 1e398d4d-3413-55e4-bd3e-360b32eaa230)
+  )
+  (wire
+    (pts
+      (xy 160.02 137.16)
+      (xy 165.1 137.16)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid e257a4c3-7ed1-55d5-8b6c-ba9baf105a9d)
+  )
+  (wire
+    (pts
+      (xy 160.02 160.02)
+      (xy 165.1 160.02)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid d10b5489-e6de-5ce7-a7b0-6ea41b967f63)
+  )
+  (wire
+    (pts
+      (xy 160.02 172.72)
+      (xy 160.02 193.04)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 8454c7f4-5d5a-55fe-8527-10c7464a78e4)
+  )
+  (wire
+    (pts
+      (xy 160.02 172.72)
+      (xy 165.1 172.72)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid b70e9535-d775-5a5b-a57d-a6b3a79368bf)
+  )
+  (wire
+    (pts
+      (xy 162.56 180.34)
+      (xy 165.1 180.34)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 65d145c7-9990-5bd6-848e-6d4d3fe00b17)
+  )
+  (wire
+    (pts
+      (xy 163.83 83.82)
+      (xy 175.26 83.82)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 6bda9cef-b9be-5d6e-ba37-dab222297ecd)
+  )
+  (wire
+    (pts
+      (xy 175.26 83.82)
+      (xy 185.42 83.82)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 8b0a825d-3a8f-50df-9cd2-b1d02462a3d2)
+  )
+  (wire
+    (pts
+      (xy 185.42 83.82)
+      (xy 185.42 96.52)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid bcfb0b6a-fa90-5064-bf9a-b926fb848385)
+  )
+  (wire
+    (pts
+      (xy 185.42 83.82)
+      (xy 187.96 83.82)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid af6e02b7-897a-555a-b829-fa60b5880bbb)
+  )
+  (wire
+    (pts
+      (xy 187.96 83.82)
+      (xy 187.96 96.52)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 60855039-9ca6-577f-8eaf-014bdf7ddd63)
+  )
+  (wire
+    (pts
+      (xy 190.5 187.96)
+      (xy 190.5 190.5)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid d09ecf8b-0c68-5027-aef3-f0c543b852cc)
+  )
+  (wire
+    (pts
+      (xy 193.04 83.82)
+      (xy 193.04 96.52)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid aaf98099-2019-5da7-a772-94320e73f8eb)
+  )
+  (wire
+    (pts
+      (xy 193.04 83.82)
+      (xy 195.58 83.82)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 6cd2b22b-f29b-533c-97e5-dcae795a2d69)
+  )
+  (wire
+    (pts
+      (xy 195.58 83.82)
+      (xy 195.58 96.52)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid de1179c7-736e-565a-b36f-eda6e17ea9ff)
+  )
+  (wire
+    (pts
+      (xy 195.58 83.82)
+      (xy 198.12 83.82)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid a141cc2b-f6d3-57be-a4f3-b569463929c7)
+  )
+  (wire
+    (pts
+      (xy 198.12 83.82)
+      (xy 198.12 96.52)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 74a19207-fa7b-503c-901c-d1d019ec7ed6)
+  )
+  (wire
+    (pts
+      (xy 198.12 83.82)
+      (xy 200.66 83.82)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid c2358ab9-5fca-533e-b5e7-bd0a3395e50f)
+  )
+  (wire
+    (pts
+      (xy 200.66 83.82)
+      (xy 200.66 96.52)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid e09b7661-d93c-5fb0-bba0-b2b97b860be4)
+  )
+  (wire
+    (pts
+      (xy 200.66 83.82)
+      (xy 207.01 83.82)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid a9b5c423-e352-577a-b7be-57eb6c0b8afc)
+  )
+  (wire
+    (pts
+      (xy 207.01 83.82)
+      (xy 215.9 83.82)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid e2f5f473-b198-5e28-9274-0b4630712cd5)
+  )
+  (wire
+    (pts
+      (xy 215.9 83.82)
+      (xy 227.33 83.82)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 4313ff6d-84da-5d86-8f4d-7464c6c1f07c)
+  )
+  (wire
+    (pts
+      (xy 215.9 104.14)
+      (xy 218.44 104.14)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 304bec0e-e881-5a0f-b015-a06fafc49234)
+  )
+  (wire
+    (pts
+      (xy 215.9 106.68)
+      (xy 218.44 106.68)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 0d4ebb4d-1227-58a9-bd2b-259f216ae74e)
+  )
+  (wire
+    (pts
+      (xy 215.9 109.22)
+      (xy 218.44 109.22)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 6ab0ffbe-5641-56cf-b1ad-1271bb4cb914)
+  )
+  (wire
+    (pts
+      (xy 215.9 111.76)
+      (xy 218.44 111.76)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 76efff1d-6d75-5daa-8093-2445af9d8dfd)
+  )
+  (wire
+    (pts
+      (xy 215.9 114.3)
+      (xy 218.44 114.3)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid bd479344-c8ef-5930-a278-c92607304dd7)
+  )
+  (wire
+    (pts
+      (xy 215.9 116.84)
+      (xy 218.44 116.84)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 4bd31798-2d11-5e8d-ba2c-21a63e590317)
+  )
+  (wire
+    (pts
+      (xy 215.9 119.38)
+      (xy 218.44 119.38)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid ef189d29-a8a3-5b24-9b82-62d4d95cec53)
+  )
+  (wire
+    (pts
+      (xy 215.9 121.92)
+      (xy 218.44 121.92)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid c4f2aac0-b3de-57b9-bfa9-ac228ca26023)
+  )
+  (wire
+    (pts
+      (xy 215.9 124.46)
+      (xy 218.44 124.46)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid bf5ba2b8-0075-55a8-ae61-8aab99072699)
+  )
+  (wire
+    (pts
+      (xy 215.9 127)
+      (xy 218.44 127)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 20873a78-3ea0-5da0-87ed-e25d6a5bb41a)
+  )
+  (wire
+    (pts
+      (xy 215.9 129.54)
+      (xy 218.44 129.54)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 7df2568e-a041-548f-9577-1a5aef92a231)
+  )
+  (wire
+    (pts
+      (xy 215.9 132.08)
+      (xy 218.44 132.08)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 96656af9-d692-54c3-8467-d4589732120c)
+  )
+  (wire
+    (pts
+      (xy 215.9 134.62)
+      (xy 218.44 134.62)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid ab751a70-3ae0-53da-b6f9-f1279bfb8048)
+  )
+  (wire
+    (pts
+      (xy 215.9 137.16)
+      (xy 218.44 137.16)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid aa58b89b-7f68-5739-8dbb-de70d9d9aa10)
+  )
+  (wire
+    (pts
+      (xy 215.9 139.7)
+      (xy 218.44 139.7)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid cddd046b-9b56-5f34-9127-b65eeaadd4e7)
+  )
+  (wire
+    (pts
+      (xy 215.9 142.24)
+      (xy 218.44 142.24)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 3bdea1ad-3d0e-5ad4-8162-4d89abced47a)
+  )
+  (wire
+    (pts
+      (xy 215.9 144.78)
+      (xy 218.44 144.78)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid fbcf5a10-f8b7-59b5-aa6c-d704a520ca46)
+  )
+  (wire
+    (pts
+      (xy 215.9 147.32)
+      (xy 218.44 147.32)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid ed2ab1b2-d149-57d5-8206-e2c193ff3224)
+  )
+  (wire
+    (pts
+      (xy 215.9 149.86)
+      (xy 218.44 149.86)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid ab9d6ae3-8ba0-565a-a67b-8dc958a5955d)
+  )
+  (wire
+    (pts
+      (xy 215.9 152.4)
+      (xy 218.44 152.4)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 893ceb06-472c-5ce2-acb4-509f209d8936)
+  )
+  (wire
+    (pts
+      (xy 215.9 154.94)
+      (xy 218.44 154.94)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 7f35aae9-b039-54aa-8068-a9e4ceb6e2ed)
+  )
+  (wire
+    (pts
+      (xy 215.9 157.48)
+      (xy 218.44 157.48)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 2501c8aa-eae0-53ca-8e61-33b5c16a8d8a)
+  )
+  (wire
+    (pts
+      (xy 215.9 160.02)
+      (xy 243.84 160.02)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid a93d95e5-cfd3-5a0f-ae0a-11ab988a4b1c)
+  )
+  (wire
+    (pts
+      (xy 215.9 162.56)
+      (xy 248.92 162.56)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid d2c4d1ec-f75f-5e79-97fe-28624d92a410)
+  )
+  (wire
+    (pts
+      (xy 215.9 165.1)
+      (xy 259.08 165.1)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 0d1deb17-23d1-5e1f-8e04-6a10a38532f9)
+  )
+  (wire
+    (pts
+      (xy 215.9 167.64)
+      (xy 241.3 167.64)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid f6d0ff7b-206b-541c-9e49-a3644d3ef66b)
+  )
+  (wire
+    (pts
+      (xy 215.9 172.72)
+      (xy 218.44 172.72)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid c79aecb4-5ea7-5eaa-b402-c12948445ab5)
+  )
+  (wire
+    (pts
+      (xy 215.9 175.26)
+      (xy 218.44 175.26)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid ba5c6ca3-dc3b-561b-b9a1-ad5d6444235a)
+  )
+  (wire
+    (pts
+      (xy 215.9 177.8)
+      (xy 218.44 177.8)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 2b8327f0-87e3-5cc0-a2ff-4763bda7c5fb)
+  )
+  (wire
+    (pts
+      (xy 215.9 180.34)
+      (xy 220.98 180.34)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 5b29c1ca-0852-50fc-bde3-d1e5bada46fb)
+  )
+  (wire
+    (pts
+      (xy 220.98 180.34)
+      (xy 220.98 185.42)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid a178bfda-537a-5ee8-87aa-2e46f54c250d)
+  )
+  (wire
+    (pts
+      (xy 227.33 83.82)
+      (xy 238.76 83.82)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 2c85f156-4b86-540a-ad46-1aac6e3af148)
+  )
+  (wire
+    (pts
+      (xy 238.76 83.82)
+      (xy 250.19 83.82)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 82311e4c-9cb6-50cb-b05a-ed636e03b69a)
+  )
+  (wire
+    (pts
+      (xy 241.3 167.64)
+      (xy 241.3 180.34)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid dcafa273-c116-5047-b4c4-06f8f52abb4a)
+  )
+  (wire
+    (pts
+      (xy 241.3 180.34)
+      (xy 259.08 180.34)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 4794607c-3db8-5870-9d44-be71eb703422)
+  )
+  (wire
+    (pts
+      (xy 243.84 134.62)
+      (xy 243.84 160.02)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 2d11924c-ae9f-53ae-acf0-fef4078148e8)
+  )
+  (wire
+    (pts
+      (xy 243.84 134.62)
+      (xy 259.08 134.62)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 363a56fe-4207-5518-b5f2-3d89a3c1d9e8)
+  )
+  (wire
+    (pts
+      (xy 248.92 144.78)
+      (xy 248.92 162.56)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid f7001e02-f005-599f-be1a-31cbd3730e87)
+  )
+  (wire
+    (pts
+      (xy 248.92 144.78)
+      (xy 259.08 144.78)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid e4f19265-9476-5430-8d5e-c7ee6e1486fd)
+  )
+  (wire
+    (pts
+      (xy 250.19 83.82)
+      (xy 261.62 83.82)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 7e6a5087-6a7a-51e0-bff4-a0d8b2a719a2)
+  )
+  (wire
+    (pts
+      (xy 259.08 165.1)
+      (xy 269.24 165.1)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid dbadd904-c3bc-5a77-9a60-b998825392dd)
+  )
+  (wire
+    (pts
+      (xy 261.62 83.82)
+      (xy 273.05 83.82)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid f44faf3b-8917-547b-b9b2-c4b7559b5fbc)
+  )
+  (wire
+    (pts
+      (xy 266.7 134.62)
+      (xy 271.78 134.62)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid bae75b10-da17-53e4-9edf-47b2c8835815)
+  )
+  (wire
+    (pts
+      (xy 266.7 144.78)
+      (xy 271.78 144.78)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 937676fc-7e4c-56f2-81b2-6d00212188b2)
+  )
+  (wire
+    (pts
+      (xy 266.7 180.34)
+      (xy 271.78 180.34)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid e17f9854-b639-5c97-956e-6d4e5d4092a9)
+  )
+  (wire
+    (pts
+      (xy 273.05 83.82)
+      (xy 284.48 83.82)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid dc436403-62a9-5f5f-8d2f-2055f7d8ab2d)
+  )
+  (wire
+    (pts
+      (xy 279.4 134.62)
+      (xy 284.48 134.62)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 602bf349-1062-5657-9ca5-65af97abc339)
+  )
+  (wire
+    (pts
+      (xy 279.4 144.78)
+      (xy 284.48 144.78)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 4fc0b1f5-8624-55d7-b2e2-ff8b5cde9a78)
+  )
+  (wire
+    (pts
+      (xy 279.4 165.1)
+      (xy 284.48 165.1)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid ff7cc99d-98af-580a-b4c9-6553f9c525f1)
+  )
+  (wire
+    (pts
+      (xy 279.4 180.34)
+      (xy 284.48 180.34)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 6ee669a6-16e9-5f45-99cc-8afdbe254f4e)
+  )
+  (wire
+    (pts
+      (xy 284.48 83.82)
+      (xy 295.91 83.82)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid a33e8d56-3938-5a4e-9ef3-9f551d5a7ff4)
+  )
+  (wire
+    (pts
+      (xy 295.91 83.82)
+      (xy 307.34 83.82)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid f73eec43-4cfb-5736-ba3f-31d6e1eca0fa)
+  )
+  (junction
+    (at 111.76 121.92)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid f4e78c08-925b-589b-b2f3-4e57e01e3603)
+  )
+  (junction
+    (at 121.92 121.92)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid 5d8f2416-b8e5-5c08-b23d-2473a715fd65)
+  )
+  (junction
+    (at 139.7 149.86)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid 8ed88d88-d7c4-5218-bb56-7331e4f896e7)
+  )
+  (junction
+    (at 139.7 160.02)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid 7459e9d1-a8fc-56d9-b892-aba4ce91f531)
+  )
+  (junction
+    (at 152.4 83.82)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid 3972e1f1-2fd7-5a75-9aab-84999eff5091)
+  )
+  (junction
+    (at 158.75 104.14)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid 23810113-f957-52e4-aba1-6b2e1824b020)
+  )
+  (junction
+    (at 163.83 83.82)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid 9878140e-b4ff-54c4-aa6d-8b65d78b0eff)
+  )
+  (junction
+    (at 175.26 83.82)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid 9c73359e-93f8-5cc5-bc7c-961a02ea1ea7)
+  )
+  (junction
+    (at 185.42 83.82)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid 549b9f5f-60d5-57e8-9ac5-6a23f1e8ae57)
+  )
+  (junction
+    (at 195.58 83.82)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid e9ca02c2-75c4-561b-a379-b9f2d8971a4c)
+  )
+  (junction
+    (at 198.12 83.82)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid 9fffe894-0db1-571b-a883-600817f1cdc3)
+  )
+  (junction
+    (at 200.66 83.82)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid baf47150-722d-5914-8e7c-79f7f1e7678f)
+  )
+  (junction
+    (at 207.01 83.82)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid 2317071f-6d60-50de-95f1-762c9d277a9a)
+  )
+  (junction
+    (at 215.9 83.82)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid 5523567a-194a-5f2b-ba50-80a5801e3430)
+  )
+  (junction
+    (at 227.33 83.82)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid 66a1ee93-114a-5865-a616-430a45953d77)
+  )
+  (junction
+    (at 238.76 83.82)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid e092f01b-c03a-577d-ab45-46e15faf5299)
+  )
+  (junction
+    (at 250.19 83.82)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid e61bcb35-4bc3-55a7-a8cf-6a667659aaf8)
+  )
+  (junction
+    (at 259.08 165.1)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid ec4dc9d9-244d-5722-a700-907703bac626)
+  )
+  (junction
+    (at 261.62 83.82)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid 0c973640-5665-5f4f-b4f8-a5b749e94a4a)
+  )
+  (junction
+    (at 273.05 83.82)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid 0e269732-816a-55bf-981c-3df13213689a)
+  )
+  (junction
+    (at 284.48 83.82)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid a3fe683d-1224-5491-8dbc-e407a4d28a02)
+  )
+  (junction
+    (at 295.91 83.82)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid ea98324a-cc6f-52c9-8bcd-795bdb696f89)
+  )
+  (global_label "MCU_TXD"
+    (shape passive)
+    (at 218.44 104.14 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 9b24a7d2-014b-50d8-955d-904c44dcd005)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 218.44 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+  )
+  (global_label "MCU_RXD"
+    (shape passive)
+    (at 218.44 106.68 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid d4cf9dad-1d8f-517c-a19d-b78332ac60ef)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 218.44 106.68 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+  )
+  (global_label "I2C_SDA"
+    (shape passive)
+    (at 218.44 109.22 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 1aefa4fc-18ef-59a6-9134-ece53e2e14c5)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 218.44 109.22 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+  )
+  (global_label "I2C_SCL"
+    (shape passive)
+    (at 218.44 111.76 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid d455d7b2-1bbb-5976-94eb-2ab64754e275)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 218.44 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+  )
+  (global_label "UART_SEL"
+    (shape passive)
+    (at 218.44 114.3 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 51509015-51bc-54e2-8ab3-bed0c43f4b8d)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 218.44 114.3 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+  )
+  (global_label "MDM_PWR_EN"
+    (shape passive)
+    (at 218.44 116.84 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 457e2675-d4e4-5ea1-8737-7f151b812ca2)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 218.44 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+  )
+  (global_label "RST_REQ"
+    (shape passive)
+    (at 218.44 119.38 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 1874a865-5d6e-5457-832c-302ee2f665e1)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 218.44 119.38 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+  )
+  (global_label "WDIS_REQ"
+    (shape passive)
+    (at 218.44 121.92 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid b1676009-ed3d-55ee-a957-550db3f20f50)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 218.44 121.92 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+  )
+  (global_label "DTR_REQ"
+    (shape passive)
+    (at 218.44 124.46 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 76d28680-a185-5c69-9f8a-eb19927beac2)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 218.44 124.46 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+  )
+  (global_label "MCU_RI"
+    (shape passive)
+    (at 218.44 127 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid c9a0830c-09c9-58ae-91d3-2fab10541270)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 218.44 127 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+  )
+  (global_label "MDM_WAKE#"
+    (shape passive)
+    (at 218.44 129.54 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 384947b0-43e2-5910-9d24-520fff92429e)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 218.44 129.54 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+  )
+  (global_label "MCU_LED_IN"
+    (shape passive)
+    (at 218.44 132.08 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid f908244c-ca7c-5d1e-8be4-5801d848d4ff)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 218.44 132.08 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+  )
+  (global_label "SIM_SEL"
+    (shape passive)
+    (at 218.44 134.62 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid b84d2f7b-ab45-563c-a7ea-c9b8033dd37e)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 218.44 134.62 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+  )
+  (global_label "SIMPRES_REQ"
+    (shape passive)
+    (at 218.44 137.16 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid d94dd6df-a003-51b3-aa5a-70fd0daaeab9)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 218.44 137.16 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+  )
+  (global_label "SIM1_CD"
+    (shape passive)
+    (at 218.44 139.7 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 8c489732-502e-5ea8-a7aa-0affe4f6a817)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 218.44 139.7 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+  )
+  (global_label "SIM2_CD"
+    (shape passive)
+    (at 218.44 142.24 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid b46ca305-8e8a-5e38-990b-368a8590fb53)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 218.44 142.24 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+  )
+  (global_label "USB_FORCE"
+    (shape passive)
+    (at 218.44 144.78 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid ed8fbd5a-3649-52b5-b036-a18e7e255d14)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 218.44 144.78 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+  )
+  (global_label "P5V_OK"
+    (shape passive)
+    (at 218.44 147.32 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 03b6b156-cd18-5b18-a60f-c6191e8ab136)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 218.44 147.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+  )
+  (global_label "P5V_OFF"
+    (shape passive)
+    (at 218.44 149.86 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid c45decfb-1302-5ccd-b04d-7696b7de0aa8)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 218.44 149.86 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+  )
+  (global_label "USB_MODE_SNS"
+    (shape passive)
+    (at 218.44 152.4 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid dd8cd429-cbbe-53d1-9d3e-441859435960)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 218.44 152.4 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+  )
+  (global_label "VBUS_PC_SNS"
+    (shape passive)
+    (at 218.44 154.94 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid f6c41950-bc16-5d14-bee3-267ac12ae926)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 218.44 154.94 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+  )
+  (global_label "INT_REQ"
+    (shape passive)
+    (at 218.44 157.48 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid f8d111ba-72aa-5b87-bd85-80e3772639de)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 218.44 157.48 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+  )
+  (global_label "ADC_VIN"
+    (shape passive)
+    (at 218.44 172.72 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 34c97c70-3444-5f3d-b884-ee3b0981d444)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 218.44 172.72 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+  )
+  (global_label "ADC_3V3M"
+    (shape passive)
+    (at 218.44 175.26 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 1bc3d3f0-9ab6-5c44-9886-3dd02a4c54e0)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 218.44 175.26 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+  )
+  (global_label "ADC_5V"
+    (shape passive)
+    (at 218.44 177.8 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid 97f15501-fbc6-5e99-8a35-acac0c7a38e8)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 218.44 177.8 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+  )
+  (text "9. 監視マイコン（RP2040）"
+    (at 15.24 17.78 0)
+    (effects
+      (font
+        (size 2.2 2.2)
+        bold
+      )
+      (justify left bottom)
+    )
+    (uuid 4756b720-892e-5312-8714-6a19afb091b1)
+  )
+  (text "外付け部品は Hardware design with RP2040 の最小構成に合わせた。書き込みは J10（SWD）。USB と BOOTSEL はパッドのみ。"
+    (at 15.24 22.86 0)
+    (effects
+      (font
+        (size 1.5 1.5)
+      )
+      (justify left bottom)
+    )
+    (uuid 9daecd5b-9392-5490-a47a-5918c6d05c78)
+  )
+  (text "内蔵レギュレータの出力 1.1V"
+    (at 127 73.66 0)
+    (effects
+      (font
+        (size 1.3 1.3)
+      )
+      (justify left bottom)
+    )
+    (uuid 03d249bb-f0a8-5fed-aef2-c022bbf5bba0)
+  )
+  (text "3.3V 電源ピンのコンデンサ（IOVDD 6本・USB_VDD・ADC_AVDD に 100n、VREG_IN に 1u）"
+    (at 215.9 73.66 0)
+    (effects
+      (font
+        (size 1.3 1.3)
+      )
+      (justify left bottom)
+    )
+    (uuid 416af80b-33d7-53db-bb92-ac69341007d6)
+  )
+  (text "USB（パッドのみ）"
+    (at 127 101.6 0)
+    (effects
+      (font
+        (size 1.3 1.3)
+      )
+      (justify left bottom)
+    )
+    (uuid 66f13b2b-f4e8-5c27-871a-ea32aa7042ef)
+  )
+  (text "フラッシュ 2MB（QSPI）"
+    (at 76.2 104.14 0)
+    (effects
+      (font
+        (size 1.3 1.3)
+      )
+      (justify left bottom)
+    )
+    (uuid 4e371d6b-cdd4-55a8-b210-0c8654a01ffa)
+  )
+  (text "水晶 12MHz"
+    (at 116.84 144.78 0)
+    (effects
+      (font
+        (size 1.3 1.3)
+      )
+      (justify left bottom)
+    )
+    (uuid 9c70f460-62aa-546f-8ca4-d6908b44661f)
+  )
+  (text "J10: 書き込み・デバッグ用（SWD）。1 = SWCLK、2 = GND、3 = SWDIO"
+    (at 71.12 205.74 0)
+    (effects
+      (font
+        (size 1.3 1.3)
+      )
+      (justify left bottom)
+    )
+    (uuid ce4656e1-95c5-50a8-bb15-503649fbd646)
+  )
+  (text "表示 LED とボタン"
+    (at 259.08 124.46 0)
+    (effects
+      (font
+        (size 1.3 1.3)
+      )
+      (justify left bottom)
+    )
+    (uuid ab3f1c3f-9359-5aa9-ba01-dfc7613167fc)
+  )
+  (text "状態"
+    (at 289.56 135.255 0)
+    (effects
+      (font
+        (size 1.3 1.3)
+      )
+      (justify left bottom)
+    )
+    (uuid 29dd1230-c192-585b-8555-12ef9dc6abb8)
+  )
+  (text "SIM2 を選択中"
+    (at 289.56 145.415 0)
+    (effects
+      (font
+        (size 1.3 1.3)
+      )
+      (justify left bottom)
+    )
+    (uuid 5ce3b6dd-fa85-55ac-907b-a5e467c39481)
+  )
+  (text "マイコン動作中"
+    (at 289.56 180.975 0)
+    (effects
+      (font
+        (size 1.3 1.3)
+      )
+      (justify left bottom)
+    )
+    (uuid 0f258878-1770-574f-b73c-8f422cd48d0e)
+  )
+  (text "ボタン"
+    (at 289.56 165.735 0)
+    (effects
+      (font
+        (size 1.3 1.3)
+      )
+      (justify left bottom)
+    )
+    (uuid 62f9eb5d-5f20-5e64-a153-6beb9dfd37b7)
+  )
+  (symbol
+    (lib_id "LTE:RP2040")
+    (at 190.5 142.24 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 51dea4f1-f7e4-596e-9cef-009292ce0d45)
+    (property "Reference" "U9"
+      (at 173.5 186.84 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "RP2040"
+      (at 179.5 186.84 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm"
+      (at 190.5 142.24 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 190.5 142.24 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" "Raspberry Pi RP2040"
+      (at 190.5 142.24 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" ""
+      (at 190.5 142.24 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid d7f3b89f-acc6-59f7-8c76-3f4f52ea5bad)
+    )
+    (pin "10"
+      (uuid a3e34bd8-7635-5bac-bce9-d0826260376d)
+    )
+    (pin "11"
+      (uuid 4d12ed5a-5f38-5a6f-bff8-278ba24c2ade)
+    )
+    (pin "12"
+      (uuid e1b20d49-4eab-50ec-825c-9a6ea26e601f)
+    )
+    (pin "13"
+      (uuid 84f14a59-fe65-57da-9e3f-d88e924549cf)
+    )
+    (pin "14"
+      (uuid 290c958f-6e15-51fb-b6b5-5115430e4c8d)
+    )
+    (pin "15"
+      (uuid 4ae6f8bb-2960-51c1-832e-d669822f84b5)
+    )
+    (pin "16"
+      (uuid a42aaf30-0ba0-5f9b-87c6-c8b45dde2f7b)
+    )
+    (pin "17"
+      (uuid ce526afd-3ad7-5921-8195-0e4b8d584b4e)
+    )
+    (pin "18"
+      (uuid d67343db-8900-5642-bd71-47d423590f88)
+    )
+    (pin "19"
+      (uuid 13ae049f-cc33-5619-b9e5-4b8b16793a12)
+    )
+    (pin "2"
+      (uuid cea78a95-55b8-59ff-bc38-34e0e8200c00)
+    )
+    (pin "20"
+      (uuid b73fd679-433c-56ac-a3d4-b5baaf626d8c)
+    )
+    (pin "21"
+      (uuid 67359c07-f951-5b19-8e14-62fb10b89767)
+    )
+    (pin "22"
+      (uuid 58edf669-341a-5f9a-85a5-fda7f552e27a)
+    )
+    (pin "23"
+      (uuid 9424eba9-8ddb-5e58-bffd-b910f1c571b4)
+    )
+    (pin "24"
+      (uuid c6924c18-204c-5c3f-8c0b-85813c902482)
+    )
+    (pin "25"
+      (uuid 0ba02918-b0b8-5996-9c22-ba0b52b6a4ca)
+    )
+    (pin "26"
+      (uuid f0f90bd2-edb5-514b-9a04-607f7b751015)
+    )
+    (pin "27"
+      (uuid e939846f-7086-5085-9bb4-27ff1f4ed261)
+    )
+    (pin "28"
+      (uuid d8694fc9-7099-54f5-9fa4-431afd056674)
+    )
+    (pin "29"
+      (uuid 21fc8f5e-9e71-53a8-90e3-c3f0618a70f7)
+    )
+    (pin "3"
+      (uuid c9f3f411-305d-5321-b047-65278553f6b5)
+    )
+    (pin "30"
+      (uuid 7ae24e2d-4f4d-561b-90f3-73fe3485b8a2)
+    )
+    (pin "31"
+      (uuid 05b65ffe-361f-5000-8ffb-b30c6f17a743)
+    )
+    (pin "32"
+      (uuid 72bee1d0-2490-5f36-9b57-7aad09337339)
+    )
+    (pin "33"
+      (uuid 50865b8c-e477-5e9b-9108-733d4281476e)
+    )
+    (pin "34"
+      (uuid 66c46d5a-1dad-5403-8155-1048d5a03d9a)
+    )
+    (pin "35"
+      (uuid 27e7b388-467f-5e2a-82d8-f9d4fbfe0723)
+    )
+    (pin "36"
+      (uuid 880f077a-9cdc-5356-8d43-77f49563231c)
+    )
+    (pin "37"
+      (uuid 2dfa38f2-c357-5a40-82b4-a702ac91bfb3)
+    )
+    (pin "38"
+      (uuid 97a1a0d5-b307-5fe0-83af-7fea421960d2)
+    )
+    (pin "39"
+      (uuid 9a962a73-cfc1-5eec-aa27-cc8b5d889568)
+    )
+    (pin "4"
+      (uuid b99b8def-4fbd-5edd-ab66-a857acd994c8)
+    )
+    (pin "40"
+      (uuid a86c4137-4b89-5cbe-98e4-71e08aebf215)
+    )
+    (pin "41"
+      (uuid deff3825-f8cc-5040-842f-05dd362d5af2)
+    )
+    (pin "42"
+      (uuid 95b9db3f-df70-5aa5-9488-f090a3e03c52)
+    )
+    (pin "43"
+      (uuid b0864afe-c715-5f83-840f-0953a0ab9e06)
+    )
+    (pin "44"
+      (uuid 3df57eb9-0057-5674-9547-ea62f267809b)
+    )
+    (pin "45"
+      (uuid ab1b7828-c428-5925-9b9c-38e7a8b4a3cc)
+    )
+    (pin "46"
+      (uuid 0d508063-d3b4-53f2-8f1a-fa98b912e792)
+    )
+    (pin "47"
+      (uuid 8e16efff-1e39-5c8b-913f-abc5ccdbedb7)
+    )
+    (pin "48"
+      (uuid c8b94cd9-14f9-505a-9930-bf6ac4078362)
+    )
+    (pin "49"
+      (uuid dd78a338-eaac-53da-a13e-91a38e7c4e1c)
+    )
+    (pin "5"
+      (uuid 4d98eced-5c03-569f-8639-6295b0a2576b)
+    )
+    (pin "50"
+      (uuid 0466e9b1-dd09-51fd-bb46-84ef79791f3f)
+    )
+    (pin "51"
+      (uuid c5b358bb-feaf-5de0-8155-b710a7afe954)
+    )
+    (pin "52"
+      (uuid 75c8e6b3-62fa-55f0-95b8-947ddf7a9b18)
+    )
+    (pin "53"
+      (uuid 01964fea-9285-504a-b2f7-485cc3550212)
+    )
+    (pin "54"
+      (uuid 830765ac-de09-582b-b092-7afcd6d66d01)
+    )
+    (pin "55"
+      (uuid 5f4cad5f-2a95-51f2-98db-0eca63c36ea5)
+    )
+    (pin "56"
+      (uuid e1d8435d-7b89-54fb-a0b0-98801aa7ad9f)
+    )
+    (pin "57"
+      (uuid 872bce45-5312-5acc-afe0-445ef727d2f0)
+    )
+    (pin "6"
+      (uuid c7021098-ecb7-546c-a4d3-a33d787c1c31)
+    )
+    (pin "7"
+      (uuid ef0c4c86-3701-5285-9926-864dbe1149d7)
+    )
+    (pin "8"
+      (uuid e1503f01-e062-5658-a6ca-62572d5a8c73)
+    )
+    (pin "9"
+      (uuid ea1adc75-abed-5b94-b519-e3efac8d0715)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "U9")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:W25Q16JVUXIQ")
+    (at 88.9 128.27 0)
+    (mirror y)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid e2c44aef-88a8-5e27-ab5a-f6494cf7b604)
+    (property "Reference" "U14"
+      (at 80.495 114.91 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "W25Q16JVUXIQ"
+      (at 85.76 116.81 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Package_SON:Winbond_USON-8-1EP_3x2mm_P0.5mm_EP0.2x1.6mm"
+      (at 88.9 128.27 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 88.9 128.27 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" "Winbond W25Q16JVUXIQ"
+      (at 88.9 128.27 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" "2 MB QSPI flash (same part as Raspberry Pi Pico)"
+      (at 88.9 128.27 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 9832c46c-8b31-5fdc-bb6f-2a1a4d05fa53)
+    )
+    (pin "6"
+      (uuid 930411e7-f979-5931-9246-64b008f9c584)
+    )
+    (pin "5"
+      (uuid dce44968-621c-5cbf-981c-f263da9b20f7)
+    )
+    (pin "2"
+      (uuid cc3b73ae-4d03-58c7-935a-2f4e4e409b3e)
+    )
+    (pin "3"
+      (uuid ae53f36a-f41d-5b6a-b1fa-4d6cd77899eb)
+    )
+    (pin "7"
+      (uuid 8831d5a9-7b7b-5ed4-ae48-098af2ecac4b)
+    )
+    (pin "8"
+      (uuid 72656274-94e6-57fc-8a1f-8bb327cb8be0)
+    )
+    (pin "4"
+      (uuid fb2b52f4-1702-5b18-9899-4efa8647bc73)
+    )
+    (pin "9"
+      (uuid 48fe69f0-9b98-55ac-8c66-b16fdd91ba19)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "U14")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:Crystal_GND24")
+    (at 139.7 154.94 270)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 0e26b449-e8e7-5ced-9c28-481b489fbbb8)
+    (property "Reference" "Y1"
+      (at 144.3 152.24 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "12MHz"
+      (at 150.3 152.24 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Crystal:Crystal_SMD_Abracon_ABM8G-4Pin_3.2x2.5mm"
+      (at 139.7 154.94 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 139.7 154.94 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" "Abracon ABM8-272-T3"
+      (at 139.7 154.94 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" ""
+      (at 139.7 154.94 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 8daaf9b2-155b-50de-847f-1511b7a78a31)
+    )
+    (pin "2"
+      (uuid 7bcee772-aa8d-5bcf-9008-dfd5af6dc71e)
+    )
+    (pin "3"
+      (uuid 8b51aaf7-8628-5193-97fc-c4ec5edf1d1e)
+    )
+    (pin "4"
+      (uuid 0b09574d-f5f7-5e38-90e8-ee4c2549d72e)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "Y1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:Conn_01x03_MountingPin")
+    (at 116.84 185.42 0)
+    (mirror y)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid ccfb12cf-b671-5c72-82f1-593283be50fc)
+    (property "Reference" "J10"
+      (at 113.215 184.22 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "BM03B-SRSS-TB"
+      (at 107.365 186.72 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Connector_JST:JST_SH_BM03B-SRSS-TB_1x03-1MP_P1.00mm_Vertical"
+      (at 116.84 185.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 116.84 185.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" "JST BM03B-SRSS-TB"
+      (at 116.84 185.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" "Raspberry Pi 3-pin debug connector (RP-003139-SP-4): 1 SC (SWCLK), 2 GND, 3 SD (SWDIO)"
+      (at 116.84 185.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 31cd7593-ace6-5567-9d9f-b909b0a20de5)
+    )
+    (pin "2"
+      (uuid a69c1da6-a946-5326-bfce-f26527234edf)
+    )
+    (pin "3"
+      (uuid 4742b269-8f2f-5f2b-8f5f-e0d6c16a4639)
+    )
+    (pin "MP"
+      (uuid a7326315-edc0-5424-a6d3-1cccd4e62372)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "J10")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:R")
+    (at 111.76 118.11 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 90e2abc6-3a37-5b81-a4e2-63d053d2f645)
+    (property "Reference" "R77"
+      (at 115.431 116.91 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "10k"
+      (at 115.431 119.41 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+      (at 111.76 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 111.76 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" ""
+      (at 111.76 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" ""
+      (at 111.76 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 6630d607-daf2-585a-ae32-1be8cfedcf3a)
+    )
+    (pin "2"
+      (uuid e1f1d374-a5d8-5fb4-9631-fcbb3733d89e)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "R77")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:R")
+    (at 121.92 118.11 180)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid d0a06228-f247-5bca-8239-b96770694ef8)
+    (property "Reference" "R78"
+      (at 125.591 116.91 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "1k"
+      (at 125.006 119.41 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+      (at 121.92 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 121.92 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" ""
+      (at 121.92 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" ""
+      (at 121.92 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 12210eb2-ae60-5d6b-ad11-2e13b289072c)
+    )
+    (pin "2"
+      (uuid 6395cb56-f5b7-5bd1-b15c-3b623baa3a80)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "R78")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:R")
+    (at 142.24 177.8 270)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid d7703280-33db-567f-8618-a4647a1d3fde)
+    (property "Reference" "R79"
+      (at 142.24 175.384 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "100R"
+      (at 142.24 180.316 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+      (at 142.24 177.8 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 142.24 177.8 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" ""
+      (at 142.24 177.8 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" "source termination per the debug connector specification; place at the RP2040"
+      (at 142.24 177.8 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 0a1d14d6-686c-5c39-8d3c-bd72b76118fb)
+    )
+    (pin "2"
+      (uuid 1cbc86ad-2b39-5be4-a407-2d2666bc9323)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "R79")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:R")
+    (at 142.24 193.04 270)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid cf28ae69-a017-5762-8a7d-4adc96a4a0c3)
+    (property "Reference" "R80"
+      (at 142.24 190.624 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "100R"
+      (at 142.24 195.556 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+      (at 142.24 193.04 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 142.24 193.04 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" ""
+      (at 142.24 193.04 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" "source termination per the debug connector specification; place at the RP2040"
+      (at 142.24 193.04 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 9c5bb656-8285-5b16-a493-fb65c32fb32d)
+    )
+    (pin "2"
+      (uuid b7b7cd1e-7893-5e31-8f71-7628b5ba32fc)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "R80")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:C")
+    (at 66.04 125.73 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid dfc3c4eb-619b-5e86-a48d-04913fd072fa)
+    (property "Reference" "C49"
+      (at 70.727 124.53 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "100n"
+      (at 71.312 127.03 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+      (at 66.04 125.73 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 66.04 125.73 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" ""
+      (at 66.04 125.73 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" "flash"
+      (at 66.04 125.73 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 37503868-f11b-517a-a2c0-9df67e128f1d)
+    )
+    (pin "2"
+      (uuid 99188533-5d16-5072-be31-1576b232006e)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "C49")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:R")
+    (at 156.21 160.02 270)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 1b1d4f0d-6733-5036-91b6-1ef64e937390)
+    (property "Reference" "R81"
+      (at 156.21 157.604 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "1k"
+      (at 156.21 162.536 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+      (at 156.21 160.02 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 156.21 160.02 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" ""
+      (at 156.21 160.02 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" ""
+      (at 156.21 160.02 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 05a45527-99f1-57ba-8efc-8eb60d787744)
+    )
+    (pin "2"
+      (uuid 85f9431a-fd8a-5dd7-ac23-5f0422ad1fa1)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "R81")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:C")
+    (at 121.92 153.67 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid d96be233-e66f-55b4-9b48-3b506939f11f)
+    (property "Reference" "C50"
+      (at 126.607 152.47 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "15p"
+      (at 126.607 154.97 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+      (at 121.92 153.67 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 121.92 153.67 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" ""
+      (at 121.92 153.67 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" ""
+      (at 121.92 153.67 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 8c406263-a4a9-54c1-9485-8eef9a04948f)
+    )
+    (pin "2"
+      (uuid bdf7eaed-c657-5d79-8b2a-c497f52d4b18)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "C50")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:C")
+    (at 139.7 163.83 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 6d635637-9ea2-5e8b-b73c-51840762f106)
+    (property "Reference" "C51"
+      (at 144.387 162.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "15p"
+      (at 144.387 165.13 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+      (at 139.7 163.83 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 139.7 163.83 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" ""
+      (at 139.7 163.83 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" ""
+      (at 139.7 163.83 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 03618292-63fc-5b1e-91cb-8a81e41cbd4e)
+    )
+    (pin "2"
+      (uuid c7ff6cd8-c3b6-53f7-a817-dd4f103b9bbc)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "C51")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:R")
+    (at 149.86 109.22 270)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid f7d9b034-18c7-58d2-a2e5-c62fafd7cfaa)
+    (property "Reference" "R82"
+      (at 149.86 106.804 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "27R"
+      (at 149.86 111.736 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+      (at 149.86 109.22 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 149.86 109.22 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" ""
+      (at 149.86 109.22 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" ""
+      (at 149.86 109.22 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid d2206d48-8169-5c1d-bedb-3fd0d8d7ed58)
+    )
+    (pin "2"
+      (uuid a133e607-f425-56f5-a2e6-3680158f0c6a)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "R82")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:R")
+    (at 149.86 116.84 270)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid d5e3e65d-ae09-5d15-8c3b-a31162e7446d)
+    (property "Reference" "R83"
+      (at 149.86 114.424 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "27R"
+      (at 149.86 119.356 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+      (at 149.86 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 149.86 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" ""
+      (at 149.86 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" ""
+      (at 149.86 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 589be5ee-82f1-5eaf-8b27-21cf85059168)
+    )
+    (pin "2"
+      (uuid 333100e6-105a-51e0-942d-1ab74c08c57e)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "R83")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:C")
+    (at 215.9 87.63 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 9972f25a-61c8-5b01-810d-b19f3f2c4d32)
+    (property "Reference" "C52"
+      (at 220.587 86.43 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "1u"
+      (at 220.002 88.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+      (at 215.9 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 215.9 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" ""
+      (at 215.9 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" "VREG_IN"
+      (at 215.9 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 0a82daad-12b1-56ab-b098-766bf80ecf5e)
+    )
+    (pin "2"
+      (uuid ffb97167-91f4-546b-a23a-d323c0d4babe)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "C52")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:C")
+    (at 175.26 87.63 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 253ca9f3-299c-5218-a050-aa0357337df4)
+    (property "Reference" "C53"
+      (at 179.947 86.43 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "1u"
+      (at 179.362 88.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+      (at 175.26 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 175.26 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" ""
+      (at 175.26 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" "VREG_VOUT"
+      (at 175.26 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 8b35143e-dabb-5a58-a0fb-069ab1a1164f)
+    )
+    (pin "2"
+      (uuid b9f10757-7805-5340-bffa-63a88ad467cb)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "C53")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:C")
+    (at 163.83 87.63 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 4253e719-f319-5ef4-ba57-099ffd107863)
+    (property "Reference" "C54"
+      (at 168.517 86.43 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "100n"
+      (at 169.102 88.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+      (at 163.83 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 163.83 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" ""
+      (at 163.83 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" "DVDD"
+      (at 163.83 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 6811005e-b6d3-5402-aa0f-2b6c8b17026a)
+    )
+    (pin "2"
+      (uuid bb4f7296-7bbf-52cd-b833-f9172277c3b6)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "C54")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:C")
+    (at 152.4 87.63 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 17fc9515-d9c3-5791-bde4-1e5f1db9cca3)
+    (property "Reference" "C55"
+      (at 157.087 86.43 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "100n"
+      (at 157.672 88.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+      (at 152.4 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 152.4 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" ""
+      (at 152.4 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" "DVDD"
+      (at 152.4 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid bef02178-9500-5c62-82a9-bbe826ea3290)
+    )
+    (pin "2"
+      (uuid 93c0bd70-d68b-5b3d-a0c0-997a3a1fd8b5)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "C55")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:C")
+    (at 227.33 87.63 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid df399186-ce53-5cd2-987d-c1d99c7d2c89)
+    (property "Reference" "C56"
+      (at 232.017 86.43 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "100n"
+      (at 232.602 88.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+      (at 227.33 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 227.33 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" ""
+      (at 227.33 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" "IOVDD x6, USB_VDD, ADC_AVDD"
+      (at 227.33 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 8880a57f-6f25-5874-b4d5-1bb4dc37224a)
+    )
+    (pin "2"
+      (uuid 4fe9f7f2-7d27-5744-9605-9274cef9e551)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "C56")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:C")
+    (at 238.76 87.63 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid acc32141-3227-5dc3-b8b4-48c6951001cf)
+    (property "Reference" "C57"
+      (at 243.447 86.43 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "100n"
+      (at 244.032 88.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+      (at 238.76 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 238.76 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" ""
+      (at 238.76 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" "IOVDD x6, USB_VDD, ADC_AVDD"
+      (at 238.76 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid f9815693-9e6b-55b1-a181-56a39cc67247)
+    )
+    (pin "2"
+      (uuid 7efce31a-0d48-519b-a192-10cb558af372)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "C57")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:C")
+    (at 250.19 87.63 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid a5a50a7f-0399-5c6a-9b21-d612b706e834)
+    (property "Reference" "C58"
+      (at 254.877 86.43 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "100n"
+      (at 255.462 88.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+      (at 250.19 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 250.19 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" ""
+      (at 250.19 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" "IOVDD x6, USB_VDD, ADC_AVDD"
+      (at 250.19 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 16cd8075-4879-52b8-9c84-7e231a7f7f4c)
+    )
+    (pin "2"
+      (uuid ee441615-4a3e-5365-9bac-d27fe99f707b)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "C58")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:C")
+    (at 261.62 87.63 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid e098d429-04fc-5362-8d70-15ba53fc2c17)
+    (property "Reference" "C59"
+      (at 266.307 86.43 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "100n"
+      (at 266.892 88.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+      (at 261.62 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 261.62 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" ""
+      (at 261.62 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" "IOVDD x6, USB_VDD, ADC_AVDD"
+      (at 261.62 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 5b0a1d97-e461-5c5f-bc12-8e9edc87c141)
+    )
+    (pin "2"
+      (uuid 2b0aab69-3530-55e3-b909-cb03c1f7e264)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "C59")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:C")
+    (at 273.05 87.63 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 9a2ec151-6335-5221-a756-8ba4cda50d3c)
+    (property "Reference" "C60"
+      (at 277.737 86.43 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "100n"
+      (at 278.322 88.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+      (at 273.05 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 273.05 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" ""
+      (at 273.05 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" "IOVDD x6, USB_VDD, ADC_AVDD"
+      (at 273.05 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid e272377c-c7af-5c38-9793-05f9cda50bec)
+    )
+    (pin "2"
+      (uuid 13adea8b-319c-5e47-b921-36786f4b6ab0)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "C60")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:C")
+    (at 284.48 87.63 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 19007013-73ca-58a9-b29e-fc6d6c874816)
+    (property "Reference" "C61"
+      (at 289.167 86.43 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "100n"
+      (at 289.752 88.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+      (at 284.48 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 284.48 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" ""
+      (at 284.48 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" "IOVDD x6, USB_VDD, ADC_AVDD"
+      (at 284.48 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid f45d1826-fb45-5fbb-9048-c62f75b15387)
+    )
+    (pin "2"
+      (uuid 54d120de-15c6-56f4-815c-dd3704c0db6b)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "C61")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:C")
+    (at 295.91 87.63 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 2db36d03-d43d-5d30-b5b1-72df746907ff)
+    (property "Reference" "C62"
+      (at 300.597 86.43 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "100n"
+      (at 301.182 88.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+      (at 295.91 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 295.91 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" ""
+      (at 295.91 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" "IOVDD x6, USB_VDD, ADC_AVDD"
+      (at 295.91 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 71c1ad8f-c679-54d3-a192-118c73a896ac)
+    )
+    (pin "2"
+      (uuid 7be3a899-8af0-5e5c-9c48-dfe4429319e7)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "C62")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:C")
+    (at 307.34 87.63 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 4fd8edca-2bda-5a7d-8283-d8b56268f287)
+    (property "Reference" "C63"
+      (at 312.027 86.43 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "100n"
+      (at 312.612 88.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+      (at 307.34 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 307.34 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" ""
+      (at 307.34 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" "IOVDD x6, USB_VDD, ADC_AVDD"
+      (at 307.34 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid d58612ed-694d-5536-a7e0-ee98c992a5c2)
+    )
+    (pin "2"
+      (uuid f4fc938a-b991-5dd6-b356-2e1d5cb27d52)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "C63")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:R")
+    (at 262.89 134.62 90)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 882c7a85-4f0a-50d9-997c-428bdba5fd5e)
+    (property "Reference" "R84"
+      (at 262.89 132.204 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "1k"
+      (at 262.89 137.136 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+      (at 262.89 134.62 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 262.89 134.62 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" ""
+      (at 262.89 134.62 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" ""
+      (at 262.89 134.62 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 7e1f20e3-6586-51be-bd8c-757965b9199b)
+    )
+    (pin "2"
+      (uuid e0dd147b-91b1-5407-bf05-d602ccaaf568)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "R84")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:LED")
+    (at 275.59 134.62 180)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 0263df06-6fce-5ca9-87d9-32f91c6b2e27)
+    (property "Reference" "D8"
+      (at 275.59 130.934 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "green"
+      (at 275.59 137.39 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "LED_SMD:LED_0603_1608Metric"
+      (at 275.59 134.62 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 275.59 134.62 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" ""
+      (at 275.59 134.62 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" "status"
+      (at 275.59 134.62 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 3d27a438-d49b-5e3d-82ed-32a90eca30df)
+    )
+    (pin "2"
+      (uuid 47afa7f1-8771-59df-98d3-a30ce2ec5b6e)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "D8")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:R")
+    (at 262.89 144.78 90)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 298bd941-a555-5384-a444-2ac193b26e64)
+    (property "Reference" "R85"
+      (at 262.89 142.364 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "1k"
+      (at 262.89 147.296 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+      (at 262.89 144.78 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 262.89 144.78 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" ""
+      (at 262.89 144.78 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" ""
+      (at 262.89 144.78 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid ae6580d9-f114-597c-954e-e7db499d7f0a)
+    )
+    (pin "2"
+      (uuid 06d0e3f8-efec-533f-a80c-4472b6810659)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "R85")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:LED")
+    (at 275.59 144.78 180)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 6d20c3fe-6237-5bbf-b6c6-a392aaa47be8)
+    (property "Reference" "D9"
+      (at 275.59 141.094 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "yellow"
+      (at 275.59 147.55 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "LED_SMD:LED_0603_1608Metric"
+      (at 275.59 144.78 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 275.59 144.78 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" ""
+      (at 275.59 144.78 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" "SIM2 selected"
+      (at 275.59 144.78 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid bbf6d181-eb26-5272-a169-27f97fa19158)
+    )
+    (pin "2"
+      (uuid d000eade-6e29-5651-999d-ab401415e619)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "D9")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:R")
+    (at 262.89 180.34 90)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 5a1f980b-5dee-5ec2-9eca-021fdb5c2bc8)
+    (property "Reference" "R86"
+      (at 262.89 177.924 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "1k"
+      (at 262.89 182.856 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+      (at 262.89 180.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 262.89 180.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" ""
+      (at 262.89 180.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" ""
+      (at 262.89 180.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 82d1bcc2-e32a-5ebd-9ff1-b476bbd2091b)
+    )
+    (pin "2"
+      (uuid 6e33b95c-ef45-5289-84bb-3117674754c9)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "R86")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:LED")
+    (at 275.59 180.34 180)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid a28b538b-0ffc-5d0c-b766-63e1da245509)
+    (property "Reference" "D10"
+      (at 275.59 176.654 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "green"
+      (at 275.59 183.11 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "LED_SMD:LED_0603_1608Metric"
+      (at 275.59 180.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 275.59 180.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" ""
+      (at 275.59 180.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" "MCU alive"
+      (at 275.59 180.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 3c6a1dd5-f5e7-54ae-bd0a-d118bacac5df)
+    )
+    (pin "2"
+      (uuid 44e3f173-5f22-5a84-86fd-b3b8d1b2349b)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "D10")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:R")
+    (at 259.08 161.29 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 3d7674f1-eb22-560d-afc2-0cd6022d4d62)
+    (property "Reference" "R87"
+      (at 262.751 160.09 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "10k"
+      (at 262.751 162.59 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+      (at 259.08 161.29 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 259.08 161.29 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" ""
+      (at 259.08 161.29 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" ""
+      (at 259.08 161.29 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 5b97f730-406a-50ad-b811-8c83a6abdf08)
+    )
+    (pin "2"
+      (uuid 46091ad4-0925-5e30-a39e-443b0beeb5eb)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "R87")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:SW_Push")
+    (at 274.32 165.1 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 12662766-d5fc-5c9c-83de-fcf083726d8a)
+    (property "Reference" "SW1"
+      (at 274.32 160.652 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "B3U-1000P"
+      (at 274.32 167.6 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Button_Switch_SMD:SW_SPST_B3U-1000P"
+      (at 274.32 165.1 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 274.32 165.1 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" ""
+      (at 274.32 165.1 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" ""
+      (at 274.32 165.1 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid d2cf5b01-192c-51f5-ae76-5ef749a86886)
+    )
+    (pin "2"
+      (uuid 1250fd08-c05d-52df-ac45-afdefca682f8)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "SW1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:TestPoint")
+    (at 121.92 111.76 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid 9026dc3c-d1a6-5fa5-82c4-6cee3c12a170)
+    (property "Reference" "TP16"
+      (at 125.86 108.16 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "BOOTSEL"
+      (at 127.615 110.06 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+      (at 121.92 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 121.92 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" ""
+      (at 121.92 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" ""
+      (at 121.92 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 60941e0a-b806-56a1-91a5-6e81247b669f)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "TP16")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:TestPoint")
+    (at 83.82 190.5 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid dcb7bc38-ecbc-5b5a-ab2d-2df294e48b89)
+    (property "Reference" "TP17"
+      (at 87.76 186.9 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "GND"
+      (at 87.175 188.8 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+      (at 83.82 190.5 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 83.82 190.5 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" ""
+      (at 83.82 190.5 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" ""
+      (at 83.82 190.5 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 44def268-87b3-53f3-b210-031bb08191a3)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "TP17")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:TestPoint")
+    (at 149.86 104.14 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid eff27b3e-83e2-5188-aa03-54c9827b45a2)
+    (property "Reference" "TP18"
+      (at 153.8 100.54 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "RUN"
+      (at 153.215 102.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+      (at 149.86 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 149.86 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" ""
+      (at 149.86 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" ""
+      (at 149.86 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 092fd9d1-dae2-5679-ad9b-c491b56111e8)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "TP18")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:TestPoint")
+    (at 140.97 109.22 90)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid 766fd5eb-0d7d-5d22-85ca-8e8497cde23f)
+    (property "Reference" "TP19"
+      (at 137.67 106.62 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "USB_DP"
+      (at 137.67 111.62 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+      (at 140.97 109.22 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 140.97 109.22 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" ""
+      (at 140.97 109.22 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" ""
+      (at 140.97 109.22 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 4ccf6ac0-925d-521b-88be-e7ee9b5afa3b)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "TP19")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:TestPoint")
+    (at 140.97 116.84 90)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid 36c2fa1e-9f24-5f20-8c2e-e5bef4e7da15)
+    (property "Reference" "TP20"
+      (at 137.67 114.24 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "USB_DM"
+      (at 137.67 119.24 90)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+      (at 140.97 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 140.97 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" ""
+      (at 140.97 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" ""
+      (at 140.97 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 87ec44af-f4b7-56a4-879b-de99e319fe9b)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "TP20")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:TestPoint")
+    (at 220.98 185.42 180)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid 9823fe9b-3577-5e70-8772-5a7ceef1f12d)
+    (property "Reference" "TP21"
+      (at 224.92 189.02 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "GP29"
+      (at 224.92 187.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+      (at 220.98 185.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 220.98 185.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" ""
+      (at 220.98 185.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" ""
+      (at 220.98 185.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 24838c26-d379-5b0c-b768-e8a0328ac9e8)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "TP21")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:R")
+    (at 158.75 100.33 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid a49e1fce-fb3a-5866-a6e1-c59513fc5c76)
+    (property "Reference" "R92"
+      (at 162.421 99.13 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "10k"
+      (at 162.421 101.63 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+      (at 158.75 100.33 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 158.75 100.33 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "MPN" ""
+      (at 158.75 100.33 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Note" "external pull-up on RUN (next to an LTE transmitter)"
+      (at 158.75 100.33 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid e86ea6c4-e2b2-597f-9c4f-3357bd7906b4)
+    )
+    (pin "2"
+      (uuid 812a6655-0f97-5438-9379-043f6b84d357)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "R92")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:GND")
+    (at 175.26 91.44 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid 797118d8-28f9-50de-ad34-15b17a8438f7)
+    (property "Reference" "#PWRMC001"
+      (at 175.26 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Value" "GND"
+      (at 175.26 95.25 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Footprint" ""
+      (at 175.26 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 175.26 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 9f1f36a0-762a-50a4-9c46-4d46773fd0d5)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "#PWRMC001")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:GND")
+    (at 163.83 91.44 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid 24ccdc51-aaef-508e-96d8-60d6560a548c)
+    (property "Reference" "#PWRMC002"
+      (at 163.83 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Value" "GND"
+      (at 163.83 95.25 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Footprint" ""
+      (at 163.83 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 163.83 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 059bb0e4-11d3-598d-8e39-cb042462bb93)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "#PWRMC002")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:GND")
+    (at 152.4 91.44 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid 70629dd3-c80a-506f-9131-e1125c8e3d8e)
+    (property "Reference" "#PWRMC003"
+      (at 152.4 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Value" "GND"
+      (at 152.4 95.25 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Footprint" ""
+      (at 152.4 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 152.4 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 57a386e9-06a8-51c4-b3c5-33c788013862)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "#PWRMC003")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:+1V1")
+    (at 142.24 83.82 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid 2141c3dd-f450-5979-86cd-f3369c22a611)
+    (property "Reference" "#PWRMC004"
+      (at 142.24 83.82 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Value" "+1V1"
+      (at 142.24 80.264 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 142.24 83.82 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 142.24 83.82 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 899cb95e-72f5-528e-a347-0badec82ee98)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "#PWRMC004")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:+3V3")
+    (at 207.01 83.82 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid f4a23128-0b8a-5083-b8f6-c40f916c3dfc)
+    (property "Reference" "#PWRMC005"
+      (at 207.01 83.82 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Value" "+3V3"
+      (at 207.01 80.264 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 207.01 83.82 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 207.01 83.82 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid c30b90c0-ecf3-5c1a-b671-c16dd8d990bd)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "#PWRMC005")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:GND")
+    (at 215.9 91.44 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid 1c0f1887-dbbc-553e-b141-8ae182d3b839)
+    (property "Reference" "#PWRMC006"
+      (at 215.9 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Value" "GND"
+      (at 215.9 95.25 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Footprint" ""
+      (at 215.9 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 215.9 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 2298a71a-8b26-57dc-8e97-e1b04da185c8)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "#PWRMC006")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:GND")
+    (at 227.33 91.44 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid 4ff9ae30-d04f-5c87-b750-adaf6cb10708)
+    (property "Reference" "#PWRMC007"
+      (at 227.33 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Value" "GND"
+      (at 227.33 95.25 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Footprint" ""
+      (at 227.33 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 227.33 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 95c8b1fe-bc1d-52bb-8eba-a4f724578423)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "#PWRMC007")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:GND")
+    (at 238.76 91.44 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid 453f11d7-4dbf-5e90-8183-84a9f3606418)
+    (property "Reference" "#PWRMC008"
+      (at 238.76 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Value" "GND"
+      (at 238.76 95.25 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Footprint" ""
+      (at 238.76 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 238.76 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid f76bf51c-d43c-527f-b567-24e1f748abcf)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "#PWRMC008")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:GND")
+    (at 250.19 91.44 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid da232f43-0e09-559d-ac43-00a43842611e)
+    (property "Reference" "#PWRMC009"
+      (at 250.19 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Value" "GND"
+      (at 250.19 95.25 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Footprint" ""
+      (at 250.19 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 250.19 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid a4204f0d-1eab-55f2-b897-1cdce3617c35)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "#PWRMC009")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:GND")
+    (at 261.62 91.44 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid 36fcebf9-3f2b-5ce3-8cd9-23b4c74e5217)
+    (property "Reference" "#PWRMC010"
+      (at 261.62 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Value" "GND"
+      (at 261.62 95.25 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Footprint" ""
+      (at 261.62 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 261.62 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid db03c99e-0354-507a-9d49-3afdcd84bc14)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "#PWRMC010")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:GND")
+    (at 273.05 91.44 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid 156e51f4-dab2-5d4a-8793-88322daa8885)
+    (property "Reference" "#PWRMC011"
+      (at 273.05 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Value" "GND"
+      (at 273.05 95.25 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Footprint" ""
+      (at 273.05 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 273.05 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 053521df-c880-5d97-851f-7a9d6fc2aae1)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "#PWRMC011")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:GND")
+    (at 284.48 91.44 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid 23c77bc6-cf13-5b72-88a9-79dd1283695d)
+    (property "Reference" "#PWRMC012"
+      (at 284.48 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Value" "GND"
+      (at 284.48 95.25 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Footprint" ""
+      (at 284.48 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 284.48 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid cccf051d-922f-5cc3-a0e7-87eb5facd267)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "#PWRMC012")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:GND")
+    (at 295.91 91.44 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid eb96287c-634a-5406-a0f6-61eb0c22e417)
+    (property "Reference" "#PWRMC013"
+      (at 295.91 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Value" "GND"
+      (at 295.91 95.25 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Footprint" ""
+      (at 295.91 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 295.91 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 3d211e71-584c-5eb9-8173-94d314c36fd8)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "#PWRMC013")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:GND")
+    (at 307.34 91.44 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid e25996e4-2f31-541c-aaa7-2ff77d647f62)
+    (property "Reference" "#PWRMC014"
+      (at 307.34 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Value" "GND"
+      (at 307.34 95.25 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Footprint" ""
+      (at 307.34 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 307.34 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 168cda6c-d02b-5318-8802-d0776a5825d6)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "#PWRMC014")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:GND")
+    (at 190.5 190.5 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid b65d17c2-9850-581a-8d60-1a6c6f410585)
+    (property "Reference" "#PWRMC015"
+      (at 190.5 190.5 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Value" "GND"
+      (at 190.5 194.31 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Footprint" ""
+      (at 190.5 190.5 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 190.5 190.5 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 5dd68fe0-fe95-5ea6-8896-4c3d57a64bf1)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "#PWRMC015")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:GND")
+    (at 162.56 180.34 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid 17a2b33f-455b-5dac-8571-3694b37a3623)
+    (property "Reference" "#PWRMC016"
+      (at 162.56 180.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Value" "GND"
+      (at 162.56 184.15 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Footprint" ""
+      (at 162.56 180.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 162.56 180.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 4101bc8d-efa4-50ec-92d7-6dfe477a3f74)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "#PWRMC016")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:+3V3")
+    (at 158.75 96.52 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid 7c314611-a564-5f4c-950b-eedbdb9b2017)
+    (property "Reference" "#PWRMC017"
+      (at 158.75 96.52 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Value" "+3V3"
+      (at 158.75 92.964 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 158.75 96.52 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 158.75 96.52 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid da85dac9-94c7-5fce-b8e0-62408bf07fa3)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "#PWRMC017")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:+3V3")
+    (at 111.76 114.3 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid d17a1afc-2d00-521f-83ba-3ef4eea803e7)
+    (property "Reference" "#PWRMC018"
+      (at 111.76 114.3 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Value" "+3V3"
+      (at 111.76 110.744 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 111.76 114.3 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 111.76 114.3 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 10ebb25d-24d8-5aa7-a932-aade024211f6)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "#PWRMC018")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:+3V3")
+    (at 66.04 121.92 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid 406bd13d-0566-5c62-a921-7423787940c6)
+    (property "Reference" "#PWRMC019"
+      (at 66.04 121.92 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Value" "+3V3"
+      (at 66.04 118.364 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 66.04 121.92 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 66.04 121.92 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid bdcc6ee3-be70-53fc-b5ee-cb6461a6eea5)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "#PWRMC019")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:GND")
+    (at 66.04 129.54 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid d928c847-a32d-5ae3-89f0-b54e844c1be2)
+    (property "Reference" "#PWRMC020"
+      (at 66.04 129.54 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Value" "GND"
+      (at 66.04 133.35 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Footprint" ""
+      (at 66.04 129.54 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 66.04 129.54 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid cf32be69-c057-5afb-a26a-4e7336c78460)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "#PWRMC020")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:GND")
+    (at 88.9 143.51 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid 12091313-0be6-5a14-a232-bc33cc03ba64)
+    (property "Reference" "#PWRMC021"
+      (at 88.9 143.51 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Value" "GND"
+      (at 88.9 147.32 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Footprint" ""
+      (at 88.9 143.51 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 88.9 143.51 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 9fa464b4-4f7b-56e4-98c7-7851105b2855)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "#PWRMC021")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:GND")
+    (at 121.92 157.48 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid d4af719a-fef9-5e46-8cd5-3e8231d5b611)
+    (property "Reference" "#PWRMC022"
+      (at 121.92 157.48 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Value" "GND"
+      (at 121.92 161.29 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Footprint" ""
+      (at 121.92 157.48 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 121.92 157.48 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 18542d6b-72d4-50e2-9ef5-7f657488acc9)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "#PWRMC022")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:GND")
+    (at 132.08 154.94 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid 7447a8fb-d9a6-57da-a9d2-c5c54f2093e7)
+    (property "Reference" "#PWRMC023"
+      (at 132.08 154.94 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Value" "GND"
+      (at 132.08 158.75 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Footprint" ""
+      (at 132.08 154.94 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 132.08 154.94 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 59d66955-342c-5dfa-8122-2faed2c74eaf)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "#PWRMC023")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:GND")
+    (at 147.32 154.94 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid d2619f1f-ed8e-52bb-9bbb-4c9d955d466d)
+    (property "Reference" "#PWRMC024"
+      (at 147.32 154.94 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Value" "GND"
+      (at 147.32 158.75 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Footprint" ""
+      (at 147.32 154.94 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 147.32 154.94 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid b093b4b5-7e7c-5195-84cf-edd55d926184)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "#PWRMC024")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:GND")
+    (at 139.7 167.64 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid ee13ed17-a509-5a37-b6c8-307deceef24c)
+    (property "Reference" "#PWRMC025"
+      (at 139.7 167.64 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Value" "GND"
+      (at 139.7 171.45 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Footprint" ""
+      (at 139.7 167.64 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 139.7 167.64 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 6d9fe8b2-8257-5d95-90be-4a84262e62fa)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "#PWRMC025")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:GND")
+    (at 132.08 185.42 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid ecbf8a44-26c1-5820-844d-ae01fb3a50bb)
+    (property "Reference" "#PWRMC026"
+      (at 132.08 185.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Value" "GND"
+      (at 132.08 189.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Footprint" ""
+      (at 132.08 185.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 132.08 185.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 5c455418-cbe7-5c7b-84c0-efdfbc1a7914)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "#PWRMC026")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:GND")
+    (at 116.84 195.58 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid dda5e2cb-171e-591c-a6f1-dffaab8cc12e)
+    (property "Reference" "#PWRMC027"
+      (at 116.84 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Value" "GND"
+      (at 116.84 199.39 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Footprint" ""
+      (at 116.84 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 116.84 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid c8f0f96c-eb33-5b70-88d0-ce123587bead)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "#PWRMC027")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:GND")
+    (at 83.82 190.5 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid 095b4a30-43dc-534f-a7a5-087348b367e5)
+    (property "Reference" "#PWRMC028"
+      (at 83.82 190.5 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Value" "GND"
+      (at 83.82 194.31 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Footprint" ""
+      (at 83.82 190.5 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 83.82 190.5 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid f42c694a-cefa-550c-8d60-63e9b7de61a9)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "#PWRMC028")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:GND")
+    (at 284.48 134.62 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid fd34e588-069f-585b-b5d5-90369c039f8a)
+    (property "Reference" "#PWRMC029"
+      (at 284.48 134.62 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Value" "GND"
+      (at 284.48 138.43 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Footprint" ""
+      (at 284.48 134.62 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 284.48 134.62 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid c1180d38-ea13-57ea-a5c7-30a8865a0801)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "#PWRMC029")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:GND")
+    (at 284.48 144.78 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid 0c286601-f54f-5fed-9e83-2ee8a21d0c33)
+    (property "Reference" "#PWRMC030"
+      (at 284.48 144.78 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Value" "GND"
+      (at 284.48 148.59 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Footprint" ""
+      (at 284.48 144.78 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 284.48 144.78 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 37ef031a-04d3-5abe-950c-377205979a74)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "#PWRMC030")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:GND")
+    (at 284.48 180.34 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid bf664749-d3c8-53aa-8c72-8a6bd5d3eb1b)
+    (property "Reference" "#PWRMC031"
+      (at 284.48 180.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Value" "GND"
+      (at 284.48 184.15 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Footprint" ""
+      (at 284.48 180.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 284.48 180.34 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 663cb493-7790-5dbd-b486-b21003d555f9)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "#PWRMC031")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:+3V3")
+    (at 259.08 157.48 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid 6c554c68-9c61-5006-8ba3-4ee86d847efe)
+    (property "Reference" "#PWRMC032"
+      (at 259.08 157.48 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Value" "+3V3"
+      (at 259.08 153.924 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 259.08 157.48 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 259.08 157.48 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid 556afd89-d22a-5c7b-b84e-01d21d9e5e65)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "#PWRMC032")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "LTE:GND")
+    (at 284.48 165.1 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid 7f271ff2-b276-57e4-841f-9478dd5cec0f)
+    (property "Reference" "#PWRMC033"
+      (at 284.48 165.1 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Value" "GND"
+      (at 284.48 168.91 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Footprint" ""
+      (at 284.48 165.1 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 284.48 165.1 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        hide
+      )
+    )
+    (pin "1"
+      (uuid ea93f865-55f5-5691-8393-7255ea836007)
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304"
+          (reference "#PWRMC033")
+          (unit 1)
+        )
+      )
+    )
+  )
+)

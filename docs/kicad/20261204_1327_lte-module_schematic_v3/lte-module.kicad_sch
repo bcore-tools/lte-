@@ -1,0 +1,299 @@
+(kicad_sch
+  (version 20230121)
+  (generator eeschema)
+  (uuid 2633869b-93d8-5272-b101-c2ce0b2aaa34)
+  (paper "A4")
+  (title_block
+    (title "LTE module board")
+    (date "2026-12-04")
+    (rev "v3")
+  )
+  (lib_symbols)
+  (sheet
+    (at 30 40)
+    (size 60 25)
+    (fields_autoplaced)
+    (stroke
+      (width 0.1524)
+      (type solid)
+    )
+    (fill
+      (color 0 0 0 0.0000)
+    )
+    (uuid 75722715-00af-548f-9331-e68477931e5c)
+    (property "Sheetname" "1 Power"
+      (at 30 39.3 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left bottom)
+      )
+    )
+    (property "Sheetfile" "power.kicad_sch"
+      (at 30 65.6 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left top)
+      )
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34"
+          (page "2")
+        )
+      )
+    )
+  )
+  (sheet
+    (at 110 40)
+    (size 60 25)
+    (fields_autoplaced)
+    (stroke
+      (width 0.1524)
+      (type solid)
+    )
+    (fill
+      (color 0 0 0 0.0000)
+    )
+    (uuid 15214f40-c673-5124-aa68-1e0397cddeb4)
+    (property "Sheetname" "2 Modem and SIM"
+      (at 110 39.3 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left bottom)
+      )
+    )
+    (property "Sheetfile" "modem.kicad_sch"
+      (at 110 65.6 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left top)
+      )
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34"
+          (page "3")
+        )
+      )
+    )
+  )
+  (sheet
+    (at 190 40)
+    (size 60 25)
+    (fields_autoplaced)
+    (stroke
+      (width 0.1524)
+      (type solid)
+    )
+    (fill
+      (color 0 0 0 0.0000)
+    )
+    (uuid e8bd7304-75cc-55db-97d2-ae0c308c164a)
+    (property "Sheetname" "3 USB"
+      (at 190 39.3 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left bottom)
+      )
+    )
+    (property "Sheetfile" "usb.kicad_sch"
+      (at 190 65.6 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left top)
+      )
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34"
+          (page "4")
+        )
+      )
+    )
+  )
+  (sheet
+    (at 30 90)
+    (size 60 25)
+    (fields_autoplaced)
+    (stroke
+      (width 0.1524)
+      (type solid)
+    )
+    (fill
+      (color 0 0 0 0.0000)
+    )
+    (uuid 65ae5e60-0a28-52fd-ab84-0c1a4acff082)
+    (property "Sheetname" "4 Host interface"
+      (at 30 89.3 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left bottom)
+      )
+    )
+    (property "Sheetfile" "host.kicad_sch"
+      (at 30 115.6 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left top)
+      )
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34"
+          (page "5")
+        )
+      )
+    )
+  )
+  (sheet
+    (at 110 90)
+    (size 60 25)
+    (fields_autoplaced)
+    (stroke
+      (width 0.1524)
+      (type solid)
+    )
+    (fill
+      (color 0 0 0 0.0000)
+    )
+    (uuid 807d20e8-fdd2-5bb8-8b2e-a8c024ece304)
+    (property "Sheetname" "5 Supervisor MCU"
+      (at 110 89.3 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left bottom)
+      )
+    )
+    (property "Sheetfile" "mcu.kicad_sch"
+      (at 110 115.6 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left top)
+      )
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34"
+          (page "6")
+        )
+      )
+    )
+  )
+  (text "LTE モジュール基板 回路図 v3"
+    (at 30 24 0)
+    (effects
+      (font
+        (size 3 3)
+        bold
+      )
+      (justify left bottom)
+    )
+    (uuid fada6a5f-ba32-5f56-aee4-c22e42c4e5b7)
+  )
+  (text "電源 12V（9〜18V）。Raspberry Pi の拡張基板（HAT+）外形。モデムは mini PCIe カード。"
+    (at 30 31 0)
+    (effects
+      (font
+        (size 1.6 1.6)
+      )
+      (justify left bottom)
+    )
+    (uuid 30b332d9-dfbc-530f-b1ca-91edc728ee5e)
+  )
+  (text "図の読み方"
+    (at 30 132 0)
+    (effects
+      (font
+        (size 2 2)
+        bold
+      )
+      (justify left bottom)
+    )
+    (uuid eb9d74ed-4ae4-5f57-abdf-ea7b8f43a62f)
+  )
+  (text "・接続は線で描いている。離れた場所や他のシートへは、同じ名前のラベルでつなぐ（枠付きのラベル = 複数のシートにまたがる信号）。"
+    (at 30 139 0)
+    (effects
+      (font
+        (size 1.5 1.5)
+      )
+      (justify left bottom)
+    )
+    (uuid 08bc24ed-60b2-5dcf-93de-62bad66f7af4)
+  )
+  (text "・青い × = どこにもつながないピン。赤い × が重なった部品 = 実装しない部品（パッドだけ用意）。PWR_FLAG は検査用の印で、部品ではない。"
+    (at 30 145 0)
+    (effects
+      (font
+        (size 1.5 1.5)
+      )
+      (justify left bottom)
+    )
+    (uuid 1ab6230b-7f7d-5108-8d3d-2893fac9b2fa)
+  )
+  (text "・1 電源: 入力保護、降圧 2 系統、逆流防止、モデムの電源スイッチ　2 モデム: mini PCIe ソケット、SIM 2 枚の切替　3 USB: 口 3 つと切替"
+    (at 30 151 0)
+    (effects
+      (font
+        (size 1.5 1.5)
+      )
+      (justify left bottom)
+    )
+    (uuid 4b127d82-6c0e-59f6-bcab-e6e4dcb82bcd)
+  )
+  (text "　4 ホスト接続: UART の切替、相手マイコン用コネクタ、40 ピン、I2C　5 監視マイコン: RP2040 とその周辺"
+    (at 30 157 0)
+    (effects
+      (font
+        (size 1.5 1.5)
+      )
+      (justify left bottom)
+    )
+    (uuid 4f51bd55-c606-507e-adc4-c10533a2a8bc)
+  )
+  (text "・部品の値と品番は試作前の案。LTE: で始まるシンボルとフットプリントは、この基板用に作ったもの（LTE.kicad_sym、LTE.pretty）。"
+    (at 30 163 0)
+    (effects
+      (font
+        (size 1.5 1.5)
+      )
+      (justify left bottom)
+    )
+    (uuid 9ffb4666-0de5-5cd5-91d8-0ae8030acc18)
+  )
+  (text "・検査: 回路の定義と、KiCad がこの図から読み取った接続を全ピンで照合して一致。KiCad の電気的ルール検査（ERC）は指摘 0 件。"
+    (at 30 169 0)
+    (effects
+      (font
+        (size 1.5 1.5)
+      )
+      (justify left bottom)
+    )
+    (uuid de4fe0e5-38c4-5b1e-a55e-62d0c98f8dc4)
+  )
+  (sheet_instances
+    (path "/"
+      (page "1")
+    )
+  )
+)

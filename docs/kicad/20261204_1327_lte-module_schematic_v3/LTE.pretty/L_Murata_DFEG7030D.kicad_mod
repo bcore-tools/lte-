@@ -1,0 +1,237 @@
+(footprint "L_Murata_DFEG7030D"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Murata DFEG7030D metal alloy power inductor, 7.0x6.6mm, height 3.0mm max (Murata reference specification J(E)TE243C-9124-01 p.1 dimensions, p.4 recommended PCB pattern); bottom side reflow is not guaranteed by Murata (p.9)")
+	(tags "inductor Murata DFEG7030D DFEG 7030")
+	(property "Reference" "REF**"
+		(at 0 -4.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "4c9bb3b0-cf87-4770-b555-f46cf279e829")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "L_Murata_DFEG7030D"
+		(at 0 4.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "35670201-91b0-48ee-822b-b8ee51d3d51b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "Murata reference specification J(E)TE243C-9124-01"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a7e710ed-983c-4575-84bd-e5cb653c0ea8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Murata DFEG7030D power inductor"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3bdbe90c-4da3-441e-b4e2-af0b6baedb6d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -3.61 -3.41)
+		(end -3.61 -2.01)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "49fbda55-c18d-4e0b-a716-5aeeabba718d")
+	)
+	(fp_line
+		(start -3.61 -3.41)
+		(end 3.61 -3.41)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9a522d14-7d7b-4f31-927c-dc6e4910efde")
+	)
+	(fp_line
+		(start -3.61 3.41)
+		(end -3.61 2.01)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0cbd825d-b48b-498a-ae2a-35572a65e103")
+	)
+	(fp_line
+		(start -3.61 3.41)
+		(end 3.61 3.41)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3cc3034c-377f-4bc7-a5f9-a11b4db30945")
+	)
+	(fp_line
+		(start 3.61 -3.41)
+		(end 3.61 -2.01)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c52bd7af-7441-42b4-a3a1-8f1bff8d9ee8")
+	)
+	(fp_line
+		(start 3.61 3.41)
+		(end 3.61 2.01)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "af90a987-9000-49e3-99fd-ec0a78258d83")
+	)
+	(fp_line
+		(start -4 -3.55)
+		(end 4 -3.55)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5edb8064-5db6-4fd0-acf0-12a165e4b649")
+	)
+	(fp_line
+		(start -4 3.55)
+		(end -4 -3.55)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "324edd6b-630b-4cd2-a826-dcd2e7e5f016")
+	)
+	(fp_line
+		(start 4 -3.55)
+		(end 4 3.55)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8b35300e-1d6f-4889-8121-24787631c3f6")
+	)
+	(fp_line
+		(start 4 3.55)
+		(end -4 3.55)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "857f9387-6b31-4f7c-abd9-2abcfb17d3a4")
+	)
+	(fp_line
+		(start -3.5 -3.3)
+		(end 3.5 -3.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fe1b6282-fd56-476b-85c3-aa1cab91cc2f")
+	)
+	(fp_line
+		(start -3.5 3.3)
+		(end -3.5 -3.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4672551b-ad12-48b4-9b21-f5ee14838d3e")
+	)
+	(fp_line
+		(start 3.5 -3.3)
+		(end 3.5 3.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3b09b456-f3be-44c2-8141-50ad47237548")
+	)
+	(fp_line
+		(start 3.5 3.3)
+		(end -3.5 3.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5b4de239-be97-49bb-a609-1b1132dd5d06")
+	)
+	(fp_circle
+		(center -1.4 -0.4)
+		(end -1.1 -0.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "df6b58e3-0c43-489a-8c45-f3953d1aac34")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 1.2 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "68e868ca-d876-4124-a95a-8da2adb45e9a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -2.8 0)
+		(size 1.9 3.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(zone_connect 2)
+		(uuid "af042387-ad1a-449c-bbd7-a9b7a8741693")
+	)
+	(pad "2" smd rect
+		(at 2.8 0)
+		(size 1.9 3.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(zone_connect 2)
+		(uuid "2e8dead2-30d1-4855-9fd8-1a017b95b421")
+	)
+	(embedded_fonts no)
+)

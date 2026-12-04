@@ -36,12 +36,6 @@ def draw(c):
     W((x, y), (x - 10, y))
     c.rise("R25", x - 6, y, top="+3V3")
     c.label((x - 10, y), "MDM_WAKE#", "l")
-    # reserved pins 6 and 16: test points (placed beyond the net names of the rows next to them)
-    for n, tp in ((6, "TP8"), (16, "TP9")):
-        x, y = P("J1", n)
-        W((x, y), (x + 11, y))
-        c.tp(tp, (x + 11, y), "r")
-        c.fields(tp, ref_at=(6.8, 0), hide_val=True)
     # USIM_PRESENCE: name one row lower, clear of the MDM_LED# label above it
     x, y = P("J1", 44)
     W((x, y), (x + 4, y), (x + 4, y + 3))
@@ -69,12 +63,13 @@ def draw(c):
     W(k, (138, RAIL + 17))
     W((148, RAIL + 17), (152, RAIL + 17))
     c.label((152, RAIL + 17), "MDM_LED#")
-    # card latch
-    c.place("H5", 74, 122)
-    c.fields("H5", ref_at=(-8.9, -4.0), val_at=(0.2, -4.0))
-    W(P("H5", "MP"), (60, 122))
-    c.power((60, 122), "GND")
-    N("カード固定用ラッチ（金具は GND）", 86, 123, 1.2)
+    # card fixing: two M2 spacers at the card holes
+    for ref, x in (("H5", 66), ("H6", 76)):
+        c.place(ref, x, 120)
+        c.fields(ref, hide_val=True)
+    W((66, 122), (76, 122), (82, 122))
+    c.power((82, 122), "GND")
+    N("H5・H6: カード固定用の M2 スペーサ（表面実装、GND に接続）。高さはソケットの実物を測って決める。", 88, 120, 1.2)
 
     # ------------------------------------------------------------ control lines
     N("制御線はトランジスタで Low に引く（マイコンの端子は直接つながない）", 12, 150)
