@@ -1,0 +1,141 @@
+static maps built in 2.4 s; grid 1301 x 1571; 113 pads already connected by hand-made copper or planes
+406 jobs: Counter({('plane', 0): 229, ('tree', 2): 119, ('plane', 2): 31, ('tree', 1): 27})
+  100 jobs done, queue 306, connections 100, removed-and-requeued 0, failed 0, 0 s
+  200 jobs done, queue 206, connections 200, removed-and-requeued 0, failed 0, 0 s
+  300 jobs done, queue 139, connections 287, removed-and-requeued 33, failed 1, 8 s
+  400 jobs done, queue 141, connections 335, removed-and-requeued 135, failed 1, 23 s
+  500 jobs done, queue 126, connections 328, removed-and-requeued 220, failed 1, 33 s
+  600 jobs done, queue 126, connections 340, removed-and-requeued 320, failed 4, 47 s
+  700 jobs done, queue 107, connections 356, removed-and-requeued 401, failed 4, 62 s
+  800 jobs done, queue 98, connections 351, removed-and-requeued 492, failed 14, 80 s
+  900 jobs done, queue 91, connections 372, removed-and-requeued 585, failed 27, 94 s
+  1000 jobs done, queue 90, connections 372, removed-and-requeued 684, failed 42, 108 s
+  1100 jobs done, queue 60, connections 394, removed-and-requeued 754, failed 67, 120 s
+  1200 jobs done, queue 50, connections 388, removed-and-requeued 844, failed 84, 134 s
+  1300 jobs done, queue 22, connections 418, removed-and-requeued 916, failed 110, 146 s
+retry 60 jobs
+  100 jobs done, queue 107, connections 364, removed-and-requeued 147, failed 13, 23 s
+  200 jobs done, queue 102, connections 356, removed-and-requeued 242, failed 19, 36 s
+  300 jobs done, queue 77, connections 384, removed-and-requeued 317, failed 43, 52 s
+  400 jobs done, queue 64, connections 377, removed-and-requeued 404, failed 77, 72 s
+  500 jobs done, queue 12, connections 415, removed-and-requeued 452, failed 126, 83 s
+tracks 2060 (2486 mm), vias 293, connections 425, not routed 137
+  not routed: {'net': 'Net-(U4-CT)', 'pad': 'C25.1', 'at': [54.605, 50.935], 'why': 'walled in by pads / hand-made copper'}
+  not routed: {'net': 'MDM_USB_DM', 'pad': 'J1.36', 'at': [53.9, 22.85], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'P5V_OK', 'pad': 'R88.1', 'at': [30.695, 53.945], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'P5V_OK', 'pad': 'U9.28', 'at': [40.6, 65.7375], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'P5V_OK', 'pad': 'U3.4', 'at': [10.3, 51.1], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'Net-(D21-K1)', 'pad': 'D21.1', 'at': [51.625, 61.4875], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'SIMPRES_REQ', 'pad': 'R31.1', 'at': [34.295, 69.145], 'why': 'no room left between routed tracks'}
+  not routed: {'net': '/2 Modem and SIM/MDM_WDIS#', 'pad': 'TP11.1', 'at': [56.075, 54.175], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'Net-(U1-FB)', 'pad': 'U1.5', 'at': [33.1, 62.595], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'Net-(U1-FB)', 'pad': 'R18.2', 'at': [33.515, 61.045], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'Net-(U1-FB)', 'pad': 'R19.1', 'at': [32.095, 60.945], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'Net-(U8-A)', 'pad': 'R59.2', 'at': [41.315, 54.945], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'Net-(D6-A)', 'pad': 'R23.2', 'at': [32.915, 59.745], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'Net-(U5-1DAT)', 'pad': 'U5.13', 'at': [58.225, 57.2625], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'USB_FORCE', 'pad': 'U9.27', 'at': [40.2, 65.7375], 'why': 'no room left between routed tracks'}
+  not routed: {'net': '/3 USB/USBPIC_DM', 'pad': 'U7.7', 'at': [27.975, 68.1125], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'VBUS_PC_SNS', 'pad': 'U9.31', 'at': [41.4375, 64.1], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'VBUS_PC_SNS', 'pad': 'R54.1', 'at': [45.645, 65.415], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'VBUS_PC_SNS', 'pad': 'R53.2', 'at': [36.345, 70.395], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'SIMPRES_REQ', 'pad': 'Q6.1', 'at': [29.225, 53.3425], 'why': 'no room left between routed tracks'}
+  not routed: {'net': '+1V1', 'pad': 'U9.45', 'at': [39.8, 58.8625], 'why': 'no room left between routed tracks'}
+  not routed: {'net': '+1V1', 'pad': 'C54.1', 'at': [39.305, 57.435], 'why': 'no room left between routed tracks'}
+  not routed: {'net': '+1V1', 'pad': 'U9.23', 'at': [38.6, 65.7375], 'why': 'no room left between routed tracks'}
+  not routed: {'net': '+1V1', 'pad': 'C53.1', 'at': [34.805, 68.93], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'SIM_SEL', 'pad': 'U5.2', 'at': [55.9625, 58.525], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'SIM_SEL', 'pad': 'U9.15', 'at': [35.4, 65.7375], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'UART_SEL', 'pad': 'U8.6', 'at': [36.655, 52.275], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'Net-(D22-K2)', 'pad': 'R38.2', 'at': [33.115, 58.545], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'MDM_PWR_EN', 'pad': 'U4.3', 'at': [55.15, 52.25], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'MDM_PWR_EN', 'pad': 'U9.7', 'at': [34.5625, 62.1], 'why': 'no room left between routed tracks'}
+  not routed: {'net': '/2 Modem and SIM/USIM_DATA', 'pad': 'U5.12', 'at': [58.9875, 58.025], 'why': 'no room left between routed tracks'}
+  not routed: {'net': '/2 Modem and SIM/USIM_DATA', 'pad': 'J1.10', 'at': [53.9, 36.45], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'P5V_OFF', 'pad': 'Q2.1', 'at': [40.9675, 58.325], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'P5V_OFF', 'pad': 'U9.29', 'at': [41.4375, 64.9], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'Net-(D21-K2)', 'pad': 'R34.2', 'at': [55.915, 61.545], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'Net-(U9-SWD)', 'pad': 'R80.1', 'at': [46.795, 65.545], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'VIN_P', 'pad': 'R2.1', 'at': [43.495, 58.045], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'Net-(U15-1Y)', 'pad': 'R63.1', 'at': [52.845, 50.115], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'WDIS_REQ', 'pad': 'R29.1', 'at': [33.145, 67.315], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'WDIS_REQ', 'pad': 'Q4.1', 'at': [44.3675, 53.125], 'why': 'no room left between routed tracks'}
+  not routed: {'net': '/3 USB/USBPC_DM', 'pad': 'J4.B7', 'at': [29.25, 71.455], 'why': 'no room left between routed tracks'}
+  not routed: {'net': '/3 USB/USBPC_DM', 'pad': 'U10.2', 'at': [29.1, 71.375], 'why': 'no room left between routed tracks'}
+  not routed: {'net': '/3 USB/USBPC_DM', 'pad': 'U6.7', 'at': [32.6375, 69.675], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'Net-(D21-K3)', 'pad': 'J2.C3', 'at': [51.64, 59.3], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'Net-(D21-K3)', 'pad': 'C35.1', 'at': [51.505, 58.835], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'Net-(D21-K3)', 'pad': 'R35.2', 'at': [54.645, 59.095], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'Net-(U9-SWCLK)', 'pad': 'R79.1', 'at': [46.845, 67.715], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'MCU_RI', 'pad': 'U9.12', 'at': [34.5625, 64.1], 'why': 'no room left between routed tracks'}
+  not routed: {'net': '/3 USB/USBPIA_CC1', 'pad': 'U11.4', 'at': [41.475, 72.67], 'why': 'no room left between routed tracks'}
+  not routed: {'net': '/3 USB/USBPIA_DM', 'pad': 'J5.A7', 'at': [42.75, 71.455], 'why': 'no room left between routed tracks'}
+  not routed: {'net': '/3 USB/USBPIA_DM', 'pad': 'U11.2', 'at': [42.475, 72.67], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'ADC_VIN', 'pad': 'R3.1', 'at': [44.545, 59.015], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'ADC_VIN', 'pad': 'R2.2', 'at': [44.515, 58.045], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'VBUS_PC', 'pad': 'J4.B4', 'at': [32.4, 71.455], 'why': 'walled in by pads / hand-made copper'}
+  not routed: {'net': 'VBUS_PC', 'pad': 'R90.1', 'at': [36.005, 72.88], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'VBUS_PC', 'pad': 'R53.1', 'at': [36.345, 71.415], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'VBUS_PC', 'pad': 'J4.A4', 'at': [27.6, 71.455], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'VBUS_PC', 'pad': 'J4.B9', 'at': [27.6, 71.455], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'VBUS_PC', 'pad': 'C45.1', 'at': [27.505, 70.83], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'VBUS_PC', 'pad': 'JP1.1', 'at': [29.275, 76.525], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'GND', 'pad': 'R19.2', 'at': [33.115, 60.945], 'why': 'no room left between routed tracks'}
+  not routed: {'net': '+3V3', 'pad': 'U7.9', 'at': [27.3125, 68.775], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'Net-(U9-GPIO25)', 'pad': 'U9.37', 'at': [41.4375, 61.7], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'ADC_5V', 'pad': 'R15.2', 'at': [45.645, 61.695], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'ADC_5V', 'pad': 'R16.1', 'at': [46.445, 60.515], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'ADC_5V', 'pad': 'U9.40', 'at': [41.4375, 60.5], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'Net-(D22-K3)', 'pad': 'D22.4', 'at': [17.3875, 66.425], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'Net-(D22-K3)', 'pad': 'J3.C3', 'at': [13.36, 67.1], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'Net-(D22-K2)', 'pad': 'D22.3', 'at': [15.9625, 66.425], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'Net-(D22-K2)', 'pad': 'J3.C2', 'at': [13.36, 64.9], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'ADC_3V3M', 'pad': 'C26.1', 'at': [38.205, 60.735], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'ADC_3V3M', 'pad': 'R22.1', 'at': [43.945, 56.815], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'ADC_3V3M', 'pad': 'R21.2', 'at': [42.815, 56.245], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'Net-(U9-GPIO24)', 'pad': 'U9.36', 'at': [41.4375, 62.1], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'Net-(U9-GPIO24)', 'pad': 'SW1.1', 'at': [60.175, 69.425], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'MDM_TXD', 'pad': 'TP13.1', 'at': [49.675, 57.475], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'MDM_TXD', 'pad': 'R61.1', 'at': [48.595, 55.745], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'MDM_TXD', 'pad': 'J1.13', 'at': [62.1, 35.25], 'why': 'no room left between routed tracks'}
+  not routed: {'net': '/4 Host interface/J8_TXD', 'pad': 'R60.2', 'at': [57.845, 55.195], 'why': 'no room left between routed tracks'}
+  not routed: {'net': '/4 Host interface/J8_TXD', 'pad': 'J8.2', 'at': [53.875, 76.75], 'why': 'no room left between routed tracks'}
+  not routed: {'net': '/4 Host interface/J8_TXD', 'pad': 'JP3.1', 'at': [33.675, 11.225], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'SIM1_CD', 'pad': 'J2.CD', 'at': [51.64, 63.7], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'SIM1_CD', 'pad': 'U9.17', 'at': [36.2, 65.7375], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'Net-(D22-K1)', 'pad': 'D22.1', 'at': [15.9625, 67.425], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'Net-(D22-K1)', 'pad': 'J3.C1', 'at': [13.36, 60.5], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'Net-(D22-K1)', 'pad': 'U5.15', 'at': [57.225, 57.2625], 'why': 'no room left between routed tracks'}
+  not routed: {'net': '/3 USB/USBPC_DM', 'pad': 'U7.5', 'at': [29.0375, 68.375], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'Net-(D21-K4)', 'pad': 'J2.C7', 'at': [51.64, 60.4], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'Net-(U5-2DAT)', 'pad': 'R40.1', 'at': [31.945, 58.015], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'MCU_TXD', 'pad': 'U9.2', 'at': [34.5625, 60.1], 'why': 'no room left between routed tracks'}
+  not routed: {'net': '+3V3', 'pad': 'C52.1', 'at': [33.78, 57.105], 'why': 'no room left between routed tracks'}
+  not routed: {'net': '/4 Host interface/J8_RTS', 'pad': 'R62.2', 'at': [57.845, 51.495], 'why': 'no room left between routed tracks'}
+  not routed: {'net': '/4 Host interface/J8_RTS', 'pad': 'J8.4', 'at': [56.375, 76.75], 'why': 'no room left between routed tracks'}
+  not routed: {'net': '+5V', 'pad': 'R15.1', 'at': [45.645, 62.715], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'Net-(U14-IO3)', 'pad': 'U14.7', 'at': [36.575, 57.38], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'UART_SEL', 'pad': 'U9.6', 'at': [34.5625, 61.7], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'MCU_RXD', 'pad': 'U9.3', 'at': [34.5625, 60.5], 'why': 'no room left between routed tracks'}
+  not routed: {'net': '+1V1', 'pad': 'C55.1', 'at': [37.205, 57.435], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'Net-(U9-USB_DP)', 'pad': 'U9.47', 'at': [39.0, 58.8625], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'MCU_LED_IN', 'pad': 'R69.2', 'at': [42.245, 50.895], 'why': 'no room left between routed tracks'}
+  not routed: {'net': '/3 USB/USBPIA_DP', 'pad': 'U6.2', 'at': [31.3125, 69.275], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'Net-(U9-GPIO23)', 'pad': 'U9.35', 'at': [41.4375, 62.5], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'INT_REQ', 'pad': 'R73.1', 'at': [45.645, 67.515], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'INT_REQ', 'pad': 'Q9.1', 'at': [23.3675, 53.125], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'Net-(D22-K4)', 'pad': 'R40.2', 'at': [31.945, 56.995], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'Net-(U14-DI(IO0))', 'pad': 'U14.5', 'at': [35.575, 57.38], 'why': 'no room left between routed tracks'}
+  not routed: {'net': '+3V3_MDM', 'pad': 'R21.1', 'at': [41.795, 56.245], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'Net-(U5-2RST)', 'pad': 'R38.1', 'at': [32.095, 58.545], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'Net-(D22-K3)', 'pad': 'R39.2', 'at': [30.745, 59.995], 'why': 'no room left between routed tracks'}
+  not routed: {'net': '/2 Modem and SIM/MDM_PERST#', 'pad': 'TP10.1', 'at': [56.075, 53.875], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'Net-(U9-USB_DM)', 'pad': 'R83.1', 'at': [37.595, 55.045], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'RST_REQ', 'pad': 'R28.1', 'at': [30.295, 61.045], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'RST_REQ', 'pad': 'Q3.1', 'at': [41.4675, 44.825], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'I2C_SDA', 'pad': 'U9.4', 'at': [34.5625, 60.9], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'Net-(U5-2CLK)', 'pad': 'U5.7', 'at': [57.725, 60.2875], 'why': 'no room left between routed tracks'}
+  not routed: {'net': '/4 Host interface/J8_CTS', 'pad': 'D23.5', 'at': [53.7875, 55.425], 'why': 'no room left between routed tracks'}
+  not routed: {'net': '/4 Host interface/J8_CTS', 'pad': 'J8.5', 'at': [57.625, 76.75], 'why': 'no room left between routed tracks'}
+  not routed: {'net': 'MDM_DTR', 'pad': 'Q5.3', 'at': [50.3425, 52.175], 'why': 'no room left between routed tracks'}
+done
