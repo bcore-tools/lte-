@@ -1,0 +1,91 @@
+﻿Reference,Qty,Value,Symbol,Footprint,Part number / candidate,DNP,Note
+C1,1,47u 35V,C_Polarized,Capacitor_SMD:CP_Elec_6.3x5.8,Panasonic EEE-FP1V470AP (6.3 x 5.8 mm) or equivalent,,damps hot-plug ringing. Size from distributor listings
+C2 C14 C15 C26 C30 C33 C37 C41 C42 C43 C44 C46 C47 C49 C54 C55 C56 C57 C58 C59 C60 C61 C62 C63,24,100n,C,Capacitor_SMD:C_0402_1005Metric,,,"DVDD; IOVDD x6, USB_VDD, ADC_AVDD; flash"
+C3 C4 C16 C17,4,10u 50V,C,Capacitor_SMD:C_1210_3225Metric,,,
+C5 C18,2,220n 50V,C,Capacitor_SMD:C_0603_1608Metric,,,
+C6 C19 C45 C52 C53,5,1u,C,Capacitor_SMD:C_0603_1608Metric,,,VREG_IN; VREG_VOUT
+C7 C20,2,100n,C,Capacitor_SMD:C_0603_1608Metric,,,
+C8 C9 C10 C11 C13,5,22u 16V,C,Capacitor_SMD:C_1210_3225Metric,,,X7R 1210; X7R 1210 (same as TI EVM SNVU664): less capacitance loss under DC bias
+C12,1,2.2n,C,Capacitor_SMD:C_0402_1005Metric,,,output slew about 0.9 V/ms
+C21 C22 C23 C24 C29,5,22u 16V,C,Capacitor_SMD:C_1206_3216Metric,,,
+C25,1,4.7n,C,Capacitor_SMD:C_0402_1005Metric,,,rise time about 5 ms
+C27 C28,2,330u 6.3V,C_Polarized,Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D,Murata ECASD60J337M009KA0,,
+C31 C34 C35 C36 C38 C39 C40,7,33p,C,Capacitor_SMD:C_0402_1005Metric,,,
+C32,1,10p,C,Capacitor_SMD:C_0402_1005Metric,,,
+C48,1,100n,C,Capacitor_SMD:C_0402_1005Metric,,DNP,
+C50 C51,2,15p,C,Capacitor_SMD:C_0402_1005Metric,,,
+D1,1,12V,D_Zener,Diode_SMD:D_SOD-323,onsemi MM3Z12VT1G,,limits Q1 Vgs (abs max -20 V)
+D2,1,SMBJ20A,D_Zener,Diode_SMD:D_SMB,"SMBJ20A (unidirectional TVS, 600 W)",,"stand-off 20 V, clamp 32.4 V max"
+D3 D4 D5,3,MBRA340,D_Schottky,Diode_SMD:D_SMA,onsemi MBRA340T3G or SS34,,
+D6 D7 D8 D10,4,green,LED,LED_SMD:LED_0603_1608Metric,,,MCU alive; network status (LED_WWAN#); power; status
+D9,1,yellow,LED,LED_SMD:LED_0603_1608Metric,,,SIM2 selected
+D21 D22 D23 D24,4,DF5A6.8LJE,DF5A6.8LJE,Package_TO_SOT_SMD:SOT-553,Toshiba DF5A6.8LJE,,
+F1,1,5A slow,Fuse,Fuse:Fuse_Littelfuse-NANO2-451_453,"Littelfuse 0452005.MRL (NANO2 Slo-Blo, 5 A, 125 V)",,ratings from distributor listings (maker site refused automated access)
+H1 H2 H3 H4,4,M2.5,MountingHole_Pad,MountingHole:MountingHole_2.7mm_M2.5_Pad,,,
+H5,1,card latch,MM60-EZH059,Connector_PCBEdge:JAE_MM60-EZH059-Bx_BUS_PCI_Express_Holder,JAE MM60-EZH059-B5 (candidate),,footprint: KiCad library. Maker drawing not obtained; position against the socket to be checked
+J1,1,mini PCIe 52P,MINI_PCIE_52,Connector_PCBEdge:BUS_PCI_Express_Mini,JAE MM60-52B1-E1-R650 (candidate),,land pattern: KiCad library (PCI Express Mini Card spec rev 1.2). Maker drawing not obtained
+J2 J3,2,nanoSIM,NSIM-12-A,LTE:nanoSIM_SameSky_NSIM-12-A,Same Sky NSIM-12-A,,"push-push, card detect closes to GND when a card is in"
+J4 J5 J6,3,USB-C 16P,USB_C_Receptacle_USB2.0_16P,LTE:USB_C_Receptacle_Neltron_5077CR-16-SMC2,Neltron 5077CR-16-SMC2-BK-TR,,PC port.; to Raspberry Pi USB-A (cable B). VBUS is sense only.; to Raspberry Pi USB-C (cable A). VBUS not connected.
+J7,1,B2P-VH,Conn_01x02,Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical,JST B2P-VH,,"DC 12V in. Pin 1 = +, pin 2 = GND"
+J8,1,BM08B-GHS-TBT,Conn_01x08_MountingPin,Connector_JST:JST_GH_BM08B-GHS-TBT_1x08-1MP_P1.25mm_Vertical,JST BM08B-GHS-TBT,,"1 GND, 2 TXD(out), 3 RXD(in), 4 RTS(out), 5 CTS(in), 6 RI(out), 7 DTR(in), 8 3.3V ref"
+J9,1,BM04B-SRSS-TB,Conn_01x04_MountingPin,Connector_JST:JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical,JST BM04B-SRSS-TB,,"Qwiic order: GND, 3.3V, SDA, SCL"
+J10,1,BM03B-SRSS-TB,Conn_01x03_MountingPin,Connector_JST:JST_SH_BM03B-SRSS-TB_1x03-1MP_P1.00mm_Vertical,JST BM03B-SRSS-TB,,"Raspberry Pi 3-pin debug connector (RP-003139-SP-4): 1 SC (SWCLK), 2 GND, 3 SD (SWDIO)"
+J11,1,2x20 socket,Conn_02x20_Odd_Even,Connector_PinSocket_2.54mm:PinSocket_2x20_P2.54mm_Vertical,"4UCON 12313 (SparkFun PRT-14017): 2x20 socket, 13.5 mm tall",,mounted on the bottom side; gives 16 mm board spacing
+JP1,1,bridged,SolderJumper_2_Bridged,Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm,,,cut to disable power from the PC USB port
+JP2 JP3,2,open,SolderJumper_2_Open,Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm,,,close to let the Raspberry Pi receive from the modem; close to let the Raspberry Pi send to the modem
+L1,1,6.8uH,L,Inductor_SMD:L_Vishay_IHLP-4040,Vishay IHLP4040DZER6R8M01 (10 x 10 x 4 mm),,Isat must be >= 6.2 A (ISC max of LMR33640). Ratings from distributor listings
+L2,1,4.7uH,L,LTE:L_Murata_DFEG7030D,Murata DFEG7030D-4R7M=P3 (7.0 x 6.6 x 3.0 mm),,Isat 4.2 A min / 5.6 A typ (Murata spec J(E)TE243C-9124-01); LMR33630 ILIMIT max 4.1 A
+Q1,1,XPH4R714MC,XPH4R714MC,LTE:Toshiba_SOP-Advance-WF,Toshiba XPH4R714MC (SOP Advance(WF) 5 x 6 mm),,"P-ch -40 V / -60 A, 4.7 mOhm max at -10 V; reverse polarity protection"
+Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9,8,BSS138,BSS138,Package_TO_SOT_SMD:SOT-23,"BSS138 (onsemi) or equivalent, Vth <= 1.5 V",,
+R1 R2 R4 R6 R7 R9 R10 R12 R17 R18 R25 R27 R28 R29 R30 R31 R32 R37 R41 R45 R55 R57 R64 R69 R73,25,100k,R,Resistor_SMD:R_0402_1005Metric,,,SIM1 by default; host by default; idle high when no host is connected
+R3 R15 R16 R20 R21 R22 R42 R44 R46 R53 R70 R71 R77 R87,14,10k,R,Resistor_SMD:R_0402_1005Metric,,,modem power is on by default; to MCU
+R5,1,18k,R,Resistor_SMD:R_0402_1005Metric,,,
+R8,1,23.7k,R,Resistor_SMD:R_0402_1005Metric,,,
+R11,1,39k,R,Resistor_SMD:R_0402_1005Metric,,,
+R13,1,24.9k,R,Resistor_SMD:R_0402_1005Metric,,,output cut above about 6.0 V
+R14,1,620R,R,Resistor_SMD:R_0402_1005Metric,,,current limit about 5.4 A (3334 / R)
+R19,1,43.2k,R,Resistor_SMD:R_0402_1005Metric,,,
+R23 R56 R61 R63 R66 R67 R78 R81 R84 R85 R86,11,1k,R,Resistor_SMD:R_0402_1005Metric,,,
+R24 R72,2,0R,R,Resistor_SMD:R_0402_1005Metric,,DNP,fit only for cards that need 3.3 V on pin 24; fit to supply 3.3 V to J9
+R26,1,470R,R,Resistor_SMD:R_0402_1005Metric,,,
+R33 R43 R54,3,15k,R,Resistor_SMD:R_0402_1005Metric,,,per Quectel reference design
+R34 R35 R36 R38 R39 R40,6,0R,R,Resistor_SMD:R_0402_1005Metric,,,0 to 22 ohm
+R47 R48 R49 R50,4,5.1k,R,Resistor_SMD:R_0402_1005Metric,,,
+R51 R52,2,5.1k,R,Resistor_SMD:R_0402_1005Metric,,DNP,decide after the Raspberry Pi test
+R58 R59 R60 R62 R65 R79 R80,7,100R,R,Resistor_SMD:R_0402_1005Metric,,,source termination per the debug connector specification; place at the RP2040
+R68,1,220R,R,Resistor_SMD:R_0402_1005Metric,,,"3.3 V reference, small current only. 220R keeps a short to GND at 50 mW (0402 rating 63 mW)"
+R74 R75,2,3.9k,R,Resistor_SMD:R_0402_1005Metric,,DNP,
+R76,1,1k,R,Resistor_SMD:R_0402_1005Metric,,DNP,
+R82 R83,2,27R,R,Resistor_SMD:R_0402_1005Metric,,,
+SW1,1,B3U-1000P,SW_Push,Button_Switch_SMD:SW_SPST_B3U-1000P,,,
+TP1,1,VIN_P,TestPoint,TestPoint:TestPoint_Pad_D1.0mm,,,
+TP2 TP3 TP17,3,GND,TestPoint,TestPoint:TestPoint_Pad_D1.0mm,,,
+TP4,1,+5V,TestPoint,TestPoint:TestPoint_Pad_D1.0mm,,,
+TP5,1,BA_PG,TestPoint,TestPoint:TestPoint_Pad_D1.0mm,,,
+TP6,1,+3V3,TestPoint,TestPoint:TestPoint_Pad_D1.0mm,,,
+TP7,1,+3V3_MDM,TestPoint,TestPoint:TestPoint_Pad_D1.0mm,,,
+TP8,1,pin6,TestPoint,TestPoint:TestPoint_Pad_D1.0mm,,,
+TP9,1,pin16,TestPoint,TestPoint:TestPoint_Pad_D1.0mm,,,
+TP10,1,PERST#,TestPoint,TestPoint:TestPoint_Pad_D1.0mm,,,
+TP11,1,W_DIS#,TestPoint,TestPoint:TestPoint_Pad_D1.0mm,,,
+TP12,1,VBUS_PIC,TestPoint,TestPoint:TestPoint_Pad_D1.0mm,,,
+TP13,1,MDM_TXD,TestPoint,TestPoint:TestPoint_Pad_D1.0mm,,,
+TP14,1,MDM_RXD,TestPoint,TestPoint:TestPoint_Pad_D1.0mm,,,
+TP15,1,ID_WP,TestPoint,TestPoint:TestPoint_Pad_D1.0mm,,,
+TP16,1,BOOTSEL,TestPoint,TestPoint:TestPoint_Pad_D1.0mm,,,
+TP18,1,RUN,TestPoint,TestPoint:TestPoint_Pad_D1.0mm,,,
+TP19,1,USB_DP,TestPoint,TestPoint:TestPoint_Pad_D1.0mm,,,
+TP20,1,USB_DM,TestPoint,TestPoint:TestPoint_Pad_D1.0mm,,,
+TP21,1,GP29,TestPoint,TestPoint:TestPoint_Pad_D1.0mm,,,
+U1,1,LMR33630ADDA,LMR33630ADDA,Package_SO:Texas_HSOP-8-1EP_3.9x4.9mm_P1.27mm_ThermalVias,TI LMR33630ADDAR,,
+U2,1,LMR33640ADDA,LMR33640ADDA,Package_SO:Texas_HSOP-8-1EP_3.9x4.9mm_P1.27mm_ThermalVias,TI LMR33640ADDAR,,
+U3,1,TPS259470ARPW,TPS259470ARPW,LTE:Texas_RPW0010A_VQFN-HR-10_2x2mm,TI TPS259470ARPW,,reverse current blocking eFuse
+U4,1,TPS22975DSG,TPS22975DSG,Package_SON:WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm,TI TPS22975DSGR,,
+U5,1,FSA2567MPX,FSA2567MPX,Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP1.9x1.9mm,onsemi FSA2567MPX,,exposed pad is not connected to GND inside (datasheet); land pattern to be checked
+U6 U7,2,TC7USB40MU,TC7USB40MU,Package_DFN_QFN:UQFN-10_1.4x1.8mm_P0.4mm,Toshiba TC7USB40MU,,"OE#=H: off; S=L: D=1D, S=H: D=2D"
+U8,1,TC7SB3157CFU,TC7SB3157CFU,Package_TO_SOT_SMD:SOT-363_SC-70-6,Toshiba TC7SB3157CFU,,"S=L: A=B1, S=H: A=B2"
+U9,1,RP2040,RP2040,Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm,Raspberry Pi RP2040,,
+U10 U11 U12,3,TPD4E05U06DQA,TPD4E05U06DQA,Package_SON:USON-10_2.5x1.0mm_P0.5mm,TI TPD4E05U06DQAR,,
+U13,1,24LC32,24LC32,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,24LC32 / CAT24C32,DNP,"HAT+ ID EEPROM, pads only"
+U14,1,W25Q16JVUXIQ,W25Q16JVUXIQ,Package_SON:Winbond_USON-8-1EP_3x2mm_P0.5mm_EP0.2x1.6mm,Winbond W25Q16JVUXIQ,,2 MB QSPI flash (same part as Raspberry Pi Pico)
+Y1,1,12MHz,Crystal_GND24,Crystal:Crystal_SMD_Abracon_ABM8G-4Pin_3.2x2.5mm,Abracon ABM8-272-T3,,

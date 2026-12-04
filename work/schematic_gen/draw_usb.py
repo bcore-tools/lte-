@@ -31,6 +31,7 @@ def port(c, j, esd, y, tag, r_cc1, r_cc2, x_cc1=56):
     c.label((44, y + 10), tag + "_DP")
     # ESD array: joined by net names (wiring it would need crossings in the pair)
     c.place(esd, EX, y - 10)
+    c.fields(esd, val_at=(11.0, 11.3))          # clear of the GND pin
     for pin in ("1", "2", "4", "5"):
         c.stub(esd, pin, 2)
     c.power(P(esd, "3"), "GND")

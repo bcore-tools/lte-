@@ -14,11 +14,11 @@ def draw(c):
     N("内蔵レギュレータの出力 1.1V", 100, 58, 1.3)
     W(P("U9", "VREG_VOUT"), (146, 66))
     W(P("U9", "23"), (148, 66))
-    W((148, 66), (114, 66))
+    W((148, 66), (112, 66))
     c.hang("C53", 138, 66)
-    c.hang("C54", 130, 66)
-    c.hang("C55", 122, 66)
-    c.power((114, 66), "+1V1")
+    c.hang("C54", 129, 66)
+    c.hang("C55", 120, 66)
+    c.power((112, 66), "+1V1")
 
     # +3V3 (IOVDD x6, USB_VDD, ADC_AVDD, VREG_IN)
     N("3.3V 電源ピンのコンデンサ（IOVDD 6本・USB_VDD・ADC_AVDD に 100n、VREG_IN に 1u）", 170, 58, 1.3)
@@ -26,13 +26,13 @@ def draw(c):
     W(P("U9", "USB_VDD"), (154, 66))
     W(P("U9", "ADC_AVDD"), (156, 66))
     W(P("U9", "VREG_IN"), (158, 66))
-    W((152, 66), (234, 66))
+    W((152, 66), (242, 66))
     c.power((163, 66), "+3V3")
     for i, ref in enumerate(("C52", "C56", "C57", "C58", "C59", "C60", "C61", "C62", "C63")):
-        c.hang(ref, 170 + 8 * i, 66)
+        c.hang(ref, 170 + 9 * i, 66)
 
-    # GPIO: names only (the other ends are on other sheets or in the small groups on the right)
-    for i in range(26):
+    # GPIO0..21: names only (the other ends are on other sheets)
+    for i in range(22):
         c.stub("U9", f"GPIO{i}", 2)
     c.stub("U9", "GPIO26_ADC0", 2)
     c.stub("U9", "GPIO27_ADC1", 2)
@@ -111,22 +111,21 @@ def draw(c):
     c.power((66, 150), "GND")
 
     # ------------------------------------------------------------ LEDs and button
-    N("表示 LED", 204, 92, 1.3)
-    for y, lab, rr, dd, txt in ((100, "LED_STAT", "R84", "D8", "状態"),
-                                (110, "LED_SIM2", "R85", "D9", "SIM2 を選択中"),
-                                (120, "LED_ACT", "R86", "D10", "マイコン動作中")):
-        c.label((210, y), lab, "l")
-        l, r = c.H(rr, 217, y, left=lab)
-        W((210, y), l)
-        l2, r2 = c.H(dd, 227, y, left=lab + "_A")
+    N("表示 LED とボタン", 204, 98, 1.3)
+    def led(y, rr, dd, txt):
+        l, r = c.H(rr, 207, y)
+        l2, r2 = c.H(dd, 217, y, left=c.parts[rr].pinnet["2"])
         W(r, l2)
-        W(r2, (234, y))
-        c.power((234, y), "GND")
-        N(txt, 238, y, 1.3)
-    N("ボタン", 204, 131, 1.3)
-    c.label((210, 138), "BTN", "l")
-    c.place("SW1", 226, 138)
-    W((210, 138), P("SW1", "1"))
-    c.rise("R87", 216, 138)
-    W(P("SW1", "2"), (234, 138))
-    c.power((234, 138), "GND")
+        W(r2, (224, y))
+        c.power((224, y), "GND")
+        N(txt, 228, y + 0.5, 1.3)
+        return l
+    W(P("U9", "GPIO22"), (192, 126), (192, 106), led(106, "R84", "D8", "状態"))
+    W(P("U9", "GPIO23"), (196, 128), (196, 114), led(114, "R85", "D9", "SIM2 を選択中"))
+    W(P("U9", "GPIO25"), (190, 132), (190, 142), led(142, "R86", "D10", "マイコン動作中"))
+    c.place("SW1", 216, 130)
+    W(P("U9", "GPIO24"), P("SW1", "1"))
+    c.rise("R87", 204, 130)
+    W(P("SW1", "2"), (224, 130))
+    c.power((224, 130), "GND")
+    N("ボタン", 228, 130.5, 1.3)

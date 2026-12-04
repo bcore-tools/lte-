@@ -23,7 +23,7 @@ FP = dict(
     hole="MountingHole:MountingHole_2.7mm_M2.5_Pad",
     sjo="Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm",
     sjb="Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm",
-    usbc="LTE:USB_C_Receptacle_Neltron_5077CR-16-SMC2", pfet="LTE:Toshiba_TSON-Advance-WF",
+    usbc="LTE:USB_C_Receptacle_Neltron_5077CR-16-SMC2", pfet="LTE:Toshiba_SOP-Advance-WF",
     efuse="LTE:Texas_RPW0010A_VQFN-HR-10_2x2mm", l7030="LTE:L_Murata_DFEG7030D", l4040="Inductor_SMD:L_Vishay_IHLP-4040",
     sim="LTE:nanoSIM_SameSky_NSIM-12-A", flash="Package_SON:Winbond_USON-8-1EP_3x2mm_P0.5mm_EP0.2x1.6mm",
     pcie="Connector_PCBEdge:BUS_PCI_Express_Mini", latch="Connector_PCBEdge:JAE_MM60-EZH059-Bx_BUS_PCI_Express_Holder",
@@ -42,7 +42,7 @@ S_SW = libsym("Switch:SW_Push")
 S_USBC = libsym("Connector:USB_C_Receptacle_USB2.0_16P")
 S_ESD4 = libsym("Power_Protection:TPD4E05U06DQA")
 
-S_PFET = remapsym("XPN9R614MC", "Transistor_FET:BSS84", {"1": ["4"], "2": ["1", "2", "3"], "3": ["5", "6", "7", "8"]}, ref="Q")
+S_PFET = remapsym("XPH4R714MC", "Transistor_FET:BSS84", {"1": ["4"], "2": ["1", "2", "3"], "3": ["5", "6", "7", "8"]}, ref="Q")
 S_LS = boxsym("TPS22975DSG", [(["1", "2"], "VIN", PI), ("4", "VBIAS", PI), ("3", "ON", IN)],
               [(["7", "8"], "VOUT", PO), ("6", "CT"), None], bottom=[(["5", "9"], "GND", PI)])
 S_EF = boxsym("TPS259470ARPW", [("5", "IN", PI), ("1", "EN/UVLO", IN), ("2", "OVLO", IN), ("9", "ILM"), ("10", "ITIMER")],
@@ -75,7 +75,8 @@ _pcie_t = {"VCC_3V3": PI, "GND": PI, "WAKE#": OC, "UART_RX": IN, "UART_TX": OUT,
            "DTR": IN, "W_DISABLE#": IN, "PERST#": IN, "LED_WWAN#": OC, "USIM_VDD": PO, "USIM_DATA": BI, "USIM_CLK": OUT,
            "USIM_RST": OUT, "USIM_PRESENCE": IN, "USB_DM": BI, "USB_DP": BI}
 S_PCIE = boxsym("MINI_PCIE_52", [(str(2 * i + 1), n, _pcie_t.get(n, PA)) for i, n in enumerate(_pcie_l)],
-                [(str(2 * i + 2), n, _pcie_t.get(n, PA)) for i, n in enumerate(_pcie_r)], ref="J", width=36)
+                [(str(2 * i + 2), n, _pcie_t.get(n, PA)) for i, n in enumerate(_pcie_r)], ref="J", width=36,
+                bottom=[("MP", "MP")])
 
 def conn(n, mp=True):
     return libsym(f"Connector_Generic_MountingPin:Conn_01x{n:02d}_MountingPin" if mp else f"Connector_Generic:Conn_01x{n:02d}")
@@ -151,8 +152,8 @@ title("1. 電源入力（12V）: ヒューズ → 逆接続防止 FET → サー
 note("動作 9〜18V。SMBJ20A は 22.2V 以上で導通（制限電圧 最大 32.4V < 降圧 IC の絶対最大 38V）。24V 系は接続不可。", 15, 23)
 at("J7", "B2P-VH", conn(2, mp=False), {"Pin_1": "VIN_RAW", "Pin_2": "GND"}, 45.72, 40.64,
    fp="Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical", mpn="JST B2P-VH", note="DC 12V in. Pin 1 = +, pin 2 = GND")
-at("Q1", "XPN9R614MC", S_PFET, {"D": "VIN_F", "S": "VIN_P", "G": "Q1_G"}, 121.92, 40.64,
-   fp=FP["pfet"], mpn="Toshiba XPN9R614MC", note="P-ch -40V, reverse polarity protection")
+at("Q1", "XPH4R714MC", S_PFET, {"D": "VIN_F", "S": "VIN_P", "G": "Q1_G"}, 121.92, 40.64,
+   fp=FP["pfet"], mpn="Toshiba XPH4R714MC (SOP Advance(WF) 5 x 6 mm)", note="P-ch -40 V / -60 A, 4.7 mOhm max at -10 V; reverse polarity protection")
 flow(45.72, 68.58, cols=2)
 FUSE("5A slow", "VIN_RAW", "VIN_F", mpn="Littelfuse 0452005.MRL (NANO2 Slo-Blo, 5 A, 125 V)",
      note="ratings from distributor listings (maker site refused automated access)")
@@ -195,14 +196,14 @@ R("100k", "+5V2", "BB_FB")
 R("23.7k", "BB_FB", "GND")
 R("100k", "+3V3", "P5V_OK")
 for _ in range(4):
-    C("22u 16V", "+5V2", "GND", fp=FP["c1206"])
+    C("22u 16V", "+5V2", "GND", fp=FP["c1210"], note="X7R 1210 (same as TI EVM SNVU664): less capacitance loss under DC bias")
 R("100k", "+5V2", "EF_EN")
 R("39k", "EF_EN", "GND")
 R("100k", "+5V2", "EF_OV")
 R("24.9k", "EF_OV", "GND", note="output cut above about 6.0 V")
 R("620R", "EF_ILM", "GND", note="current limit about 5.4 A (3334 / R)")
 C("2.2n", "EF_DVDT", "GND", note="output slew about 0.9 V/ms")
-C("22u 16V", "+5V", "GND", fp=FP["c1206"])
+C("22u 16V", "+5V", "GND", fp=FP["c1210"], note="X7R 1210")
 C("100n", "+5V", "GND")
 R("10k", "+5V", "ADC_5V")
 R("10k", "ADC_5V", "GND")
@@ -258,6 +259,7 @@ for n in range(1, 53):
     pc[str(n)] = None
 for n in gnd: pc[str(n)] = "GND"
 for n in (2, 39, 41, 52): pc[str(n)] = "+3V3_MDM"
+pc["MP"] = "GND"            # hold-down tabs of the socket (two pads "MP" in the KiCad footprint)
 pc.update({"1": "MDM_WAKE#", "8": "USIM_VDD", "10": "USIM_DATA", "12": "USIM_CLK", "14": "USIM_RST",
            "44": "USIM_PRES", "11": "MDM_RXD", "13": "MDM_TXD", "23": "MDM_CTS", "25": "MDM_RTS", "17": "MDM_RI",
            "31": "MDM_DTR", "20": "MDM_WDIS#", "22": "MDM_PERST#", "42": "MDM_LED#", "36": "MDM_USB_DM",
@@ -407,7 +409,7 @@ R("100k", "MDM_CTS", "GND")
 R("100R", "MDM_RI", "J8_RI")
 R("1k", "MDM_RI", "MCU_RI")
 R("1k", "J8_DTR", "MDM_DTR")
-R("100R", "+3V3", "J8_3V3", note="3.3 V reference, small current only")
+R("220R", "+3V3", "J8_3V3", note="3.3 V reference, small current only. 220R keeps a short to GND at 50 mW (0402 rating 63 mW)")
 R("100k", "MDM_LED#", "MCU_LED_IN")
 TP("MDM_TXD", 259.08, 40.64, "MDM_TXD")
 TP("MDM_RXD", 271.78, 40.64, "MDM_RXD")
@@ -500,8 +502,13 @@ TP("GP29", 360.68, 76.2, "GP29")
 d.root_texts = [
     ("LTE モジュール基板 回路図 " + REV, 30, 24, 3.0, True),
     ("電源 12V（9〜18V）。Raspberry Pi の拡張基板（HAT+）外形。モデムは mini PCIe カード。", 30, 31, 1.6, False),
-    ("この回路図はプログラムから生成している（接続は線ではなくネット名で示す）。", 30, 140, 1.6, False),
-    ("部品の値・品番は試作前の案。LTE: で始まるフットプリントは、この基板用に作成したもの（LTE.pretty）。", 30, 146, 1.6, False),
+    ("図の読み方", 30, 132, 2.0, True),
+    ("・接続は線で描いている。離れた場所や他のシートへは、同じ名前のラベルでつなぐ（枠付きのラベル = 複数のシートにまたがる信号）。", 30, 139, 1.5, False),
+    ("・青い × = どこにもつながないピン。赤い × が重なった部品 = 実装しない部品（パッドだけ用意）。PWR_FLAG は検査用の印で、部品ではない。", 30, 145, 1.5, False),
+    ("・1 電源: 入力保護、降圧 2 系統、逆流防止、モデムの電源スイッチ　2 モデム: mini PCIe ソケット、SIM 2 枚の切替　3 USB: 口 3 つと切替", 30, 151, 1.5, False),
+    ("　4 ホスト接続: UART の切替、相手マイコン用コネクタ、40 ピン、I2C　5 監視マイコン: RP2040 とその周辺", 30, 157, 1.5, False),
+    ("・部品の値と品番は試作前の案。LTE: で始まるシンボルとフットプリントは、この基板用に作ったもの（LTE.kicad_sym、LTE.pretty）。", 30, 163, 1.5, False),
+    ("・検査: 回路の定義と、KiCad がこの図から読み取った接続を全ピンで照合して一致。KiCad の電気的ルール検査（ERC）は指摘 0 件。", 30, 169, 1.5, False),
 ]
 
 # ------------------------------------------------------------ output

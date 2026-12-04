@@ -6,6 +6,7 @@ HERE=$(cd "$(dirname "$0")" && pwd)
 OUT=$1
 rm -rf "$OUT"
 python3 -B "$HERE/build.py" "$OUT" $2 || true
+cp -r "$HERE/LTE.pretty" "$OUT/"          # project footprint library (referenced as ${KIPRJMOD}/LTE.pretty)
 cd "$OUT"
 kicad-cli sch export netlist --format kicadsexpr -o lte-module.net lte-module.kicad_sch >/dev/null 2>&1
 python3 -B "$HERE/verify.py" "$OUT" || true

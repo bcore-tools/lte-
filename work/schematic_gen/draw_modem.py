@@ -7,12 +7,12 @@ def draw(c):
     T("4. モデムソケット（mini PCIe 52ピン）", 12, 14)
     N("ピン名は EC25 Series Mini PCIe Hardware Design V2.6 による。24番は標準で未接続（R の実装で 3.3V）。", 12, 18)
     JX, JY = 64, 66
-    LB, RB, RAIL = 30, 100, 100           # ground columns left / right of J1, +3V3_MDM rail below J1
+    LB, RB, RAIL = 30, 104, 100           # ground columns left / right of J1, +3V3_MDM rail below J1
     c.place("J1", JX, JY)
     gl, gr = [], []
     for n in range(1, 53):
         net = c.net("J1", n)
-        if net is None or net == "+3V3_MDM" or n in (1, 6, 16):
+        if net is None or net == "+3V3_MDM" or n in (1, 6, 16, 44):
             continue
         x, y = P("J1", n)
         if net != "GND":
@@ -30,42 +30,48 @@ def draw(c):
     c.power((LB, 85), "GND")
     W((RB, min(gr)), (RB, 95))
     c.power((RB, 95), "GND")
+    c.power(P("J1", "MP"), "GND")                    # hold-down tabs of the socket
     # WAKE# with its pull-up
     x, y = P("J1", 1)
     W((x, y), (x - 10, y))
     c.rise("R25", x - 6, y, top="+3V3")
     c.label((x - 10, y), "MDM_WAKE#", "l")
-    # reserved pins 6 and 16: test points
+    # reserved pins 6 and 16: test points (placed beyond the net names of the rows next to them)
     for n, tp in ((6, "TP8"), (16, "TP9")):
         x, y = P("J1", n)
-        W((x, y), (x + 4, y))
-        c.tp(tp, (x + 4, y), "r")
+        W((x, y), (x + 11, y))
+        c.tp(tp, (x + 11, y), "r")
         c.fields(tp, ref_at=(6.8, 0), hide_val=True)
+    # USIM_PRESENCE: name one row lower, clear of the MDM_LED# label above it
+    x, y = P("J1", 44)
+    W((x, y), (x + 4, y), (x + 4, y + 3))
+    c.label((x + 4, y + 3), "USIM_PRES")
     # 3.3 V pins and the supply rail with its capacitors
     c.stub("J1", 2, 4)
     a, b = P("J1", 39), P("J1", 41)
     W(a, (36, a[1]))
     W(b, (36, b[1]))
-    W((36, a[1]), (36, RAIL), (142, RAIL))
+    W((36, a[1]), (36, RAIL), (148, RAIL))
     p = P("J1", 52)
-    W(p, (90, p[1]), (90, RAIL))
-    for ref, x in (("C27", 44), ("C28", 52), ("C29", 60), ("C30", 68), ("C31", 75), ("C32", 82)):
+    W(p, (94, p[1]), (94, RAIL))
+    for ref, x in (("C27", 43), ("C28", 53), ("C29", 63), ("C30", 71), ("C31", 80), ("C32", 88)):
         c.hang(ref, x, RAIL)
-    c.power((109, RAIL), "+3V3_MDM")
-    _, b = c.hang("R24", 119, RAIL, top="+3V3_MDM")
-    W(b, (119, RAIL + 8), (121, RAIL + 8))
-    c.label((121, RAIL + 8), "MDM_P24")
+    c.power((113, RAIL), "+3V3_MDM")
+    _, b = c.hang("R24", 124, RAIL, top="+3V3_MDM")
+    W(b, (124, RAIL + 8), (126, RAIL + 8))
+    c.label((126, RAIL + 8), "MDM_P24")
     # network LED (LED_WWAN# sinks current)
-    c.hang("R26", 132, RAIL)
-    t, k = c.V("D7", 132, RAIL + 12, top="LED_NET_A")
-    W((132, RAIL + 6), t)
-    c.hang("R27", 142, RAIL)
-    W((142, RAIL + 6), (142, RAIL + 17), (132, RAIL + 17))
-    W(k, (132, RAIL + 17))
-    W((142, RAIL + 17), (146, RAIL + 17))
-    c.label((146, RAIL + 17), "MDM_LED#")
+    c.hang("R26", 138, RAIL)
+    t, k = c.V("D7", 138, RAIL + 12, top="LED_NET_A")
+    W((138, RAIL + 6), t)
+    c.hang("R27", 148, RAIL)
+    W((148, RAIL + 6), (148, RAIL + 17), (138, RAIL + 17))
+    W(k, (138, RAIL + 17))
+    W((148, RAIL + 17), (152, RAIL + 17))
+    c.label((152, RAIL + 17), "MDM_LED#")
     # card latch
     c.place("H5", 74, 122)
+    c.fields("H5", ref_at=(-8.9, -4.0), val_at=(0.2, -4.0))
     W(P("H5", "MP"), (60, 122))
     c.power((60, 122), "GND")
     N("カード固定用ラッチ（金具は GND）", 86, 123, 1.2)
