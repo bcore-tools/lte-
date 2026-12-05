@@ -1,0 +1,3 @@
+VIN 12 V: ripple rms  C67 0.212 A | C1 7.5 mA | cable 0.89 mA | buck B ceramics 1.63 A (2 parts) | buck A ceramics 1.04 A (2 parts)
+VIN 9 V: ripple rms  C67 0.204 A | C1 7.2 mA | cable 0.85 mA | buck B ceramics 1.61 A (2 parts) | buck A ceramics 1.06 A (2 parts)
+VIN 18 V: ripple rms  C67 0.181 A | C1 6.2 mA | cable 0.73 mA | buck B ceramics 1.54 A (2 parts) | buck A ceramics 0.91 A (2 parts)

@@ -1,0 +1,1 @@
+vias joined 0, left as they were (too far apart to join safely) []; tracks split at T-junctions 0

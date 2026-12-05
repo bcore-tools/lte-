@@ -1,0 +1,29 @@
+5 windows: [[35.85, 57.95, 36.65, 58.45], [52.7, 59.95, 52.95, 60.2], [59.1, 66.6, 59.55, 66.6], [60.8, 69.1, 61.3, 69.1], [49.6, 80.1, 49.9, 80.45]]
+  [w0_r1.5] core [34.375, 56.475, 38.125, 59.925], sub-board 5.8 x 5.5 mm, taken out 47 track pieces + 5 vias, terminals 8 pads + 19 cut/touch points
+  [w0_r1.5] fixed: 47 pieces 37.4 mm / 5 vias -> 70 pieces 39.5 mm / 6 vias
+  [w1_r1.5] core [51.225, 58.475, 54.425, 61.675], sub-board 5.25 x 5.25 mm, taken out 39 track pieces + 5 vias, terminals 7 pads + 12 cut/touch points
+  [w1_r1.5] still in conflict: ['ADC_3V3M', 'GND', 'Net-(D21-K3)', 'Net-(D21-K4)'], not connected: ['CUT.11']
+  [w1_r2.5] core [50.225, 57.475, 55.425, 62.675], sub-board 7.25 x 7.25 mm, taken out 81 track pieces + 10 vias, terminals 19 pads + 15 cut/touch points
+  [w1_r2.5] still in conflict: ['/2 Modem and SIM/MDM_PERST#', '/2 Modem and SIM/USIM_PRES', '/4 Host interface/J8_TXD', 'ADC_3V3M', 'GND', 'Net-(D21-K2)', 'Net-(D21-K3)', 'Net-(D21-K4)', 'Net-(U9-GPIO29_ADC3)'], not connected: []
+  [w1_r3.5] core [49.225, 56.475, 56.425, 63.675], sub-board 9.25 x 9.25 mm, taken out 167 track pieces + 22 vias, terminals 34 pads + 40 cut/touch points
+  [w1_r3.5] still in conflict: ['/2 Modem and SIM/MDM_PERST#', '/2 Modem and SIM/USIM_PRES', '/4 Host interface/J8_TXD', 'Net-(R83-Pad2)'], not connected: []
+  [w1_r5.0] core [47.725, 54.975, 57.925, 65.175], sub-board 12.25 x 12.25 mm, taken out 305 track pieces + 40 vias, terminals 58 pads + 57 cut/touch points
+  [w1_r5.0] still in conflict: ['+3V3', '/2 Modem and SIM/USIM_CLK', '/2 Modem and SIM/USIM_VDD', 'ADC_VIN', 'GND', 'MDM_CTS', 'MDM_TXD', 'Net-(D10-A)', 'Net-(D21-K2)', 'Net-(D21-K4)', 'Net-(R83-Pad2)', 'SIM1_CD'], not connected: []
+  [w1_r6.5] core [46.225, 53.475, 59.425, 66.675], sub-board 15.25 x 15.25 mm, taken out 451 track pieces + 68 vias, terminals 92 pads + 60 cut/touch points
+  [w1_r6.5] still in conflict: ['/2 Modem and SIM/MDM_WDIS#', '/2 Modem and SIM/USIM_VDD', '/4 Host interface/J8_TXD', 'Net-(D21-K1)', 'Net-(D21-K3)', 'Net-(D21-K4)', 'Net-(U9-GPIO23)'], not connected: ['R87.1', 'C61.1', 'C57.1', 'C58.1', 'R25.1', 'C62.1', 'CUT.33', 'CUT.34', 'CUT.35', 'CUT.36', 'CUT.44', 'CUT.48']
+  [w2_r1.5] core [57.625, 65.075, 61.025, 68.075], sub-board 5.45 x 5.05 mm, taken out 34 track pieces + 5 vias, terminals 1 pads + 20 cut/touch points
+  [w2_r1.5] fixed: 34 pieces 29.2 mm / 5 vias -> 52 pieces 29.0 mm / 5 vias
+  [w3_r1.5] core [59.275, 67.575, 62.775, 70.575], sub-board 5.55 x 5.05 mm, taken out 36 track pieces + 5 vias, terminals 2 pads + 16 cut/touch points
+  [w3_r1.5] fixed: 36 pieces 26.8 mm / 5 vias -> 39 pieces 24.8 mm / 4 vias
+  [w4_r1.5] core [48.125, 78.575, 51.375, 81.925], sub-board 5.3 x 5.4 mm, taken out 61 track pieces + 7 vias, terminals 11 pads + 15 cut/touch points
+  [w4_r1.5] still in conflict: ['/4 Host interface/J8_CTS', '/4 Host interface/J8_RXD', 'GND', 'Net-(D22-K3)', 'Net-(U8-A)', 'SIM_SEL'], not connected: []
+  [w4_r2.5] core [47.125, 77.575, 52.375, 82.925], sub-board 7.3 x 7.4 mm, taken out 124 track pieces + 14 vias, terminals 17 pads + 31 cut/touch points
+  [w4_r2.5] still in conflict: ['/4 Host interface/J8_CTS', '/4 Host interface/J8_RXD', '/4 Host interface/J8_TXD', 'Net-(D22-K2)', 'Net-(D22-K3)', 'Net-(U8-A)', 'SIM_SEL'], not connected: ['CUT.23', 'CUT.24']
+  [w4_r3.5] core [46.125, 76.575, 53.375, 83.925], sub-board 9.3 x 9.4 mm, taken out 173 track pieces + 23 vias, terminals 26 pads + 33 cut/touch points
+  [w4_r3.5] still in conflict: ['/4 Host interface/J8_CTS', '/4 Host interface/J8_RXD', '/4 Host interface/J8_TXD', 'Net-(D22-K2)', 'Net-(D22-K3)', 'Net-(U8-A)'], not connected: []
+  [w4_r5.0] core [44.625, 75.075, 54.875, 85.425], sub-board 12.3 x 11.45 mm, taken out 288 track pieces + 44 vias, terminals 44 pads + 43 cut/touch points
+  [w4_r5.0] fixed: 288 pieces 263.3 mm / 44 vias -> 324 pieces 267.3 mm / 41 vias
+windows not fixed: 1; conflict points left 4; written route_K15f.json
+exit 0
+# conncheck.py board15.json route_K15f.json (the delivered version): nets with an open: 0
+# (the first version of conncheck.py, run here right after localfix, reported MDM_RXD open; its rules for when copper touches were corrected a minute later. KiCad's DRC on the final board also finds no open)

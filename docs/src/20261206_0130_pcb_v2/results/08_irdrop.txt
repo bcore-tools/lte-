@@ -1,0 +1,77 @@
+vin_p: cell 100 um, 7650 copper cells on ['F', 'In1', 'In2', 'B'], 9 plated holes inside the copper
+  Q1.1        +1.13 A   drop from the highest source pad     0.3 mV
+  Q1.2        +1.13 A   drop from the highest source pad     0.1 mV
+  Q1.3        +1.13 A   drop from the highest source pad     0.0 mV
+  L3.1        -3.40 A   drop from the highest source pad     3.4 mV
+  F    max sheet current  2.07 A/mm at board (19.8, 60.1) mm; cells above 2 A/mm: 1
+  In1  max sheet current  0.00 A/mm at board (15.0, 62.1) mm; cells above 2 A/mm: 0
+  In2  max sheet current  0.00 A/mm at board (15.0, 62.1) mm; cells above 2 A/mm: 0
+  B    max sheet current  0.00 A/mm at board (15.0, 62.0) mm; cells above 2 A/mm: 0
+  copper loss 11.2 mW
+vin_l: cell 100 um, 26459 copper cells on ['F', 'In1', 'In2', 'B'], 20 plated holes inside the copper
+  L3.2        +3.40 A   drop from the highest source pad     0.0 mV
+  U2.10       -0.90 A   drop from the highest source pad    16.8 mV
+  U2.11       -0.90 A   drop from the highest source pad    16.7 mV
+  U2.12       -0.90 A   drop from the highest source pad    16.7 mV
+  D3.2        -0.70 A   drop from the highest source pad     2.3 mV
+  F    max sheet current  3.33 A/mm at board (45.2, 50.3) mm; cells above 2 A/mm: 21
+  In1  max sheet current  0.00 A/mm at board (48.7, 51.2) mm; cells above 2 A/mm: 0
+  In2  max sheet current  2.79 A/mm at board (43.2, 52.0) mm; cells above 2 A/mm: 29
+  B    max sheet current  0.51 A/mm at board (45.4, 52.0) mm; cells above 2 A/mm: 0
+  copper loss 46.8 mW
+p5v2: cell 100 um, 10911 copper cells on ['F', 'In1', 'In2', 'B'], 9 plated holes inside the copper
+  L1.2        +4.00 A   drop from the highest source pad     0.0 mV
+  U3.5        -4.00 A   drop from the highest source pad    18.4 mV
+  F    max sheet current 12.55 A/mm at board (10.8, 50.5) mm; cells above 2 A/mm: 94
+  In1  max sheet current  0.00 A/mm at board (31.2, 56.0) mm; cells above 2 A/mm: 0
+  In2  max sheet current  0.00 A/mm at board (41.0, 54.2) mm; cells above 2 A/mm: 0
+  B    max sheet current  0.00 A/mm at board (31.7, 50.5) mm; cells above 2 A/mm: 0
+  copper loss 73.5 mW
+p5v: cell 100 um, 39727 copper cells on ['F', 'In1', 'In2', 'B'], 14 plated holes inside the copper
+  U3.6        +4.00 A   drop from the highest source pad     0.0 mV
+  J11.2       -2.00 A   drop from the highest source pad    28.7 mV
+  J11.4       -2.00 A   drop from the highest source pad    28.7 mV
+  F    max sheet current 12.95 A/mm at board (8.5, 50.0) mm; cells above 2 A/mm: 95
+  In1  max sheet current  0.86 A/mm at board (10.8, 2.8) mm; cells above 2 A/mm: 0
+  In2  max sheet current  3.98 A/mm at board (7.0, 8.5) mm; cells above 2 A/mm: 258
+  B    max sheet current  0.86 A/mm at board (10.8, 2.8) mm; cells above 2 A/mm: 0
+  copper loss 114.9 mW
+p3v3: cell 100 um, 15644 copper cells on ['F', 'In1', 'In2', 'B'], 38 plated holes inside the copper
+  L2.2        +2.00 A   drop from the highest source pad     0.0 mV
+  U4.1        -1.00 A   drop from the highest source pad     2.9 mV
+  U4.2        -1.00 A   drop from the highest source pad     3.0 mV
+  F    max sheet current  0.00 A/mm at board (47.9, 64.2) mm; cells above 2 A/mm: 0
+  In1  max sheet current  0.00 A/mm at board (60.4, 79.9) mm; cells above 2 A/mm: 0
+  In2  max sheet current  0.00 A/mm at board (60.4, 80.2) mm; cells above 2 A/mm: 0
+  B    max sheet current  3.19 A/mm at board (45.7, 68.4) mm; cells above 2 A/mm: 58
+  copper loss 5.8 mW
+u4out: cell 100 um, 576 copper cells on ['F', 'In1', 'In2', 'B'], 0 plated holes inside the copper
+  U4.7        +1.00 A   drop from the highest source pad     0.0 mV
+  U4.8        +1.00 A   drop from the highest source pad     0.0 mV
+  R93.1       -1.00 A   drop from the highest source pad     2.4 mV
+  R94.1       -1.00 A   drop from the highest source pad     2.8 mV
+  B    max sheet current  3.78 A/mm at board (45.7, 65.5) mm; cells above 2 A/mm: 78
+  copper loss 5.2 mW
+mdm: cell 100 um, 64283 copper cells on ['F', 'In1', 'In2', 'B'], 21 plated holes inside the copper
+  R93.2       +1.00 A   drop from the highest source pad     0.0 mV
+  R94.2       +1.00 A   drop from the highest source pad     0.2 mV
+  J1.2        -0.50 A   drop from the highest source pad    10.9 mV
+  J1.39       -0.50 A   drop from the highest source pad    12.1 mV
+  J1.41       -0.50 A   drop from the highest source pad    12.1 mV
+  J1.52       -0.50 A   drop from the highest source pad    13.7 mV
+  F    max sheet current  1.41 A/mm at board (63.5, 21.5) mm; cells above 2 A/mm: 0
+  In1  max sheet current  0.00 A/mm at board (45.2, 60.0) mm; cells above 2 A/mm: 0
+  In2  max sheet current  2.23 A/mm at board (55.0, 59.2) mm; cells above 2 A/mm: 2
+  B    max sheet current  1.76 A/mm at board (48.2, 59.8) mm; cells above 2 A/mm: 0
+  copper loss 24.3 mW
+mdm_j12: cell 100 um, 64283 copper cells on ['F', 'In1', 'In2', 'B'], 21 plated holes inside the copper
+  J12.1       +2.00 A   drop from the highest source pad     0.0 mV
+  J1.2        -0.50 A   drop from the highest source pad    15.5 mV
+  J1.39       -0.50 A   drop from the highest source pad    16.7 mV
+  J1.41       -0.50 A   drop from the highest source pad    16.7 mV
+  J1.52       -0.50 A   drop from the highest source pad    18.3 mV
+  F    max sheet current  1.41 A/mm at board (63.5, 21.5) mm; cells above 2 A/mm: 0
+  In1  max sheet current  0.90 A/mm at board (62.9, 73.9) mm; cells above 2 A/mm: 0
+  In2  max sheet current  3.39 A/mm at board (62.9, 73.2) mm; cells above 2 A/mm: 32
+  B    max sheet current  0.90 A/mm at board (63.0, 73.9) mm; cells above 2 A/mm: 0
+  copper loss 33.6 mW

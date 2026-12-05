@@ -1,0 +1,45 @@
+static maps built in 5.1 s; grid 1301 x 1711; 138 pads already connected by hand-made copper or planes
+359 jobs: Counter({('plane', 3): 188, ('tree', 2): 65, ('tree', 1): 61, ('tree', 0): 32, ('plane', 4): 13})
+  round 0: price 30, re-routed 359 jobs, still in conflict 181, walled-in pads 8, connections 527, 40 s
+  round 1: price 46, re-routed 279 jobs, still in conflict 130, walled-in pads 8, connections 527, 97 s
+  round 2: price 65, re-routed 262 jobs, still in conflict 125, walled-in pads 8, connections 527, 157 s
+  round 3: price 88, re-routed 238 jobs, still in conflict 129, walled-in pads 8, connections 527, 219 s
+  round 4: price 115, re-routed 241 jobs, still in conflict 103, walled-in pads 8, connections 527, 279 s
+  round 5: price 148, re-routed 213 jobs, still in conflict 86, walled-in pads 8, connections 527, 331 s
+  round 6: price 187, re-routed 184 jobs, still in conflict 92, walled-in pads 8, connections 527, 381 s
+  round 7: price 234, re-routed 191 jobs, still in conflict 69, walled-in pads 8, connections 527, 428 s
+  round 8: price 290, re-routed 156 jobs, still in conflict 62, walled-in pads 8, connections 527, 474 s
+  round 9: price 358, re-routed 146 jobs, still in conflict 57, walled-in pads 8, connections 527, 513 s
+  round 10: price 439, re-routed 138 jobs, still in conflict 45, walled-in pads 8, connections 527, 553 s
+  round 11: price 536, re-routed 101 jobs, still in conflict 36, walled-in pads 8, connections 527, 584 s
+  round 12: price 653, re-routed 93 jobs, still in conflict 28, walled-in pads 8, connections 527, 617 s
+  round 13: price 793, re-routed 71 jobs, still in conflict 20, walled-in pads 8, connections 527, 639 s
+  round 14: price 961, re-routed 66 jobs, still in conflict 23, walled-in pads 8, connections 527, 665 s
+  round 15: price 1163, re-routed 62 jobs, still in conflict 23, walled-in pads 8, connections 527, 693 s
+  round 16: price 1405, re-routed 61 jobs, still in conflict 21, walled-in pads 8, connections 527, 721 s
+  round 17: price 1696, re-routed 56 jobs, still in conflict 21, walled-in pads 8, connections 527, 743 s
+  round 18: price 2045, re-routed 71 jobs, still in conflict 16, walled-in pads 8, connections 527, 768 s
+  round 19: price 2464, re-routed 51 jobs, still in conflict 16, walled-in pads 8, connections 527, 785 s
+  round 20: price 2966, re-routed 51 jobs, still in conflict 13, walled-in pads 8, connections 527, 802 s
+  round 21: price 3569, re-routed 50 jobs, still in conflict 13, walled-in pads 8, connections 527, 816 s
+  round 22: price 4292, re-routed 49 jobs, still in conflict 13, walled-in pads 8, connections 527, 832 s
+  round 23: price 5160, re-routed 52 jobs, still in conflict 13, walled-in pads 8, connections 527, 847 s
+  round 24: price 6202, re-routed 50 jobs, still in conflict 13, walled-in pads 8, connections 527, 864 s
+  round 25: price 7452, re-routed 51 jobs, still in conflict 13, walled-in pads 8, connections 527, 880 s
+  round 26: price 8952, re-routed 56 jobs, still in conflict 13, walled-in pads 8, connections 527, 897 s
+  round 27: price 10752, re-routed 50 jobs, still in conflict 13, walled-in pads 8, connections 527, 912 s
+  round 28: price 12912, re-routed 54 jobs, still in conflict 13, walled-in pads 8, connections 527, 929 s
+  repair round 0: fixed 1, still in conflict 11, 120 s
+  repair round 1: fixed 0, still in conflict 11, 239 s
+  repair round 2: fixed 0, still in conflict 11, 343 s
+tracks 3845 (5432 mm), vias 728, connections 527, not connected pads 8, nets still in conflict 11
+  not routed: {'net': 'GND', 'pad': 'H5.1', 'at': [7.875, 40.35], 'why': 'pad itself is blocked'}
+  not routed: {'net': 'GND', 'pad': 'H5.1', 'at': [9.95, 38.275], 'why': 'pad itself is blocked'}
+  not routed: {'net': 'GND', 'pad': 'H5.1', 'at': [9.95, 42.425], 'why': 'pad itself is blocked'}
+  not routed: {'net': 'GND', 'pad': 'H5.1', 'at': [12.025, 40.35], 'why': 'pad itself is blocked'}
+  not routed: {'net': 'GND', 'pad': 'H6.1', 'at': [7.875, 16.15], 'why': 'pad itself is blocked'}
+  not routed: {'net': 'GND', 'pad': 'H6.1', 'at': [9.95, 14.075], 'why': 'pad itself is blocked'}
+  not routed: {'net': 'GND', 'pad': 'H6.1', 'at': [9.95, 18.225], 'why': 'pad itself is blocked'}
+  not routed: {'net': 'GND', 'pad': 'H6.1', 'at': [12.025, 16.15], 'why': 'pad itself is blocked'}
+  in conflict: ['/2 Modem and SIM/MDM_WDIS#', '/4 Host interface/J8_RTS', '/4 Host interface/J8_RXD', 'ADC_3V3M', 'I2C_SDA', 'MDM_LED#', 'MDM_RTS', 'MDM_TXD', 'Net-(D21-K3)', 'Net-(U14-DI(IO0))', 'Net-(U14-IO2)']
+exit 0

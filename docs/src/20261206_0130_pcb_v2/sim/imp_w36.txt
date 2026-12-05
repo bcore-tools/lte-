@@ -1,0 +1,2 @@
+single line w=0.36: Z0 = 52.6 ohm (eff. er 3.33)
+pair w=0.36 s=0.2: Zodd 43.9, Zeven 60.1, Zdiff = 87.8 ohm, Zcommon = 30.0 ohm

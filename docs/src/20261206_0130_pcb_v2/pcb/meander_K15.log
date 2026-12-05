@@ -1,0 +1,10 @@
+/3 USB/USBPIA_DM: asked +4.20 mm, added +4.20 mm
+  F at (32.71, 72.26): 2 bumps of 1.23 mm, +4.20 mm, smallest gap 0.332 mm
+/3 USB/USBPC_DM: asked +3.00 mm, added +3.00 mm
+  F at (23.20, 75.80): 2 bumps of 0.93 mm, +3.00 mm, smallest gap 0.174 mm
+/3 USB/USBPIC_DP: asked +6.70 mm, added +0.00 mm  (NOT enough room: 6.70 mm missing)
+
+/3 USB/USBPIC_DPC: asked +2.10 mm, added +0.00 mm  (NOT enough room: 2.10 mm missing)
+
+/3 USB/USBPIA_DPC: asked +1.30 mm, added +0.00 mm  (NOT enough room: 1.30 mm missing)
+

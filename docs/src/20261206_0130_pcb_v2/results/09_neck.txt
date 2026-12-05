@@ -1,0 +1,12 @@
+copper area of +3V3_MDM on In2.Cu 523 mm2
+narrowest neck on the best way between [46.8, 60.6] and [53.2, 7.2]: about 1.38 mm near board (55.3, 10.2) (exact shrink on a 0.05 mm grid)
+copper area of +3V3_MDM on In2.Cu 523 mm2
+narrowest neck on the best way between [46.8, 60.6] and [63.0, 22.5]: about 1.79 mm near board (53.2, 60.1) (exact shrink on a 0.05 mm grid)
+copper area of +3V3_MDM on In2.Cu 523 mm2
+narrowest neck on the best way between [46.8, 60.6] and [56.0, 40.0]: about 1.79 mm near board (53.2, 60.1) (exact shrink on a 0.05 mm grid)
+copper area of +3V3_MDM on In2.Cu 523 mm2
+narrowest neck on the best way between [63.6, 72.6] and [56.0, 40.0]: about 1.00 mm near board (62.9, 69.4) (exact shrink on a 0.05 mm grid)
+copper area of VIN_L on In2.Cu 169 mm2
+narrowest neck on the best way between [29.4, 64.4] and [48.0, 51.5]: about 1.48 mm near board (43.4, 52.5) (exact shrink on a 0.05 mm grid)
+copper area of +5V on In2.Cu 334 mm2
+narrowest neck on the best way between [7.0, 48.0] and [9.0, 7.0]: about 1.71 mm near board (7.6, 9.0) (exact shrink on a 0.05 mm grid)

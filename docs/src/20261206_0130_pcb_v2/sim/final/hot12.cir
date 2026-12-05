@@ -1,0 +1,35 @@
+
+* source and cable
+Vs in 0 PWL(0 0 1u 0 1.05u 12)
+Rsrc in a 0.02
+Lcab a b 1e-06
+Rcab b c 0.07
+* fuse, reverse FET (on), TVS, C1
+Rf c d 0.015
+Rq d vinp 0.005
+Dtvs 0 vinp DTVS
+.model DTVS D(BV=22.2 IBV=1m RS=0.55 CJO=3n)
+C1 vinp n1 4.7e-05
+R1 n1 0 0.3
+* filter
+L3 vinp n3 2.2e-06
+R3 n3 vinl 0.009
+C67 vinl n4 0.00022
+R67 n4 0 0.3
+* buck B input ceramics C3 C4 (2 x 10 uF)
+Cb vinl nb 1.3e-05
+Rb nb nb2 0.0015
+Lb nb2 0 5e-10
+* OR diode D3 and buck A input ceramics C16 C17
+D3 vinl vain DSCH
+.model DSCH D(IS=5u N=1.05 RS=0.03)
+Ca vain na 1.3e-05
+Ra na na2 0.0015
+La na2 0 5e-10
+
+.options method=gear reltol=1e-3
+.control
+tran 50n 600u 0 50n
+wrdata hot12.txt v(vinp) v(vinl) v(vain)
+.endc
+.end

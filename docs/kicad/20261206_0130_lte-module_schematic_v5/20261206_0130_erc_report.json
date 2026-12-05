@@ -1,0 +1,44 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-05T14:10:26+0000",
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "9.0.9",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/2633869b-93d8-5272-b101-c2ce0b2aaa34",
+            "violations": []
+        },
+        {
+            "path": "/1 Power/",
+            "uuid_path": "/2633869b-93d8-5272-b101-c2ce0b2aaa34/75722715-00af-548f-9331-e68477931e5c",
+            "violations": []
+        },
+        {
+            "path": "/2 Modem and SIM/",
+            "uuid_path": "/2633869b-93d8-5272-b101-c2ce0b2aaa34/15214f40-c673-5124-aa68-1e0397cddeb4",
+            "violations": []
+        },
+        {
+            "path": "/3 USB/",
+            "uuid_path": "/2633869b-93d8-5272-b101-c2ce0b2aaa34/e8bd7304-75cc-55db-97d2-ae0c308c164a",
+            "violations": []
+        },
+        {
+            "path": "/4 Host interface/",
+            "uuid_path": "/2633869b-93d8-5272-b101-c2ce0b2aaa34/65ae5e60-0a28-52fd-ab84-0c1a4acff082",
+            "violations": []
+        },
+        {
+            "path": "/5 Supervisor MCU/",
+            "uuid_path": "/2633869b-93d8-5272-b101-c2ce0b2aaa34/807d20e8-fdd2-5bb8-8b2e-a8c024ece304",
+            "violations": []
+        }
+    ],
+    "source": "lte-module.kicad_sch"
+}

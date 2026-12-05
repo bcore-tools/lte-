@@ -1,0 +1,21 @@
+D3 forward drop used: 0.4 V
+VIN  9.0 V cont: input 3.04 A (F1 61 % of 5 A)
+   U2 1.52 W  dTj 35..72 K (RθJA 23 EVM .. 47.4 JEDEC)
+   U1 0.25 W (typ x hot) / 0.29 W (max RDS)  dTj 11..12 K (RθJA 42.9)
+   U3 0.61..0.72 W  dTj 25..54 K   U4 0.051 W dTj 4 K
+   L1 0.37 W  L2 0.05 W  L3 0.083 W  Q1 0.065 W  D3 0.21 W dTj 17 K  (copper loss only for L)
+VIN  9.0 V peak: input 3.41 A (F1 68 % of 5 A)
+   U2 1.52 W  dTj 35..72 K (RθJA 23 EVM .. 47.4 JEDEC)
+   U1 0.61 W (typ x hot) / 0.73 W (max RDS)  dTj 26..31 K (RθJA 42.9)
+   U3 0.61..0.72 W  dTj 25..54 K   U4 0.142 W dTj 10 K
+   L1 0.37 W  L2 0.15 W  L3 0.104 W  Q1 0.082 W  D3 0.35 W dTj 29 K  (copper loss only for L)
+VIN 12.0 V cont: input 2.29 A (F1 46 % of 5 A)
+   U2 1.46 W  dTj 34..69 K (RθJA 23 EVM .. 47.4 JEDEC)
+   U1 0.26 W (typ x hot) / 0.30 W (max RDS)  dTj 11..13 K (RθJA 42.9)
+   U3 0.61..0.72 W  dTj 25..54 K   U4 0.051 W dTj 4 K
+   L1 0.37 W  L2 0.05 W  L3 0.047 W  Q1 0.037 W  D3 0.16 W dTj 13 K  (copper loss only for L)
+VIN 12.0 V peak: input 2.57 A (F1 51 % of 5 A)
+   U2 1.46 W  dTj 34..69 K (RθJA 23 EVM .. 47.4 JEDEC)
+   U1 0.62 W (typ x hot) / 0.74 W (max RDS)  dTj 26..32 K (RθJA 42.9)
+   U3 0.61..0.72 W  dTj 25..54 K   U4 0.142 W dTj 10 K
+   L1 0.37 W  L2 0.15 W  L3 0.059 W  Q1 0.047 W  D3 0.27 W dTj 22 K  (copper loss only for L)

@@ -1,0 +1,14 @@
+pair (D+ / D-)                            D+ mm  D- mm  diff side by side   on B vias +/-
+/3 USB/USBPC_DP / USBPC_DM                 31.0   30.9   0.0     4.1 mm  13%   4.5   7/3  
+/3 USB/USBPC_DPC / USBPC_DMC               10.1    9.8   0.3     3.5 mm  35%   7.9   2/2  
+/3 USB/USBPIA_DP / USBPIA_DM               35.7   35.7   0.0     5.3 mm  15%   6.4   4/6  
+/3 USB/USBPIA_DPC / USBPIA_DMC              8.0    9.3   1.3     1.3 mm  16%   3.3   1/3  
+/3 USB/USBPIC_DP / USBPIC_DM                9.1   15.9   6.7     0.0 mm   0%   5.5   4/4  
+/3 USB/USBPIC_DPC / USBPIC_DMC              6.6    8.6   2.1     2.5 mm  38%   6.5   2/1  
+MDM_USB_DP / MDM_USB_DM                    66.7   67.4   0.7    38.7 mm  58%   2.8   3/1  
+Net-(U9-USB_DP) / Net-(U9-USB_DM)          13.1   13.0   0.0     3.8 mm  29%   6.1   0/4  
+path: D+ total / D- total / difference / skew
+  pi_usba   110.4 /  112.4 mm /  2.0 mm /   12 ps
+  pc        107.8 /  108.1 mm /  0.3 mm /    2 ps
+  pc_pic     56.8 /   65.2 mm /  8.5 mm /   51 ps
+paths written: pi_usba, pc, pc_pic

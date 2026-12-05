@@ -1,0 +1,4 @@
+before  (F|B GND pour area far from a GND via/pad) >3mm:2211mm2 >5mm:1408mm2 >8mm:946mm2
+after   +197 vias D0.45/0.25, spacing>=2.0, target 2.5 mm >3mm:503mm2 >5mm:132mm2 >8mm:17mm2
+new vias under the card: 127  within 2 mm of edge: 17
+added 197

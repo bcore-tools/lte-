@@ -1,0 +1,48 @@
+== ESR67=0.05
+Zout at vinl: peak 124 mOhm at 3.3 kHz; at 400 kHz 19.2 mOhm
+Zout at vain: peak 191 mOhm at 2.9 kHz; at 400 kHz 25.5 mOhm
+switching current reaching the 12 V cable (per 1 A at the buck B input): 400 kHz 0.41 mA with L3, 7.1 mA without -> 25 dB less; 1.2 MHz 35 dB less
+constant-power step at 9 V (buck B 25 % -> 100 % at 1 ms, buck A 30 % -> 100 % at 1.5 ms): VIN_L min 8.63 V after the step, ripple in the last 0.5 ms 0.0 mV p-p (settles = stable)
+hot plug 12 V: peak VIN_P 12.1 V, VIN_L 12.2 V, VA_IN 12.0 V (LMR3363x/4x: recommended max 36 V, absolute max 38 V)
+hot plug 18 V: peak VIN_P 18.1 V, VIN_L 18.4 V, VA_IN 18.1 V (LMR3363x/4x: recommended max 36 V, absolute max 38 V)
+hot plug 18 V (without C1): peak VIN_P 22.5 V, VIN_L 18.9 V, VA_IN 18.6 V (LMR3363x/4x: recommended max 36 V, absolute max 38 V)
+== ESR67=0.1
+Zout at vinl: peak 120 mOhm at 0.1 kHz; at 400 kHz 21.8 mOhm
+Zout at vain: peak 189 mOhm at 0.1 kHz; at 400 kHz 24.9 mOhm
+switching current reaching the 12 V cable (per 1 A at the buck B input): 400 kHz 0.46 mA with L3, 8.1 mA without -> 25 dB less; 1.2 MHz 35 dB less
+constant-power step at 9 V (buck B 25 % -> 100 % at 1 ms, buck A 30 % -> 100 % at 1.5 ms): VIN_L min 8.64 V after the step, ripple in the last 0.5 ms 0.0 mV p-p (settles = stable)
+hot plug 12 V: peak VIN_P 12.0 V, VIN_L 12.0 V, VA_IN 11.9 V (LMR3363x/4x: recommended max 36 V, absolute max 38 V)
+hot plug 18 V: peak VIN_P 18.0 V, VIN_L 18.0 V, VA_IN 17.9 V (LMR3363x/4x: recommended max 36 V, absolute max 38 V)
+hot plug 18 V (without C1): peak VIN_P 22.5 V, VIN_L 18.1 V, VA_IN 17.9 V (LMR3363x/4x: recommended max 36 V, absolute max 38 V)
+== ESR67=0.2
+Zout at vinl: peak 160 mOhm at 19.1 kHz; at 400 kHz 23.1 mOhm
+Zout at vain: peak 224 mOhm at 17.6 kHz; at 400 kHz 24.5 mOhm
+switching current reaching the 12 V cable (per 1 A at the buck B input): 400 kHz 0.49 mA with L3, 8.6 mA without -> 25 dB less; 1.2 MHz 35 dB less
+constant-power step at 9 V (buck B 25 % -> 100 % at 1 ms, buck A 30 % -> 100 % at 1.5 ms): VIN_L min 8.60 V after the step, ripple in the last 0.5 ms 0.0 mV p-p (settles = stable)
+hot plug 12 V: peak VIN_P 12.0 V, VIN_L 12.0 V, VA_IN 11.8 V (LMR3363x/4x: recommended max 36 V, absolute max 38 V)
+hot plug 18 V: peak VIN_P 18.0 V, VIN_L 18.0 V, VA_IN 17.8 V (LMR3363x/4x: recommended max 36 V, absolute max 38 V)
+hot plug 18 V (without C1): peak VIN_P 22.5 V, VIN_L 18.0 V, VA_IN 17.8 V (LMR3363x/4x: recommended max 36 V, absolute max 38 V)
+== ESR67=0.5
+Zout at vinl: peak 302 mOhm at 19.7 kHz; at 400 kHz 23.8 mOhm
+Zout at vain: peak 363 mOhm at 19.1 kHz; at 400 kHz 24.3 mOhm
+switching current reaching the 12 V cable (per 1 A at the buck B input): 400 kHz 0.51 mA with L3, 8.9 mA without -> 25 dB less; 1.2 MHz 35 dB less
+constant-power step at 9 V (buck B 25 % -> 100 % at 1 ms, buck A 30 % -> 100 % at 1.5 ms): VIN_L min 8.41 V after the step, ripple in the last 0.5 ms 0.0 mV p-p (settles = stable)
+hot plug 12 V: peak VIN_P 12.0 V, VIN_L 12.0 V, VA_IN 11.8 V (LMR3363x/4x: recommended max 36 V, absolute max 38 V)
+hot plug 18 V: peak VIN_P 18.0 V, VIN_L 18.0 V, VA_IN 17.8 V (LMR3363x/4x: recommended max 36 V, absolute max 38 V)
+hot plug 18 V (without C1): peak VIN_P 22.5 V, VIN_L 18.0 V, VA_IN 17.8 V (LMR3363x/4x: recommended max 36 V, absolute max 38 V)
+== ESR67=1.0
+Zout at vinl: peak 430 mOhm at 19.3 kHz; at 400 kHz 24.0 mOhm
+Zout at vain: peak 489 mOhm at 19.1 kHz; at 400 kHz 24.2 mOhm
+switching current reaching the 12 V cable (per 1 A at the buck B input): 400 kHz 0.51 mA with L3, 9.0 mA without -> 25 dB less; 1.2 MHz 35 dB less
+constant-power step at 9 V (buck B 25 % -> 100 % at 1 ms, buck A 30 % -> 100 % at 1.5 ms): VIN_L min 8.27 V after the step, ripple in the last 0.5 ms 0.2 mV p-p (settles = stable)
+hot plug 12 V: peak VIN_P 11.9 V, VIN_L 13.0 V, VA_IN 12.7 V (LMR3363x/4x: recommended max 36 V, absolute max 38 V)
+hot plug 18 V: peak VIN_P 17.8 V, VIN_L 19.6 V, VA_IN 19.2 V (LMR3363x/4x: recommended max 36 V, absolute max 38 V)
+hot plug 18 V (without C1): peak VIN_P 22.5 V, VIN_L 21.5 V, VA_IN 21.2 V (LMR3363x/4x: recommended max 36 V, absolute max 38 V)
+== L3=1.0 uH
+Zout at vinl: peak 136 mOhm at 26.0 kHz; at 400 kHz 23.2 mOhm
+switching current reaching the 12 V cable (per 1 A at the buck B input): 400 kHz 1.07 mA with L3, 8.6 mA without -> 18 dB less; 1.2 MHz 28 dB less
+hot plug 18 V: peak VIN_P 18.0 V, VIN_L 18.0 V, VA_IN 17.8 V (LMR3363x/4x: recommended max 36 V, absolute max 38 V)
+== L3=4.7 uH
+Zout at vinl: peak 183 mOhm at 11.5 kHz; at 400 kHz 23.1 mOhm
+switching current reaching the 12 V cable (per 1 A at the buck B input): 400 kHz 0.23 mA with L3, 8.6 mA without -> 31 dB less; 1.2 MHz 41 dB less
+hot plug 18 V: peak VIN_P 18.0 V, VIN_L 18.0 V, VA_IN 17.9 V (LMR3363x/4x: recommended max 36 V, absolute max 38 V)

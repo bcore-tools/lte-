@@ -1,0 +1,27 @@
+reference: eye opening 800 mV (differential, receiver terminated 45 ohm per line), crossing spread 5 ps p-p, over/undershoot 1 mV
+board    : eye opening 762 mV (differential, receiver terminated 45 ohm per line), crossing spread 8 ps p-p, over/undershoot 21 mV
+board / reference = 95 %
+reference: eye opening 800 mV (differential, receiver terminated 45 ohm per line), crossing spread 5 ps p-p, over/undershoot 0 mV
+board    : eye opening 759 mV (differential, receiver terminated 45 ohm per line), crossing spread 5 ps p-p, over/undershoot 6 mV
+board / reference = 95 %
+reference: eye opening 800 mV (differential, receiver terminated 45 ohm per line), crossing spread 5 ps p-p, over/undershoot 1 mV
+board    : eye opening 758 mV (differential, receiver terminated 45 ohm per line), crossing spread 5 ps p-p, over/undershoot 8 mV
+board / reference = 95 %
+reference: eye opening 800 mV (differential, receiver terminated 45 ohm per line), crossing spread 5 ps p-p, over/undershoot 1 mV
+board    : eye opening 759 mV (differential, receiver terminated 45 ohm per line), crossing spread 5 ps p-p, over/undershoot 9 mV
+board / reference = 95 %
+reference: eye opening 800 mV (differential, receiver terminated 45 ohm per line), crossing spread 5 ps p-p, over/undershoot 1 mV
+board    : eye opening 762 mV (differential, receiver terminated 45 ohm per line), crossing spread 8 ps p-p, over/undershoot 22 mV
+board / reference = 95 %
+reference: eye opening 800 mV (differential, receiver terminated 45 ohm per line), crossing spread 5 ps p-p, over/undershoot 1 mV
+board    : eye opening 762 mV (differential, receiver terminated 45 ohm per line), crossing spread 6 ps p-p, over/undershoot 21 mV
+board / reference = 95 %
+reference: eye opening 800 mV (differential, receiver terminated 45 ohm per line), crossing spread 5 ps p-p, over/undershoot 1 mV
+board    : eye opening 762 mV (differential, receiver terminated 45 ohm per line), crossing spread 6 ps p-p, over/undershoot 33 mV
+board / reference = 95 %
+reference: eye opening 800 mV (differential, receiver terminated 45 ohm per line), crossing spread 5 ps p-p, over/undershoot 1 mV
+board    : eye opening 762 mV (differential, receiver terminated 45 ohm per line), crossing spread 6 ps p-p, over/undershoot 33 mV
+board / reference = 95 %
+reference: eye opening 800 mV (differential, receiver terminated 45 ohm per line), crossing spread 5 ps p-p, over/undershoot 1 mV
+board    : eye opening 762 mV (differential, receiver terminated 45 ohm per line), crossing spread 6 ps p-p, over/undershoot 33 mV
+board / reference = 95 %

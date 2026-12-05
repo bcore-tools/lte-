@@ -1,0 +1,12 @@
+test: 40 mm side by side + 40 mm apart, ESD 0.5 pF, switch 5 pF / 4.5 ohm, receiver 1 pF
+  ['c', 0.5]
+  ['line', 47.8, 40, 3.1]
+  ['c', 0.3]
+  ['line', 57.8, 40, 3.29]
+  ['c', 5.0]
+  ['r', 4.5]
+  ['line', 47.8, 60, 3.1]
+  ['c', 1.0]
+reference: eye opening 800 mV (differential, receiver terminated 45 ohm per line)
+board    : eye opening 762 mV (differential, receiver terminated 45 ohm per line)
+board / reference = 95 %

@@ -1,0 +1,80 @@
+--- F: tallest 15 with a model
+  C67    10.00 mm at (128.7,131.2)  CP_Elec_8x10.step
+  J12     8.65 mm at (163.0,133.9)  PinHeader_1x02_P2.54mm_Vertical.step
+  C1      5.80 mm at (115.6,129.6)  CP_Elec_6.3x5.8.step
+  L1      5.40 mm at (132.9,109.7)  L_Vishay_IHLP-4040.step
+  L3      5.40 mm at (125.9,120.5)  L_Vishay_IHLP-4040.step
+  J10     4.32 mm at (154.2,128.4)  JST_SH_BM03B-SRSS-TB_1x03-1MP_P1.00mm_Vertical.step
+  J9      4.32 mm at (120.0,69.9)  JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical.step
+  J8      4.20 mm at (157.0,141.8)  JST_GH_BM08B-GHS-TBT_1x08-1MP_P1.25mm_Vertical.step
+  H5      4.00 mm at (110.0,100.3)  Mounting_Wuerth_WA-SMSI-M2_H4mm_9774040243.step
+  H6      4.00 mm at (110.0,76.2)  Mounting_Wuerth_WA-SMSI-M2_H4mm_9774040243.step
+  C28     3.10 mm at (147.5,69.5)  CP_EIA-7343-31_Kemet-D.step
+  C27     3.10 mm at (160.3,107.1)  CP_EIA-7343-31_Kemet-D.step
+  C10     2.50 mm at (119.3,107.0)  C_1210_3225Metric.step
+  C8      2.50 mm at (124.1,107.0)  C_1210_3225Metric.step
+  C9      2.50 mm at (124.1,113.4)  C_1210_3225Metric.step
+--- F: no height from a model
+  JP2    at (129.3,69.6)  Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm  (no model in footprint)
+  TP7    at (148.5,126.4)  TestPoint:TestPoint_Pad_D1.0mm  (no model in footprint)
+  F1     at (104.5,122.0)  Fuse:Fuse_Littelfuse-NANO2-451_453  (model file missing: Fuse_Littelfuse-NANO2-451_453.step)
+  JP3    at (133.3,71.2)  Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm  (no model in footprint)
+  J5     at (142.5,143.2)  LTE:USB_C_Receptacle_Neltron_5077CR-16-SMC2  (no model in footprint)
+  J1     at (158.0,88.2)  Connector_PCBEdge:BUS_PCI_Express_Mini  (model file missing: BUS_PCI_Express_Mini.step)
+  H1     at (103.5,64.0)  MountingHole:MountingHole_2.7mm_M2.5_Pad  (no model in footprint)
+  TP2    at (111.7,134.8)  TestPoint:TestPoint_Pad_D1.0mm  (no model in footprint)
+  J6     at (117.5,143.2)  LTE:USB_C_Receptacle_Neltron_5077CR-16-SMC2  (no model in footprint)
+  TP20   at (156.2,116.6)  TestPoint:TestPoint_Pad_D1.0mm  (no model in footprint)
+  H2     at (161.5,64.0)  MountingHole:MountingHole_2.7mm_M2.5_Pad  (no model in footprint)
+  TP21   at (154.6,120.3)  TestPoint:TestPoint_Pad_D1.0mm  (no model in footprint)
+  TP15   at (162.8,68.6)  TestPoint:TestPoint_Pad_D1.0mm  (no model in footprint)
+  TP5    at (121.0,134.8)  TestPoint:TestPoint_Pad_D1.0mm  (no model in footprint)
+  TP8    at (109.1,124.9)  TestPoint:TestPoint_Pad_D1.0mm  (no model in footprint)
+  Q1     at (110.6,120.3)  LTE:Toshiba_SOP-Advance-WF  (no model in footprint)
+  H3     at (103.5,113.0)  MountingHole:MountingHole_2.7mm_M2.5_Pad  (no model in footprint)
+  H4     at (161.5,113.0)  MountingHole:MountingHole_2.7mm_M2.5_Pad  (no model in footprint)
+  U2     at (143.0,110.4)  LTE:Texas_DRR0012G_WSON-12-1EP_3x3mm_P0.5mm_EP1.3x2.5mm  (no model in footprint)
+  J7     at (103.6,132.2)  Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical  (model file missing: JST_VH_B2P-VH_1x02_P3.96mm_Vertical.step)
+  TP17   at (152.6,133.5)  TestPoint:TestPoint_Pad_D1.0mm  (no model in footprint)
+  J4     at (130.0,143.2)  LTE:USB_C_Receptacle_Neltron_5077CR-16-SMC2  (no model in footprint)
+  U3     at (109.6,110.2)  LTE:Texas_RPW0010A_VQFN-HR-10_2x2mm  (no model in footprint)
+--- B: tallest 15 with a model
+  J11     8.50 mm at (108.4,65.3)  PinSocket_2x20_P2.54mm_Vertical.step
+  C16     2.50 mm at (123.2,134.5)  C_1210_3225Metric.step
+  C17     2.50 mm at (119.8,134.5)  C_1210_3225Metric.step
+  D5      2.22 mm at (109.9,138.0)  D_SMA.step
+  D3      2.22 mm at (126.4,125.4)  D_SMA.step
+  D4      2.22 mm at (111.0,112.6)  D_SMA.step
+  C22     1.60 mm at (147.3,132.0)  C_1206_3216Metric.step
+  C23     1.60 mm at (147.3,134.4)  C_1206_3216Metric.step
+  C24     1.60 mm at (147.3,136.8)  C_1206_3216Metric.step
+  C21     1.60 mm at (147.3,129.6)  C_1206_3216Metric.step
+  Q8      1.20 mm at (105.7,136.5)  SOT-23.step
+  Q5      1.20 mm at (156.5,132.4)  SOT-23.step
+  D1      1.11 mm at (115.7,118.9)  D_SOD-323.step
+  D9      1.10 mm at (152.9,114.5)  LED_0603_1608Metric.step
+  D6      1.10 mm at (127.9,121.4)  LED_0603_1608Metric.step
+--- B: no height from a model
+  TP14   at (162.3,139.3)  TestPoint:TestPoint_Pad_D1.0mm  (no model in footprint)
+  TP13   at (153.2,137.5)  TestPoint:TestPoint_Pad_D1.0mm  (no model in footprint)
+  FL1    at (130.0,143.0)  LTE:L_CommonModeChoke_Murata_DLW21SN  (no model in footprint)
+  FL2    at (143.3,142.9)  LTE:L_CommonModeChoke_Murata_DLW21SN  (no model in footprint)
+  L2     at (140.1,133.7)  LTE:L_Murata_DFEG7030D  (no model in footprint)
+  TP11   at (158.6,137.5)  TestPoint:TestPoint_Pad_D1.0mm  (no model in footprint)
+  TP1    at (115.7,122.2)  TestPoint:TestPoint_Pad_D1.0mm  (no model in footprint)
+  TP16   at (121.4,120.2)  TestPoint:TestPoint_Pad_D1.0mm  (no model in footprint)
+  JP1    at (114.7,132.6)  Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm  (no model in footprint)
+  TP10   at (155.9,137.4)  TestPoint:TestPoint_Pad_D1.0mm  (no model in footprint)
+  U1     at (130.4,133.2)  Package_SO:Texas_HSOP-8-1EP_3.9x4.9mm_P1.27mm_ThermalVias  (model file missing: HTSOP-8-1EP_3.9x4.9mm_Pitch1.27mm.step)
+  TP19   at (155.3,114.5)  TestPoint:TestPoint_Pad_D1.0mm  (no model in footprint)
+  TP22   at (130.3,118.6)  TestPoint:TestPoint_Pad_D1.0mm  (no model in footprint)
+  TP3    at (138.4,111.9)  TestPoint:TestPoint_Pad_D1.0mm  (no model in footprint)
+  TP12   at (110.6,143.2)  TestPoint:TestPoint_Pad_D1.0mm  (no model in footprint)
+  TP4    at (118.3,118.3)  TestPoint:TestPoint_Pad_D1.0mm  (no model in footprint)
+  U5     at (157.4,141.3)  Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP1.9x1.9mm  (model file missing: QFN-16-1EP_3x3mm_P0.5mm_EP1.9x1.9mm.step)
+  J2     at (165.0,123.5)  LTE:nanoSIM_SameSky_NSIM-12-A  (no model in footprint)
+  FL3    at (116.8,138.9)  LTE:L_CommonModeChoke_Murata_DLW21SN  (no model in footprint)
+  TP18   at (140.6,142.0)  TestPoint:TestPoint_Pad_D1.0mm  (no model in footprint)
+  J3     at (100.0,122.9)  LTE:nanoSIM_SameSky_NSIM-12-A  (no model in footprint)
+  TP9    at (136.3,139.9)  TestPoint:TestPoint_Pad_D1.0mm  (no model in footprint)
+  TP6    at (136.3,143.6)  TestPoint:TestPoint_Pad_D1.0mm  (no model in footprint)

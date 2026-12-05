@@ -1,0 +1,5 @@
+layers ['F', 'In1', 'In2', 'B'], bitmap 3300 x 4325 px at 20 um, plated holes 1067, pads 855, nets 162
+OPEN nets: 0
+SHORTS: 0
+pads of the netlist not found on the board: 0 []
+pads with no copper under their centre in the Gerbers: 0 []

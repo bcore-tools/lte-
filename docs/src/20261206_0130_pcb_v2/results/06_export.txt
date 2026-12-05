@@ -1,0 +1,11 @@
+total 5932
+drwxr-xr-x 2 root root    4096 Dec  5 16:25 .
+drwxr-xr-x 3 root root    4096 Dec  5 16:23 ..
+-rw-r--r-- 1 root root  967176 Dec  5 16:25 v2f15c_3d_bottom.png
+-rw-r--r-- 1 root root 1312497 Dec  5 16:24 v2f15c_3d_top.png
+-rw-r--r-- 1 root root  733089 Dec  5 16:23 v2f15c_B.Cu.svg
+-rw-r--r-- 1 root root  842887 Dec  5 16:23 v2f15c_F.Cu.svg
+-rw-r--r-- 1 root root  696635 Dec  5 16:23 v2f15c_In1.Cu.svg
+-rw-r--r-- 1 root root  660968 Dec  5 16:23 v2f15c_In2.Cu.svg
+-rw-r--r-- 1 root root  816425 Dec  5 16:23 v2f15c_gerber.zip
+-rw-r--r-- 1 root root   17048 Dec  5 16:23 v2f15c_position.csv

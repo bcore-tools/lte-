@@ -1,0 +1,18 @@
+== h er t w s mt mer: 0.2104 4.4 0.035 0.30 0.20 0.02 3.5
+single line w=0.3: Z0 = 57.8 ohm (eff. er 3.29)
+pair w=0.3 s=0.2: Zodd 47.8, Zeven 66.6, Zdiff = 95.7 ohm, Zcommon = 33.3 ohm
+== h er t w s mt mer: 0.2104 4.4 0.035 0.30 0.20
+single line w=0.3: Z0 = 60.7 ohm (eff. er 2.98)
+pair w=0.3 s=0.2: Zodd 51.0, Zeven 69.4, Zdiff = 102.0 ohm, Zcommon = 34.7 ohm
+== h er t w s mt mer: 0.20 4.3 0.035 0.30 0.20 0.02 3.5
+single line w=0.3: Z0 = 53.7 ohm (eff. er 3.24)
+pair w=0.3 s=0.2: Zodd 44.5, Zeven 61.7, Zdiff = 89.0 ohm, Zcommon = 30.9 ohm
+== h er t w s mt mer: 0.20 4.5 0.045 0.30 0.20 0.02 3.5
+single line w=0.3: Z0 = 52.2 ohm (eff. er 3.33)
+pair w=0.3 s=0.2: Zodd 42.9, Zeven 60.1, Zdiff = 85.8 ohm, Zcommon = 30.1 ohm
+== h er t w s mt mer: 0.2104 4.4 0.035 0.30 0.15 0.02 3.5
+single line w=0.3: Z0 = 57.8 ohm (eff. er 3.29)
+pair w=0.3 s=0.15: Zodd 45.2, Zeven 68.5, Zdiff = 90.4 ohm, Zcommon = 34.3 ohm
+== h er t w s mt mer: 0.2104 4.4 0.035 0.30 0.30 0.02 3.5
+single line w=0.3: Z0 = 57.8 ohm (eff. er 3.29)
+pair w=0.3 s=0.3: Zodd 51.2, Zeven 64.0, Zdiff = 102.4 ohm, Zcommon = 32.0 ohm

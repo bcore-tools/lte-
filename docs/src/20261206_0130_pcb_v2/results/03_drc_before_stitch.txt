@@ -1,0 +1,5 @@
+Found 0 unconnected items
+Saved DRC Report to v2f15c/drc.json
+violations 361 {('silk_overlap', 'warning'): 199, ('silk_over_copper', 'warning'): 158, ('silk_edge_clearance', 'warning'): 4}
+unconnected_items 0 {}
+schematic_parity 0 {}

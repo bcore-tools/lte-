@@ -1,0 +1,24 @@
+== ESR67=0.15 (EEE-FK1V221P: 0.15 ohm at 20 C, about 2x when cold)
+parameters: {'Lcab': '1e-06', 'Rcab': '0.07', 'Rsrc': '0.02', 'Rfuse': '0.015', 'Rq1': '0.005', 'C1': '4.7e-05', 'ESR1': '0.3', 'L3': '2.2e-06', 'DCR3': '0.009', 'C67': '0.00022', 'ESR67': '0.15', 'Ccer': '6.5e-06', 'ESRcer': '0.003', 'ESLcer': '1e-09', 'PB': '23.1', 'PA': '8.43'}
+Zout at vinl: peak 128 mOhm at 17.2 kHz; at 400 kHz 22.7 mOhm
+Zout at vain: peak 194 mOhm at 15.1 kHz; at 400 kHz 24.7 mOhm
+  buck input |Zin| = V^2/P at 9 V: both bucks 2.57 Ohm, buck A alone 9.6 Ohm
+  buck input |Zin| = V^2/P at 12 V: both bucks 4.57 Ohm, buck A alone 17.1 Ohm
+switching current reaching the 12 V cable (per 1 A at the buck B input): 400 kHz 0.48 mA with L3, 8.5 mA without -> 25 dB less; 1.2 MHz 35 dB less
+constant-power step at 9 V (buck B 25 % -> 100 % at 1 ms, buck A 30 % -> 100 % at 1.5 ms): VIN_L min 8.64 V after the step, ripple in the last 0.5 ms 0.0 mV p-p (settles = stable)
+constant-power step at 12 V (buck B 25 % -> 100 % at 1 ms, buck A 30 % -> 100 % at 1.5 ms): VIN_L min 11.74 V after the step, ripple in the last 0.5 ms 0.0 mV p-p (settles = stable)
+hot plug 12 V: peak VIN_P 12.0 V, VIN_L 12.0 V, VA_IN 11.9 V (LMR3363x/4x: recommended max 36 V, absolute max 38 V)
+hot plug 18 V: peak VIN_P 18.0 V, VIN_L 18.0 V, VA_IN 17.9 V (LMR3363x/4x: recommended max 36 V, absolute max 38 V)
+hot plug 18 V (without C1): peak VIN_P 22.5 V, VIN_L 18.0 V, VA_IN 17.9 V (LMR3363x/4x: recommended max 36 V, absolute max 38 V)
+== ESR67=0.30 (EEE-FK1V221P: 0.15 ohm at 20 C, about 2x when cold)
+parameters: {'Lcab': '1e-06', 'Rcab': '0.07', 'Rsrc': '0.02', 'Rfuse': '0.015', 'Rq1': '0.005', 'C1': '4.7e-05', 'ESR1': '0.3', 'L3': '2.2e-06', 'DCR3': '0.009', 'C67': '0.00022', 'ESR67': '0.3', 'Ccer': '6.5e-06', 'ESRcer': '0.003', 'ESLcer': '1e-09', 'PB': '23.1', 'PA': '8.43'}
+Zout at vinl: peak 216 mOhm at 19.7 kHz; at 400 kHz 23.5 mOhm
+Zout at vain: peak 279 mOhm at 18.6 kHz; at 400 kHz 24.4 mOhm
+  buck input |Zin| = V^2/P at 9 V: both bucks 2.57 Ohm, buck A alone 9.6 Ohm
+  buck input |Zin| = V^2/P at 12 V: both bucks 4.57 Ohm, buck A alone 17.1 Ohm
+switching current reaching the 12 V cable (per 1 A at the buck B input): 400 kHz 0.50 mA with L3, 8.8 mA without -> 25 dB less; 1.2 MHz 35 dB less
+constant-power step at 9 V (buck B 25 % -> 100 % at 1 ms, buck A 30 % -> 100 % at 1.5 ms): VIN_L min 8.53 V after the step, ripple in the last 0.5 ms 0.0 mV p-p (settles = stable)
+constant-power step at 12 V (buck B 25 % -> 100 % at 1 ms, buck A 30 % -> 100 % at 1.5 ms): VIN_L min 11.65 V after the step, ripple in the last 0.5 ms 0.0 mV p-p (settles = stable)
+hot plug 12 V: peak VIN_P 12.0 V, VIN_L 12.0 V, VA_IN 11.8 V (LMR3363x/4x: recommended max 36 V, absolute max 38 V)
+hot plug 18 V: peak VIN_P 18.0 V, VIN_L 18.0 V, VA_IN 17.8 V (LMR3363x/4x: recommended max 36 V, absolute max 38 V)
+hot plug 18 V (without C1): peak VIN_P 22.5 V, VIN_L 18.0 V, VA_IN 17.8 V (LMR3363x/4x: recommended max 36 V, absolute max 38 V)
