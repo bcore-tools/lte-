@@ -1,0 +1,7 @@
+clk_sys 125 MHz（標準） → B1 KDDI 17×=2125; B3 ドコモ（東名阪）／楽天（その他） 15×=1875; B41 UQ（KDDI 系） 21×=2625
+clk_sys 48 MHz → B1 KDDI 44×=2112; B1 ソフトバンク 45×=2160; B3 KDDI 38×=1824; B3 ドコモ（東名阪）／楽天（その他） 39×=1872; B18/26 KDDI 18×=864; B41 地域 BWA 54×=2592; B41 UQ（KDDI 系） 55×=2640
+QSPI 62.5 MHz（標準） → B1 KDDI 34×=2125; B3 KDDI 29×=1812.5; B3 ドコモ（東名阪）／楽天（その他） 30×=1875; B41 WCP（ソフトバンク系） 41×=2562.5; B41 UQ（KDDI 系） 42×=2625
+QSPI 12 MHz（48÷4） → 22 lines inside operator blocks
+USB HS 240 MHz → B1 ソフトバンク 9×=2160; B41 UQ（KDDI 系） 11×=2640
+USB HS 480 MHz → 
+clk_sys values 10-134 MHz (10 kHz steps) avoiding every operator block: 17 [91.25, 94.47, 94.48, 94.49, 94.5, 127.65, 127.66, 127.67, 127.68, 127.69, 127.7, 127.71, 127.72, 127.73, 127.74, 127.75, 128.75]

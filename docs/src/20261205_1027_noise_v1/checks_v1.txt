@@ -1,0 +1,39 @@
+1. +3V3_MDM capacitors, distance to the nearest socket VCC pin
+   C32  10p    F  pin 2   17.7 mm
+   C27  330u   F  pin 2    7.6 mm
+   C28  330u   F  pin 52   7.2 mm
+   C29  22u    F  pin 2   34.0 mm
+   C30  100n   F  pin 2   12.6 mm
+   C66  100n   B  pin 2   56.2 mm
+   C47  100n   B  pin 2   52.6 mm
+   C31  33p    B  pin 2   13.1 mm
+2. crystal nets
+   Net-(U9-XIN)              13.7 mm, vias 3
+   Net-(U9-XOUT)             18.3 mm, vias 4
+3. USB pairs: share of the D+ length within 0.6 mm (centre to centre) of D- on the same layer
+   /3 USB/USBPC_DP           24.1 mm, side by side  23%, vias 2
+   /3 USB/USBPIA_DP          41.2 mm, side by side   2%, vias 5
+   /3 USB/USBPIC_DP          25.9 mm, side by side  41%, vias 2
+   MDM_USB_DP                54.7 mm, side by side   6%, vias 3
+   Net-(U9-USB_DP)           17.8 mm, side by side   0%, vias 3
+4. buck input capacitor loops (VIN pin -> cap -> PGND pin)
+   U1: C18  220n     3.8 mm
+   U1: C16  10u      9.2 mm
+   U1: C17  10u     15.9 mm
+   U2: C5   220n     3.8 mm
+   U2: C3   10u      9.2 mm
+   U2: C4   10u     15.9 mm
+5. nearest antenna connector (estimated positions) to each part's courtyard
+   L1   F  15.6 mm (MAIN)
+   U2   F  29.7 mm (MAIN)
+   U1   B  39.6 mm (MAIN)
+   L2   B  44.3 mm (MAIN)
+   U9   F  33.9 mm (MAIN)
+   Y1   F  44.9 mm (MAIN)
+   U14  B  29.8 mm (MAIN)
+   U6   B  32.3 mm (MAIN)
+   U7   B  29.2 mm (MAIN)
+   J7   F  33.1 mm (MAIN)
+   J4   F  45.5 mm (MAIN)
+   J5   F  51.2 mm (MAIN)
+   J6   F  42.8 mm (MAIN)

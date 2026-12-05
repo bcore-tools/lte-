@@ -1,0 +1,94 @@
+vias total 853 GND 163
+vias under card 40 of which GND 10 card area mm2 1527.0
+track length under card by layer {'F.Cu': 327.9, 'B.Cu': 227.2}
+  B.Cu   INT_REQ                        40.1 mm
+  B.Cu   +3V3                           37.6 mm
+  B.Cu   +5V                            33.6 mm
+  F.Cu   I2C_SDA                        31.6 mm
+  F.Cu   I2C_SCL                        31.0 mm
+  F.Cu   MDM_USB_DP                     30.6 mm
+  F.Cu   MDM_USB_DM                     29.6 mm
+  F.Cu   /4 Host interface/J8_TXD       25.0 mm
+  B.Cu   Net-(D22-K1)                   24.7 mm
+  F.Cu   /2 Modem and SIM/MDM_P24       22.8 mm
+  F.Cu   +3V3                           19.5 mm
+  F.Cu   GND                            17.6 mm
+  B.Cu   /4 Host interface/PI_INT#      15.9 mm
+  F.Cu   /2 Modem and SIM/MDM_PERST#    15.9 mm
+  B.Cu   MDM_RI                         14.7 mm
+  B.Cu   /4 Host interface/J8_RXD       14.4 mm
+  F.Cu   MDM_WAKE#                      13.3 mm
+  F.Cu   MDM_RI                         13.3 mm
+  F.Cu   /4 Host interface/J8_RXD       12.4 mm
+  B.Cu   MDM_WAKE#                      10.0 mm
+  F.Cu   /2 Modem and SIM/USIM_RST       9.4 mm
+  F.Cu   /2 Modem and SIM/MDM_WDIS#      9.3 mm
+  F.Cu   /2 Modem and SIM/USIM_DATA      8.5 mm
+  F.Cu   +5V                             8.4 mm
+  B.Cu   /4 Host interface/J8_TXD        7.3 mm
+  F.Cu   MDM_TXD                         6.7 mm
+  B.Cu   /2 Modem and SIM/MDM_WDIS#      6.6 mm
+  F.Cu   /4 Host interface/PI_INT#       6.1 mm
+  B.Cu   MDM_TXD                         5.5 mm
+  B.Cu   /2 Modem and SIM/USIM_CLK       5.4 mm
+  F.Cu   /2 Modem and SIM/USIM_PRES      5.4 mm
+  B.Cu   /2 Modem and SIM/USIM_VDD       4.2 mm
+  F.Cu   /2 Modem and SIM/USIM_CLK       3.9 mm
+  B.Cu   MDM_LED#                        3.4 mm
+  F.Cu   /2 Modem and SIM/USIM_VDD       3.2 mm
+  B.Cu   P5V_OK                          2.9 mm
+  F.Cu   MDM_LED#                        2.0 mm
+  F.Cu   Net-(D22-K1)                    1.5 mm
+  F.Cu   INT_REQ                         0.9 mm
+  B.Cu   MDM_USB_DP                      0.7 mm
+footprint under card: H6 M2 spacer top [10.0, 16.2]
+footprint under card: H5 M2 spacer top [10.0, 40.3]
+footprint under card: J1 mini PCIe 52P top [58.0, 28.2]
+zone +5V2 F.Cu outlines 2 area 7 mm2 islands mode 0
+zone +5V2 F.Cu outlines 1 area 24 mm2 islands mode 0
+zone VIN_P F.Cu outlines 1 area 19 mm2 islands mode 0
+zone GND F.Cu outlines 1 area 2 mm2 islands mode 0
+zone GND F.Cu outlines 1 area 16 mm2 islands mode 0
+zone Net-(U2-SW) F.Cu outlines 1 area 6 mm2 islands mode 0
+zone Net-(F1-Pad2) F.Cu outlines 1 area 43 mm2 islands mode 0
+zone GND F.Cu outlines 1 area 2 mm2 islands mode 0
+zone +3V3_MDM F.Cu outlines 1 area 20 mm2 islands mode 0
+zone GND F.Cu outlines 1 area 2 mm2 islands mode 0
+zone +5V F.Cu outlines 1 area 14 mm2 islands mode 0
+zone GND F.Cu outlines 1 area 3 mm2 islands mode 0
+zone GND F.Cu outlines 1 area 11 mm2 islands mode 0
+zone +3V3 F.Cu outlines 1 area 4 mm2 islands mode 0
+zone +5V F.Cu outlines 1 area 3 mm2 islands mode 0
+zone GND F.Cu outlines 1 area 2 mm2 islands mode 0
+zone VIN_P F.Cu outlines 1 area 17 mm2 islands mode 0
+zone +3V3_MDM F.Cu outlines 1 area 2 mm2 islands mode 0
+zone GND F.Cu outlines 1 area 2 mm2 islands mode 0
+zone VIN_P F.Cu outlines 1 area 18 mm2 islands mode 0
+zone GND F.Cu outlines 100 area 2864 mm2 islands mode 0
+zone VIN_P F.Cu outlines 1 area 12 mm2 islands mode 0
+zone /1 Power/VIN_RAW F.Cu outlines 1 area 36 mm2 islands mode 0
+zone VIN_P F.Cu outlines 1 area 2 mm2 islands mode 0
+zone GND F.Cu outlines 1 area 3 mm2 islands mode 0
+zone GND F.Cu outlines 1 area 2 mm2 islands mode 0
+zone GND F.Cu outlines 1 area 3 mm2 islands mode 0
+zone +3V3_MDM F.Cu outlines 1 area 30 mm2 islands mode 0
+zone +5V2 F.Cu outlines 1 area 47 mm2 islands mode 0
+zone GND B.Cu outlines 1 area 4 mm2 islands mode 0
+zone GND B.Cu outlines 101 area 3112 mm2 islands mode 0
+zone VIN_P B.Cu outlines 1 area 25 mm2 islands mode 0
+zone GND B.Cu outlines 1 area 23 mm2 islands mode 0
+zone Net-(U1-SW) B.Cu outlines 1 area 5 mm2 islands mode 0
+zone VA_IN B.Cu outlines 1 area 13 mm2 islands mode 0
+zone GND B.Cu outlines 1 area 22 mm2 islands mode 0
+zone +3V3 B.Cu outlines 1 area 40 mm2 islands mode 0
+zone +5V B.Cu outlines 1 area 12 mm2 islands mode 0
+zone VA_IN B.Cu outlines 1 area 14 mm2 islands mode 0
+zone VA_IN B.Cu outlines 1 area 2 mm2 islands mode 0
+zone VA_IN B.Cu outlines 1 area 40 mm2 islands mode 0
+zone VA_IN B.Cu outlines 1 area 11 mm2 islands mode 0
+zone GND In1.Cu outlines 1 area 4848 mm2 islands mode 0
+zone +5V In2.Cu outlines 1 area 329 mm2 islands mode 0
+zone +3V3 In2.Cu outlines 2 area 843 mm2 islands mode 0
+zone VIN_P In2.Cu outlines 1 area 207 mm2 islands mode 0
+zone +3V3_MDM In2.Cu outlines 1 area 467 mm2 islands mode 0
+zone GND In2.Cu outlines 115 area 2752 mm2 islands mode 0

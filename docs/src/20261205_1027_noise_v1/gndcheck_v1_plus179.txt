@@ -1,0 +1,35 @@
+GND ties (vias + PTH pads): 383
+
+F.Cu: 111 GND pieces, total 3024 mm2
+  pieces >= 5 mm2 tied by <= 1 via/pad: 15
+    area   18.2 mm2  ties 0  centre (20.7,68.3)  size 5.1 x 5.6 mm
+    area   17.6 mm2  ties 0  centre (46.5,52.8)  size 10.0 x 1.8 mm
+    area   12.9 mm2  ties 1  centre (18.9,54.3)  size 6.8 x 4.6 mm
+    area   12.8 mm2  ties 1  centre (8.8,46.1)  size 5.3 x 4.7 mm
+    area   11.3 mm2  ties 1  centre (48.4,76.4)  size 8.7 x 2.4 mm
+    area   11.0 mm2  ties 1  centre (21.5,83.0)  size 4.9 x 4.2 mm
+    area   10.3 mm2  ties 1  centre (21.6,61.2)  size 3.8 x 5.2 mm
+    area    9.7 mm2  ties 1  centre (53.8,31.6)  size 2.4 x 4.0 mm
+    area    9.6 mm2  ties 0  centre (12.8,53.3)  size 4.1 x 4.2 mm
+    area    9.1 mm2  ties 1  centre (48.0,68.6)  size 6.6 x 3.3 mm
+    area    8.7 mm2  ties 1  centre (38.4,79.0)  size 3.9 x 3.9 mm
+    area    7.4 mm2  ties 1  centre (51.4,80.2)  size 4.7 x 3.2 mm
+    area    7.3 mm2  ties 1  centre (2.9,47.5)  size 4.0 x 2.6 mm
+    area    6.6 mm2  ties 1  centre (46.6,78.5)  size 4.3 x 3.3 mm
+    area    5.4 mm2  ties 1  centre (49.0,55.1)  size 8.2 x 4.0 mm
+  pour area farther than 3 mm from a GND via/pad: 399 mm2 (13%)
+  pour area farther than 5 mm from a GND via/pad: 117 mm2 (4%)
+  pour area farther than 8 mm from a GND via/pad: 11 mm2 (0%)
+  pour area farther than 12 mm from a GND via/pad: 0 mm2 (0%)
+
+B.Cu: 104 GND pieces, total 3277 mm2
+  pieces >= 5 mm2 tied by <= 1 via/pad: 2
+    area   15.1 mm2  ties 1  centre (23.9,51.7)  size 6.4 x 9.6 mm
+    area    9.2 mm2  ties 1  centre (53.4,65.7)  size 6.3 x 3.1 mm
+  pour area farther than 3 mm from a GND via/pad: 446 mm2 (14%)
+  pour area farther than 5 mm from a GND via/pad: 127 mm2 (4%)
+  pour area farther than 8 mm from a GND via/pad: 11 mm2 (0%)
+  pour area farther than 12 mm from a GND via/pad: 0 mm2 (0%)
+
+GND ties within 2 mm of the board edge: 34  board perimeter ~ 301 mm
+GND ties under card: 116
