@@ -1,0 +1,360 @@
+(kicad_sch
+  (version 20230121)
+  (generator eeschema)
+  (uuid 2633869b-93d8-5272-b101-c2ce0b2aaa34)
+  (paper "A4")
+  (title_block
+    (title "LTE module board")
+    (date "2026-12-05")
+    (rev "v4")
+  )
+  (lib_symbols)
+  (sheet
+    (at 30 40)
+    (size 60 25)
+    (fields_autoplaced)
+    (stroke
+      (width 0.1524)
+      (type solid)
+    )
+    (fill
+      (color 0 0 0 0.0000)
+    )
+    (uuid 75722715-00af-548f-9331-e68477931e5c)
+    (property "Sheetname" "1 Power"
+      (at 30 39.3 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left bottom)
+      )
+    )
+    (property "Sheetfile" "power.kicad_sch"
+      (at 30 65.6 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left top)
+      )
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34"
+          (page "2")
+        )
+      )
+    )
+  )
+  (sheet
+    (at 110 40)
+    (size 60 25)
+    (fields_autoplaced)
+    (stroke
+      (width 0.1524)
+      (type solid)
+    )
+    (fill
+      (color 0 0 0 0.0000)
+    )
+    (uuid 15214f40-c673-5124-aa68-1e0397cddeb4)
+    (property "Sheetname" "2 Modem and SIM"
+      (at 110 39.3 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left bottom)
+      )
+    )
+    (property "Sheetfile" "modem.kicad_sch"
+      (at 110 65.6 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left top)
+      )
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34"
+          (page "3")
+        )
+      )
+    )
+  )
+  (sheet
+    (at 190 40)
+    (size 60 25)
+    (fields_autoplaced)
+    (stroke
+      (width 0.1524)
+      (type solid)
+    )
+    (fill
+      (color 0 0 0 0.0000)
+    )
+    (uuid e8bd7304-75cc-55db-97d2-ae0c308c164a)
+    (property "Sheetname" "3 USB"
+      (at 190 39.3 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left bottom)
+      )
+    )
+    (property "Sheetfile" "usb.kicad_sch"
+      (at 190 65.6 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left top)
+      )
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34"
+          (page "4")
+        )
+      )
+    )
+  )
+  (sheet
+    (at 30 90)
+    (size 60 25)
+    (fields_autoplaced)
+    (stroke
+      (width 0.1524)
+      (type solid)
+    )
+    (fill
+      (color 0 0 0 0.0000)
+    )
+    (uuid 65ae5e60-0a28-52fd-ab84-0c1a4acff082)
+    (property "Sheetname" "4 Host interface"
+      (at 30 89.3 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left bottom)
+      )
+    )
+    (property "Sheetfile" "host.kicad_sch"
+      (at 30 115.6 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left top)
+      )
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34"
+          (page "5")
+        )
+      )
+    )
+  )
+  (sheet
+    (at 110 90)
+    (size 60 25)
+    (fields_autoplaced)
+    (stroke
+      (width 0.1524)
+      (type solid)
+    )
+    (fill
+      (color 0 0 0 0.0000)
+    )
+    (uuid 807d20e8-fdd2-5bb8-8b2e-a8c024ece304)
+    (property "Sheetname" "5 Supervisor MCU"
+      (at 110 89.3 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left bottom)
+      )
+    )
+    (property "Sheetfile" "mcu.kicad_sch"
+      (at 110 115.6 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left top)
+      )
+    )
+    (instances
+      (project "lte-module"
+        (path "/2633869b-93d8-5272-b101-c2ce0b2aaa34"
+          (page "6")
+        )
+      )
+    )
+  )
+  (text "LTE モジュール基板 回路図 v4"
+    (at 30 24 0)
+    (effects
+      (font
+        (size 3 3)
+        bold
+      )
+      (justify left bottom)
+    )
+    (uuid 35c2d5cc-7b72-5cc6-be87-ed4533ebd326)
+  )
+  (text "電源 12V（9〜18V）。Raspberry Pi の拡張基板（HAT+）外形。モデムは mini PCIe カード。"
+    (at 30 31 0)
+    (effects
+      (font
+        (size 1.6 1.6)
+      )
+      (justify left bottom)
+    )
+    (uuid 30b332d9-dfbc-530f-b1ca-91edc728ee5e)
+  )
+  (text "図の読み方"
+    (at 30 122 0)
+    (effects
+      (font
+        (size 2 2)
+        bold
+      )
+      (justify left bottom)
+    )
+    (uuid ce643946-513a-5d11-88e7-d426e7984313)
+  )
+  (text "・接続は線で描いている。離れた場所や他のシートへは、同じ名前のラベルでつなぐ（枠付きのラベル = 複数のシートにまたがる信号）。"
+    (at 30 129 0)
+    (effects
+      (font
+        (size 1.5 1.5)
+      )
+      (justify left bottom)
+    )
+    (uuid 7aca9b4f-17c6-5387-9f1a-49bd85b9628f)
+  )
+  (text "・青い × = どこにもつながないピン。赤い × が重なった部品 = 実装しない部品（パッドだけ用意）。PWR_FLAG は検査用の印で、部品ではない。"
+    (at 30 135 0)
+    (effects
+      (font
+        (size 1.5 1.5)
+      )
+      (justify left bottom)
+    )
+    (uuid e48aff6d-1128-5284-8911-bbd4ecaea3ba)
+  )
+  (text "・1 電源: 入力保護、降圧 2 系統、逆流防止、モデムの電源スイッチ　2 モデム: mini PCIe ソケット、SIM 2 枚の切替　3 USB: 口 3 つと切替"
+    (at 30 141 0)
+    (effects
+      (font
+        (size 1.5 1.5)
+      )
+      (justify left bottom)
+    )
+    (uuid 82a64166-b9c3-5d85-b956-1e51c4ecdba5)
+  )
+  (text "　4 ホスト接続: UART の切替、相手マイコン用コネクタ、40 ピン、I2C　5 監視マイコン: RP2040 とその周辺"
+    (at 30 147 0)
+    (effects
+      (font
+        (size 1.5 1.5)
+      )
+      (justify left bottom)
+    )
+    (uuid c2c02184-55ad-55db-a6b1-02011fadca21)
+  )
+  (text "・部品の値と品番は試作前の案。LTE: で始まるシンボルとフットプリントは、この基板用に作ったもの（LTE.kicad_sym、LTE.pretty）。"
+    (at 30 153 0)
+    (effects
+      (font
+        (size 1.5 1.5)
+      )
+      (justify left bottom)
+    )
+    (uuid 974a9cbd-086f-54aa-9bf5-9d8776d0cdea)
+  )
+  (text "・検査: 回路の定義と、KiCad がこの図から読み取った接続を全ピンで照合して一致。KiCad の電気的ルール検査（ERC）は指摘 0 件。"
+    (at 30 159 0)
+    (effects
+      (font
+        (size 1.5 1.5)
+      )
+      (justify left bottom)
+    )
+    (uuid b583c06a-eb14-591f-98a0-f98518ef44c1)
+  )
+  (text "v4 で変えたこと"
+    (at 30 166 0)
+    (effects
+      (font
+        (size 1.8 1.8)
+        bold
+      )
+      (justify left bottom)
+    )
+    (uuid 7c3cbc8c-1d76-5e92-9155-849c71a86bb7)
+  )
+  (text "・ノイズ対策: 12V 入力のフィルター（L3・C67）、USB のコモンモードチョーク（FL1〜FL3）、"
+    (at 30 171 0)
+    (effects
+      (font
+        (size 1.3 1.3)
+      )
+      (justify left bottom)
+    )
+    (uuid 56dc1a51-8e54-57b3-8deb-dd96e07b11ad)
+  )
+  (text "　J1 の 39・41・52 番ピン側のモデム電源コンデンサ（C68〜C71）。"
+    (at 30 175.5 0)
+    (effects
+      (font
+        (size 1.3 1.3)
+      )
+      (justify left bottom)
+    )
+    (uuid b22d7ac9-9e64-5243-8d04-fdb1a82f919d)
+  )
+  (text "・試験用: モデム電源の 0Ω（R93・R94、2 個並列）を外すと、J12 から外部の 3.3V でモデムだけを動かせる。"
+    (at 30 180 0)
+    (effects
+      (font
+        (size 1.3 1.3)
+      )
+      (justify left bottom)
+    )
+    (uuid 9ee1fa6f-a415-568c-a165-320066620b77)
+  )
+  (text "・国内在庫に合わせた電源 IC: U2 = LMR51450（降圧 5.2V、400kHz）、U3 = TPS259474L（eFuse）、U4 = TPS22965。"
+    (at 30 184.5 0)
+    (effects
+      (font
+        (size 1.3 1.3)
+      )
+      (justify left bottom)
+    )
+    (uuid 7a7e8c46-7cdc-5c4a-965b-9bc7b324b81d)
+  )
+  (text "　U3 は過電流が約 8ms 続くと遮断して保持する（P5V_OFF で復帰）。U1 は同じ部品のチューブ品。"
+    (at 30 189 0)
+    (effects
+      (font
+        (size 1.3 1.3)
+      )
+      (justify left bottom)
+    )
+    (uuid 39a8a510-4f0e-50d4-a772-1a6474da49b7)
+  )
+  (sheet_instances
+    (path "/"
+      (page "1")
+    )
+  )
+)

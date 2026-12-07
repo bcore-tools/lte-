@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "LTE")(type "KiCad")(uri "${KIPRJMOD}/LTE.kicad_sym")(options "")(descr "symbols of this project"))
+)

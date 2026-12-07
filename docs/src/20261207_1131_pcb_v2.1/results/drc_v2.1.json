@@ -1,0 +1,62 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-07T02:42:09+0000",
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "9.0.9",
+    "schematic_parity": [],
+    "source": "lte-module.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment of L3 on F.Silkscreen",
+                    "pos": {
+                        "x": 131.16,
+                        "y": 123.236
+                    },
+                    "uuid": "050ed70f-e42c-41fe-afa4-6c7913a76781"
+                },
+                {
+                    "description": "Segment of C67 on F.Silkscreen",
+                    "pos": {
+                        "x": 131.209999,
+                        "y": 125.75
+                    },
+                    "uuid": "92e5e815-6d46-4852-a29c-34e73134eca5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment of L3 on F.Silkscreen",
+                    "pos": {
+                        "x": 131.16,
+                        "y": 125.76
+                    },
+                    "uuid": "3f6227d3-56a5-42a6-a583-0dbe1f373ad7"
+                },
+                {
+                    "description": "Segment of C67 on F.Silkscreen",
+                    "pos": {
+                        "x": 131.209999,
+                        "y": 125.75
+                    },
+                    "uuid": "92e5e815-6d46-4852-a29c-34e73134eca5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        }
+    ]
+}
